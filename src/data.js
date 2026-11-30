@@ -615,10 +615,14 @@ NATALIE_SEREBRENNIK.sources = [
   ]],
 ]
 
-SHELLEY_WALTERS.sourceSummary = '22 videos and podcasts · 80 LinkedIn posts · 77 website pages'
+SHELLEY_WALTERS.sourceSummary = '44 videos, talks and podcasts · 80 LinkedIn posts · 75 website pages'
 SHELLEY_WALTERS.sources = [
-  ['YouTube', '20 videos and 2 podcast interviews', [
+  ['YouTube', '42 videos and talks, 2 podcast interviews', [
     ['You don’t make a sale, you build a sale', 'Speaking Business podcast, 2022'],
+    ['HybriCON keynote and webinars', 'HybriCON 2022'],
+    ['Remote selling with Shelley Walters', 'Session with audience Q&A, 2021'],
+    ['702 Masterclass on Sales', 'Radio, 2020'],
+    ['Shelley Walters on Business Day TV', 'TV interview, 2016'],
     ['The Future of Sales and Selling', 'Future-Fit Fridays podcast, 2021'],
     ['Empathy, accountability and commercial …', 'Long interview, 2026'],
     ['Most sales meetings fail: these 4 fixes', 'Her own video, 2026'],
@@ -627,7 +631,7 @@ SHELLEY_WALTERS.sources = [
   ['LinkedIn', '80 posts', [
     ['Shelley Walters on LinkedIn', 'Her own posts, 2024 to 2026'],
   ]],
-  ['Website', '77 pages', [
+  ['Website', '75 pages', [
     ['thesalescounsel.online and shelleywalters.com', 'Courses, programmes, keynotes and blog'],
   ]],
 ]
