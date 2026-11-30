@@ -294,6 +294,23 @@ export const ROB_SNOEIJEN = {
   },
 }
 
+export const YANN_THEPAUT = {
+  id: 'yann-thepaut',
+  name: 'Yann Thepaut',
+  // The agent answers the welcome-page starter as the first message (needs starter_reply in agents.json).
+  starterInRoom: true,
+  firstName: 'Yann',
+  initials: 'YT',
+  participantName: 'User',
+  face: '/media/yann-thepaut-headshot.jpg',
+  portrait: '/media/yann-thepaut-headshot.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about dealer performance and customer experience',
+    scenario: 'Yann’s AI twin will help you with dealer performance, customer experience and NPS, and coaching sales and service teams. It was made only for this demo and is not a replacement for Yann.',
+  },
+}
+
 export const COLLY_GRAHAM = {
   id: 'colly-graham',
   name: 'Colly Graham',
@@ -718,5 +735,19 @@ ROB_SNOEIJEN.sources = [
   ['Video', '5 YouTube videos and 2 interviews', [
     ['SalesTopics online sales training: introduction', 'YouTube, 2014'],
     ['From training to lasting impact', 'Interview with Douglas Huissen, 2025'],
+  ]],
+]
+
+YANN_THEPAUT.sourceSummary = '186 LinkedIn posts · 5 website pages · 2 interviews'
+YANN_THEPAUT.sources = [
+  ['LinkedIn', '186 posts and his profile', [
+    ['Yann Thepaut on LinkedIn', 'His own posts, 2020 to 2026, and his About'],
+  ]],
+  ['Website', '5 pages', [
+    ['icare-consultancy.com', 'iCARe services, team and values (archived copy, 2024)'],
+  ]],
+  ['Video', '2 interviews', [
+    ['Range Rover Evoque launch in Tunisia', 'Interview in French, 2019'],
+    ['Jaguar Land Rover launch in Tunisia', 'Interview in French, 2013'],
   ]],
 ]
