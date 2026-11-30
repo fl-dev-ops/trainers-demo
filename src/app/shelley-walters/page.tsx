@@ -13,7 +13,7 @@ const ROLE_PLAYS = [
   {
     slug: 'the-deal-that-s-with-the-decision-maker',
     title: 'The deal that’s with the decision maker',
-    coachee: { role: 'Sales manager', text: 'A sales manager of a six-person B2B software team in Johannesburg, running the Monday commit review one to one with a senior account executive.', practises: ['Validating the decision maker', 'Agreeing a dated next step'] },
+    coachee: { role: 'Sales manager', text: 'A sales manager of a six-person B2B software team in Johannesburg, running the Monday commit review one to one with a senior account executive.', practises: ['Validating the decision maker', 'Agreeing a dated next step', 'Coaching one question at a time'] },
     persona: { role: 'Senior account executive', name: 'Ryan Mitchell', photo: '/media/shelley-roleplay-ryan.jpg', behaviour: ['Warm but Cautious'], speaking: ['Casual', 'Medium answers'], text: 'Senior account executive at a Johannesburg software company that sells warehouse management systems. Hits his number most quarters, likes to be liked, and is quick with good news.' },
   },
 ]
