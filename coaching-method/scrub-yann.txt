@@ -1,0 +1,2 @@
+After building yann-thepaut, scrub dealer names from public/yann-thepaut/coaching-twin.html (source titles come from the lore index):
+Alfardan Premium Motors / Alfardan Premier Motors / Mahmoudia Motors -> generic wording. Check: grep -i "alfardan\|mahmoudia\|samer".
