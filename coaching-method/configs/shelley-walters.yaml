@@ -1,6 +1,6 @@
 # Shelley Walters. Build with:
 #   python build.py build shelley-walters
-# Source: lore users/shelley-walters: 20 YouTube transcripts, 2 podcast guest appearances, 80 LinkedIn posts, 77 website pages.
+# Source: lore users/shelley-walters (lore d6b57f0e, 30 Nov 2026): 20 own-channel videos plus 22 more talks and interviews found on YouTube (HybriCON, iTOO, 702, Business Day TV, Exceptional TV, PSASA, podcasts), 2 podcast guest appearances, 80 LinkedIn posts, 75 website pages (two template pages removed).
 # Exchange: Speaking Business podcast, 14 June 2022 (speakingbusiness.libsyn.com), host Maria Franzoni, transcript turns 54-59.
 # Maria asks what sets seasoned sales professionals apart; Shelley names her framework (clarity, conviction, competency).
 # Picked by Lalith. The index already titles this passage "The Three Pillars of Sales Confidence: Clarity, Conviction, and
@@ -73,7 +73,7 @@ steps:
   cue: "Asked what sets professionals apart, Shelley answers, <em>&ldquo;We have a framework that we use &hellip; clarity, conviction and competency.&rdquo;</em>"
   layer2: "She turns a question about skills into a framework of three parts, and then into a habit of checking your own data. The response stays linked to the exact moment."
   layer3: "A seller wants to know what sets top performers apart, and assumes the answer is better closing skills. In Shelley’s material this shows up as <em>a seller who thinks closing skills are what set top performers apart</em>."
-  layer4: "Shelley keeps coming back to confidence built on three things. Clarity, conviction and competency appear in 3 of her sources, from 2022 to 2025, and the habit of finding the weak stage in your process comes back in 2026."
+  layer4: "Shelley keeps coming back to confidence built on three things. Clarity, conviction and competency appear in 4 of her sources, from 2022 to 2025, and the habit of finding the weak stage in your process comes back in 2026."
   layer5: "The purpose is to move sellers from &ldquo;what do I need to close more deals?&rdquo; to &ldquo;I know exactly where my process is weakest&rdquo;."
   layer6: "<em>You don&rsquo;t make a sale, you build a sale.</em> This is the principle behind Shelley&rsquo;s answer."
 
@@ -92,7 +92,7 @@ cards:
   layer4:
     title: Build confidence on three things
     text: Shelley keeps coming back to clarity, conviction and competency, and to finding your weak spot in your own numbers.
-    foot: Recurring pattern &middot; the 3 Cs in 3 sources, 2022 to 2025
+    foot: Recurring pattern &middot; the 3 Cs in 4 sources, 2022 to 2025
   layer5:
     title: Know exactly where you are weakest
     text: Stop chasing closing tricks. Look at your own conversions, find where deals fall through, and work on that.
@@ -114,7 +114,7 @@ about:
     - ["Region", [["Johannesburg", 1], ["South Africa", 1], ["Africa", 1], ["Five continents", 1]], [["US-based", 0], ["UK-based", 0], ["Local only", 0]], "LinkedIn: Johannesburg Metropolitan Area · “26 years in B2B sales across five continents” (your website) · clients include Mercedes-Benz Commercial Vans and the JSE", "your location is Johannesburg, not the US or the UK · you have delivered to “over 20,000 delegates across five continents” (your Growth Lab page)"]
     - ["Who you coach", [["B2B sales leaders", 1], ["Sales managers", 1], ["B2B sales teams", 1], ["CEOs and commercial leaders", 1]], [["B2C sellers", 0], ["Teams that only want motivation", 0], ["Anyone wanting a one-off event", 0]], "“I help B2B sales leaders win the deals that change their year” · the Sales Leadership Growth Lab for sales managers · revenue consulting “for CEOs, Sales Directors and commercial leaders”", "every offer on your site is B2B · “not just attend training, not just enjoy a workshop, sell better” (your LinkedIn About) · “we’re not here to hold each other’s hands” (Speaking Business)"]
     - ["How you deliver", [["Keynotes", 1], ["Revenue consulting", 1], ["Online courses and a remote selling school", 1], ["A cohort programme for sales managers", 1]], [["One size fits all", 0], ["Training without field practice", 0], ["Opinion-only assessment", 0]], "“Keynote Speaking, Revenue Consulting, Sales Enablement & Training” · “Africa’s first CPD-accredited remote selling school” · the Sales Leadership Growth Lab, with a field challenge on real pipeline", "“bespoke, modular programmes for the way B2B sales teams actually work” · “every assignment is revenue-linked” · the Sales Capability Star compares what each person thinks of themselves with what their manager sees"]
-    - ["Your topics", [["Sales leadership and coaching", 1], ["Pipeline and forecasting", 1], ["Confidence: clarity, conviction, competency", 1], ["Negotiation and objections", 1]], [["Closing tricks", 0], ["Selling at all costs", 0], ["Judging yourself by gut feel", 0]], "pipeline in 33 of your sources, sales managers in 21, negotiation in 15, confidence in 25", "“most people are focusing on closing, closing, closing” · the old double-glazing salesman who “made a sale at all costs” · “we tend to be our own accountants and auditors … we cannot afford to be subjective” (all Speaking Business)"]
+    - ["Your topics", [["Sales leadership and coaching", 1], ["Pipeline and forecasting", 1], ["Confidence: clarity, conviction, competency", 1], ["Negotiation and objections", 1]], [["Closing tricks", 0], ["Selling at all costs", 0], ["Judging yourself by gut feel", 0]], "pipeline in 36 of your sources, sales managers in 24, negotiation in 17, confidence in 38", "“most people are focusing on closing, closing, closing” · the old double-glazing salesman who “made a sale at all costs” · “we tend to be our own accountants and auditors … we cannot afford to be subjective” (all Speaking Business)"]
     - ["Named frameworks", [["Clarity, conviction, competency", 1], ["A dial, not a switch", 1], ["The Sales Capability Star", 1], ["The Sales Leadership Growth Lab", 1]], [["Closing scripts", 0], ["Binary thinking", 0], ["Training with no diagnosis", 0]], "the 3 Cs in your keynote page, the podcast and a January 2025 post · “we’re a dial, not a switch” (podcast) · the Star and the Growth Lab on thesalescounsel.online", "“we think about ourselves in binary terms, but the truth is we’re on a continuum” · “you’ve got to go back to your sales process and look at your conversions” before you train anyone"]
     - ["Your style", [["Metaphor-led", 1], ["Credits her sources", 1], ["Numbers first", 1], ["Practical", 1]], [["Pollyanna positivity", 0], ["Preachy", 0], ["Gut-feel advice", 0]], "two boxers, the cave and the sandwich, the used-car salesman · Simon Sinek, JB Woods and a rabbi’s lecture named in the podcast · “revenue is the metric”", "“we’re not Pollyannas” · her advice is a step to do (“go back to your sales process and look at your conversions”) · “we cannot afford to simply just be subjective”"]
 
