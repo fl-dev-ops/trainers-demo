@@ -2,7 +2,9 @@
 #   python build.py build daniele-ponzo
 # Source: lore users/daniele-ponzo: 533 YouTube videos (his channel, incl. The Non-Native Leader podcast) and 1,357
 # LinkedIn post files (about 1,054 unique), indexed (1,890 sources).
-# Exchange: live stream with Anna Aleksenko, English and communication trainer, 12 Nov 2024 (youtube 05jclWCSU9g).
+# v2 (1 Dec 2026, DJ's pick): podcast with Alina Kulish, 15 Oct 2026 (youtube 9Sf-jAtl-uw), Daniele speaker_2;
+# principle from his LinkedIn post of 13 Oct 2026. v1 below was the Anna Aleksenko live stream.
+# v1 exchange: live stream with Anna Aleksenko, English and communication trainer, 12 Nov 2024 (youtube 05jclWCSU9g).
 # Anna asks what the biggest challenges are for IT people learning English; Daniele names the obsession with
 # perfection and the vicious circle (you don't speak because you don't feel ready, so you don't improve), then
 # explains his H.A.C.K. strategy. Anna is speaker_1, Daniele speaker_2. The live-stream transcript echoes some turns,
@@ -20,29 +22,30 @@ coach:
 mobile: true
 
 session:
-  file: youtube/video/2024-11-12-english-for-it-professionals-overcome-language-barriers-boos-05jclWCSU9g.md
-  kind: YouTube · live stream with Anna Aleksenko
-  start: Thats fantastic So you know what youre talking about
+  file: youtube/video/2026-10-15-speaking-english-at-work-how-a-developer-beat-her-fear-the-n-9Sf-jAtl-uw.md
+  kind: YouTube · The Non-Native Leader podcast
+  start: Uh you know the biggest challenge for me started
   coach_speaker: speaker_2
-  other: Anna
-  other_role: Host
+  other: Alina
+  other_role: Guest, software developer
   trim:
-    0: what do you think are the biggest challenges
-    1: this obsession with perfection
-    3: its like a vicious circle
+    1: some people wrongly think
+    4: I was scared
   cue: 0
-  move: 3
+  move: 1
   frames:
-    - ["question", "asking what the biggest challenges are for IT people learning English"]
-    - ["statement", "naming the obsession with perfection: I'm not going to speak until I'm perfect"]
-    - ["statement", "joking that they want to make sure there are no bugs first"]
-    - ["reframe", "calling it a vicious circle: you don't speak, so you don't improve, and waiting for a certificate doesn't work"]
+    - ["statement", "describing her hardest moment: a new project with no Ukrainian colleagues, a British tech lead whose jokes she didn't understand"]
+    - ["reframe", "saying the technical language isn't the hard part; real conversation in a truly international team is different"]
+    - ["statement", "adding: different accents"]
+    - ["question", "naming accents, cultures and humour, then asking how she felt in those daily meetings"]
+    - ["statement", "admitting she was scared, kept to her work and joined meetings on time, never early, to avoid small talk"]
+    - ["reframe", "naming the feeling: stuck in the elevator with some strangers"]
 
 thread:
-  situation: hesitation
-  situation_label: waiting until your English is perfect before you speak up
+  situation: fear-of-speaking-in-meetings
+  situation_label: an international team where the small talk can't be scripted
   topic: english-speaking-confidence
-  phase: 1
+  phase: 2
   belief: 0
 
 default_phase: 1
@@ -57,6 +60,7 @@ phases:
     keywords: [kudos, celebrate, progress, confidence, achievement, small win, wins, look back]
 
 beliefs:
+  - {title: It’s the unscripted moments, text: 'Your technical English is fine. It’s the unscripted moments that expose the gap. (LinkedIn, 13 Oct 2026)', phases: [2, 1]}
   - {title: Communication over perfection, text: 'Mistakes, …sure, we all make them. But I’d always choose communication over perfection. (LinkedIn, 12 Nov 2024)', phases: [1, 0]}
   - {title: Lead with the point, text: 'We want to lead with the point. Ideally one sentence, one idea. (Bologna talk, 2026)', phases: [0, 1]}
   - {title: No learning without action, text: 'There’s no learning without action. You put yourself out there. There is no other way. (live stream, Nov 2024)', phases: [1, 2]}
@@ -64,43 +68,43 @@ beliefs:
   - {title: Confidence is historical data, text: 'K – Kudos: Confidence is historical data. (Bologna talk, 2026)', phases: [3, 2]}
 
 steps:
-  collect: "We read {youtube} of his YouTube videos, including The Non-Native Leader podcast, and {linkedin} of his LinkedIn posts: <em>{words} words across {lines} lines.</em> Then we follow one real conversation: a live stream where an English trainer asks him what holds IT people back."
-  transcript: ["A live stream becomes text", "The live stream is transcribed and split into who said what. Some lines were echoed in the live recording, so we follow the clean part."]
-  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the line where Daniele names the vicious circle."]
-  speakers: ["Who said what", "Anna, an English and communication trainer, hosts the stream and asks the questions. Daniele answers from his own years in IT and from the people he coaches."]
-  layer1: "Anna asks: <em>&ldquo;what do you think are the biggest challenges for IT people in learning the languages?&rdquo;</em> Daniele answers: <em>&ldquo;this obsession with perfection… Im not going to put myself out there until Im perfect.&rdquo;</em> These exact lines are the evidence for everything that follows."
-  meaning: "He doesn’t give a grammar tip. He names the belief that keeps people silent, and shows how it feeds itself: you don’t speak because you don’t feel ready, so you never get ready."
-  cue: "When someone says they’ll speak once their English is good enough, Daniele names the loop: <em>&ldquo;you dont speak so you dont improve.&rdquo;</em>"
-  layer2: "He reframes perfection as the problem, not the goal. The response stays linked to the exact line."
-  layer3: "An IT professional who waits until their English is perfect before speaking up in meetings, interviews or calls."
-  layer4: "Perfection comes back again and again in his material, and so does the fix: speak first, simplify the message, lead with the point. It’s the same thread across his podcast, his talks and his posts."
-  layer5: "The purpose is visibility at work: an IT professional who speaks up, gets heard and is seen as the expert they already are."
-  layer6: "<em>Communication over perfection.</em> In his words: &ldquo;Mistakes, …sure, we all make them. But I’d always choose communication over perfection&rdquo; (LinkedIn, 12 Nov 2024, the day of the live stream)."
+  collect: "We read {youtube} of his YouTube videos, including The Non-Native Leader podcast, and {linkedin} of his LinkedIn posts: <em>{words} words across {lines} lines.</em> Then we follow one real conversation: a developer on his podcast describes the moment English got hard, and Daniele answers the way he coaches."
+  transcript: ["An episode becomes text", "The podcast episode is transcribed and split into who said what, line by line."]
+  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the line where Daniele answers Alina."]
+  speakers: ["Who said what", "Alina, a software developer from Ukraine, is the guest. She describes the problem Daniele’s clients bring him. Daniele hosts and answers."]
+  layer1: "Alina: <em>&ldquo;the biggest challenge for me started when I switched… to another project. And there I didn't have any Ukrainian colleagues.&rdquo;</em> Daniele: <em>&ldquo;some people wrongly think that technical terms or the technical language can be hard, but it is not.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  meaning: "He doesn’t give her vocabulary. He moves the problem from the technical English she already has to the real conversation she was avoiding, and names the feeling: stuck in the elevator with some strangers."
+  cue: "When someone says English got hard once the team was truly international, Daniele answers: <em>&ldquo;when it comes to having a conversation… that is different.&rdquo;</em>"
+  layer2: "He reframes where the gap really is: not technical English, but real-time conversation with accents, cultures and humour. The response stays linked to the exact line."
+  layer3: "An IT professional in an international team: daily meetings, a colleague’s joke, someone asking about the weekend, the small talk that can’t be scripted."
+  layer4: "Small talk, accents and spontaneous conversation come back across his podcast, his talks and his posts. Small talk appears in 43 of his sources, accents in 137."
+  layer5: "The purpose is trust and visibility at work: small talk “is often where trust starts” (LinkedIn, Oct 2026)."
+  layer6: "<em>Your technical English is fine. It’s the unscripted moments that expose the gap.</em> His LinkedIn post of 13 Oct 2026, two days before the episode."
 
 cards:
   layer1:
-    cue: "what do you think are the biggest challenges for IT people in learning the languages"
-    move: "its like a vicious circle because you dont speak because you dont feel you are ready"
-    foot: Live stream with Anna Aleksenko &middot; YouTube &middot; 12 Nov 2024
+    cue: "the biggest challenge for me started when I switched… to another project. And there I didn't have any Ukrainian colleagues"
+    move: "some people wrongly think that… the technical language can be hard but it is not"
+    foot: The Non-Native Leader podcast with Alina Kulish &middot; YouTube &middot; 15 Oct 2026
   layer2:
-    cue: Hears that IT people wait to be perfect before they speak
-    move: Names perfection as the trap and the vicious circle it creates
+    cue: Hears English got hard once the team was truly international
+    move: Moves the gap from technical English to real-time conversation
   layer3:
-    title: Waiting to be perfect
-    text: An IT professional who won't speak up in English until it feels perfect, in meetings, interviews or international calls.
-    foot: Situation in {his} material &middot; hesitation and fear of speaking in meetings
+    title: The conversation you can't script
+    text: Daily meetings, a colleague’s joke, someone asking about the weekend. The technical part is fine; the small talk isn’t.
+    foot: Situation in {his} material &middot; fear of speaking in meetings
   layer4:
-    title: Speak first, then improve
-    text: Daniele keeps coming back to perfection as the blocker, and to the same fix&colon; speak first, simplify, lead with the point.
-    foot: Recurring pattern &middot; his podcast, talks and posts
+    title: Small talk isn't small
+    text: Small talk, accents and spontaneous conversation come back across his podcast, talks and posts.
+    foot: Recurring pattern &middot; small talk in 43 sources, accents in 137
   layer5:
-    title: Visible at work
-    text: An IT professional who speaks up with clarity and is seen as the expert they already are.
-    starts: '&ldquo;I’ll speak up when my English is good enough&rdquo;'
-    moves_to: '&ldquo;I say my point clearly, even with mistakes&rdquo;'
+    title: Where trust starts
+    text: Speaking up in the unscripted moments, so colleagues get to know you and trust you.
+    starts: '&ldquo;I join the meeting on time, never early, so I don’t have to talk&rdquo;'
+    moves_to: '&ldquo;I join early and talk, even if it isn’t perfect&rdquo;'
   layer6:
-    quote: Communication over perfection.
-    text: 'In his words: <em>&ldquo;Mistakes, …sure, we all make them. But I’d always choose communication over perfection.&rdquo;</em> (LinkedIn, 12 Nov 2024)'
+    quote: It's the unscripted moments that expose the gap.
+    text: 'In his words: <em>&ldquo;Your technical English is fine. It’s the unscripted moments that expose the gap.&rdquo;</em> (LinkedIn, 13 Oct 2026)'
 
 about:
   sources:
@@ -115,6 +119,7 @@ about:
 
 dd_lead: Daniele's twin would follow these in every answer. They come from his talks, his podcast and his LinkedIn posts, and from his H.A.C.K. framework.
 dos:
+  - ["practise the unscripted moments, not just the technical English", "LinkedIn · Oct 2026"]
   - ["choose communication over perfection", "LinkedIn · Nov 2024"]
   - ["lead with the point, one sentence, one idea", "Bologna talk · 2026"]
   - ["put yourself out there and speak", "live stream · Nov 2024"]
@@ -123,6 +128,7 @@ dos:
   - ["celebrate every small win (Kudos)", "live stream · Nov 2024"]
   - ["rehearse with a voice message before an important event", "live stream · Nov 2024"]
 donts:
+  - ["avoid small talk by joining meetings just on time", "podcast with Alina · Oct 2026"]
   - ["wait until your English is perfect", "live stream · Nov 2024"]
   - ["wait for a certificate before you speak up", "live stream · Nov 2024"]
   - ["use crazy words and get lost mid-sentence", "Bologna talk · 2026"]
