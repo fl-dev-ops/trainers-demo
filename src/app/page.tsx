@@ -84,17 +84,17 @@ export default function Home() {
           <article className="path">
             <div className="path-b">
               <Image
-                src={JOHNNY_DANIELE.face}
-                alt={JOHNNY_DANIELE.name}
+                src="/media/daniele-ponzo-website.jpg"
+                alt="Daniele Ponzo"
                 width={76}
                 height={76}
                 style={{ borderRadius: '50%', objectFit: 'cover' }}
               />
-              <h2>{JOHNNY_DANIELE.name}</h2>
-              <p>Practise speaking up in English at work with Johnny, Daniele Ponzo’s AI practice assistant.</p>
+              <h2>Daniele Ponzo</h2>
+              <p>See how Daniele’s H.A.C.K. method is learned, practise English at work with Johnny, his AI assistant, and try a role play under pressure.</p>
               <div className="row">
                 <Link href="/daniele-ponzo" className="btn btn--strong">
-                  Explore Johnny’s demo
+                  Explore Daniele’s demo
                 </Link>
               </div>
             </div>
