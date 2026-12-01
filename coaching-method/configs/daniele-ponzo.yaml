@@ -1,0 +1,129 @@
+# Daniele Ponzo (business English and communication coach for IT professionals, Rome). Build with:
+#   python build.py build daniele-ponzo
+# Source: lore users/daniele-ponzo: 533 YouTube videos (his channel, incl. The Non-Native Leader podcast) and 1,357
+# LinkedIn post files (about 1,054 unique), indexed (1,890 sources).
+# Exchange: live stream with Anna Aleksenko, English and communication trainer, 12 Nov 2024 (youtube 05jclWCSU9g).
+# Anna asks what the biggest challenges are for IT people learning English; Daniele names the obsession with
+# perfection and the vicious circle (you don't speak because you don't feel ready, so you don't improve), then
+# explains his H.A.C.K. strategy. Anna is speaker_1, Daniele speaker_2. The live-stream transcript echoes some turns,
+# so the window stops before the echoes. His LinkedIn post the same day thanks Anna for the webinar and says
+# "I'd always choose communication over perfection" (the principle).
+# H.A.C.K. (Hone, Action, Collaboration, Kudos) is the phase layer, named in this stream, his Hack Your English video,
+# his 2026 Bologna talk and his own H.A.C.K. avatar framework (shared with us, Dec 2026). Pronouns he/him.
+
+coach:
+  slug: daniele-ponzo
+  name: Daniele
+  full_name: Daniele Ponzo
+  pronouns: [he, him, his]
+
+mobile: true
+
+session:
+  file: youtube/video/2024-11-12-english-for-it-professionals-overcome-language-barriers-boos-05jclWCSU9g.md
+  kind: YouTube · live stream with Anna Aleksenko
+  start: Thats fantastic So you know what youre talking about
+  coach_speaker: speaker_2
+  other: Anna
+  other_role: Host
+  trim:
+    0: what do you think are the biggest challenges
+    1: this obsession with perfection
+    3: its like a vicious circle
+  cue: 0
+  move: 3
+  frames:
+    - ["question", "asking what the biggest challenges are for IT people learning English"]
+    - ["statement", "naming the obsession with perfection: I'm not going to speak until I'm perfect"]
+    - ["statement", "joking that they want to make sure there are no bugs first"]
+    - ["reframe", "calling it a vicious circle: you don't speak, so you don't improve, and waiting for a certificate doesn't work"]
+
+thread:
+  situation: hesitation
+  situation_label: waiting until your English is perfect before you speak up
+  topic: english-speaking-confidence
+  phase: 1
+  belief: 0
+
+default_phase: 1
+phases:
+  - title: Hone
+    keywords: [hone, vocabulary, refactor, phrase, phrases, context, toolkit, simplify, one idea, lead with the point]
+  - title: Action
+    keywords: [action, speak, speaking, practise, practice, put yourself out there, meeting, presentation, mistakes, perfection]
+  - title: Collaboration
+    keywords: [collaboration, feedback, community, listen, colleague, network, interact, adapt, audience]
+  - title: Kudos
+    keywords: [kudos, celebrate, progress, confidence, achievement, small win, wins, look back]
+
+beliefs:
+  - {title: Communication over perfection, text: 'Mistakes, …sure, we all make them. But I’d always choose communication over perfection. (LinkedIn, 12 Nov 2024)', phases: [1, 0]}
+  - {title: Lead with the point, text: 'We want to lead with the point. Ideally one sentence, one idea. (Bologna talk, 2026)', phases: [0, 1]}
+  - {title: No learning without action, text: 'There’s no learning without action. You put yourself out there. There is no other way. (live stream, Nov 2024)', phases: [1, 2]}
+  - {title: Reduce the cognitive load, text: 'Our brain is running over capacity, 120 percent. Find some ways to simplify your message. Do not overthink. (Bologna talk, 2026)', phases: [0, 1]}
+  - {title: Confidence is historical data, text: 'K – Kudos: Confidence is historical data. (Bologna talk, 2026)', phases: [3, 2]}
+
+steps:
+  collect: "We read {youtube} of his YouTube videos, including The Non-Native Leader podcast, and {linkedin} of his LinkedIn posts: <em>{words} words across {lines} lines.</em> Then we follow one real conversation: a live stream where an English trainer asks him what holds IT people back."
+  transcript: ["A live stream becomes text", "The live stream is transcribed and split into who said what. Some lines were echoed in the live recording, so we follow the clean part."]
+  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the line where Daniele names the vicious circle."]
+  speakers: ["Who said what", "Anna, an English and communication trainer, hosts the stream and asks the questions. Daniele answers from his own years in IT and from the people he coaches."]
+  layer1: "Anna asks: <em>&ldquo;what do you think are the biggest challenges for IT people in learning the languages?&rdquo;</em> Daniele answers: <em>&ldquo;this obsession with perfection… Im not going to put myself out there until Im perfect.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  meaning: "He doesn’t give a grammar tip. He names the belief that keeps people silent, and shows how it feeds itself: you don’t speak because you don’t feel ready, so you never get ready."
+  cue: "When someone says they’ll speak once their English is good enough, Daniele names the loop: <em>&ldquo;you dont speak so you dont improve.&rdquo;</em>"
+  layer2: "He reframes perfection as the problem, not the goal. The response stays linked to the exact line."
+  layer3: "An IT professional who waits until their English is perfect before speaking up in meetings, interviews or calls."
+  layer4: "Perfection comes back again and again in his material, and so does the fix: speak first, simplify the message, lead with the point. It’s the same thread across his podcast, his talks and his posts."
+  layer5: "The purpose is visibility at work: an IT professional who speaks up, gets heard and is seen as the expert they already are."
+  layer6: "<em>Communication over perfection.</em> In his words: &ldquo;Mistakes, …sure, we all make them. But I’d always choose communication over perfection&rdquo; (LinkedIn, 12 Nov 2024, the day of the live stream)."
+
+cards:
+  layer1:
+    cue: "what do you think are the biggest challenges for IT people in learning the languages"
+    move: "its like a vicious circle because you dont speak because you dont feel you are ready"
+    foot: Live stream with Anna Aleksenko &middot; YouTube &middot; 12 Nov 2024
+  layer2:
+    cue: Hears that IT people wait to be perfect before they speak
+    move: Names perfection as the trap and the vicious circle it creates
+  layer3:
+    title: Waiting to be perfect
+    text: An IT professional who won't speak up in English until it feels perfect, in meetings, interviews or international calls.
+    foot: Situation in {his} material &middot; hesitation and fear of speaking in meetings
+  layer4:
+    title: Speak first, then improve
+    text: Daniele keeps coming back to perfection as the blocker, and to the same fix&colon; speak first, simplify, lead with the point.
+    foot: Recurring pattern &middot; his podcast, talks and posts
+  layer5:
+    title: Visible at work
+    text: An IT professional who speaks up with clarity and is seen as the expert they already are.
+    starts: '&ldquo;I’ll speak up when my English is good enough&rdquo;'
+    moves_to: '&ldquo;I say my point clearly, even with mistakes&rdquo;'
+  layer6:
+    quote: Communication over perfection.
+    text: 'In his words: <em>&ldquo;Mistakes, …sure, we all make them. But I’d always choose communication over perfection.&rdquo;</em> (LinkedIn, 12 Nov 2024)'
+
+about:
+  sources:
+    - ["YouTube", "@DanielePonzo", "{youtube} videos · The Non-Native Leader podcast"]
+    - ["LinkedIn", "in/daniele-ponzo", "{linkedin} posts"]
+  rows:
+    - ["Type of coach", [["Business English coach", 1], ["Communication coach", 1], ["Ex IT leader", 1]], [["Traditional English teacher", 0], ["Grammar tutor", 0]], "13 years in IT, then coaching: “more like a coaching sort of approach” for interviews, meetings and presentations (live stream, Nov 2024)", "“its not about learning like lists of words” (live stream, Nov 2024)"]
+    - ["Who you coach", [["IT and tech professionals", 1], ["Non-native speakers", 1], ["Mostly Italians", 1]], [["Beginners", 0], ["Native speakers", 0]], "“I work with IT people with IT professionals who need English to excel in their career” (live stream, Nov 2024)", "your learners already use English at work; the gap is speaking under pressure (your H.A.C.K. framework)"]
+    - ["Named frameworks", [["H.A.C.K.", 1], ["Lead with the point", 1], ["One sentence, one idea", 1], ["Easy English for IT", 1]], [["Not enough data yet", 0]], "“its a four step strategy Its hone action collaboration kudos” (live stream, Nov 2024) · Bologna talk 2026 · Easy English for IT in 79 sources", "—"]
+    - ["Programmes", [["Speak Like a Leader Accelerator", 1], ["The Non-Native Leader podcast", 1]], [["Not enough data yet", 0]], "12-week Speak Like a Leader Accelerator (your LinkedIn headline) · The Non-Native Leader in 146 sources", "—"]
+    - ["Your style", [["Speak first", 1], ["Simplify the message", 1], ["Celebrate progress", 1]], [["Perfection first", 0], ["Correct every mistake", 0]], "perfection comes up in 177 of your sources, the cognitive load in 42, kudos in 34", "“I’d always choose communication over perfection” (LinkedIn, Nov 2024)"]
+
+dd_lead: Daniele's twin would follow these in every answer. They come from his talks, his podcast and his LinkedIn posts, and from his H.A.C.K. framework.
+dos:
+  - ["choose communication over perfection", "LinkedIn · Nov 2024"]
+  - ["lead with the point, one sentence, one idea", "Bologna talk · 2026"]
+  - ["put yourself out there and speak", "live stream · Nov 2024"]
+  - ["learn vocabulary in context, not in lists", "live stream · Nov 2024"]
+  - ["refactor your message before you speak", "LinkedIn · Sep 2026"]
+  - ["celebrate every small win (Kudos)", "live stream · Nov 2024"]
+  - ["rehearse with a voice message before an important event", "live stream · Nov 2024"]
+donts:
+  - ["wait until your English is perfect", "live stream · Nov 2024"]
+  - ["wait for a certificate before you speak up", "live stream · Nov 2024"]
+  - ["use crazy words and get lost mid-sentence", "Bologna talk · 2026"]
+  - ["hide at the back of the room or turn off your camera", "LinkedIn · Nov 2024"]
