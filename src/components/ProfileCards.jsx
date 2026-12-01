@@ -7,9 +7,9 @@ const NOTE_COLOURS = ['note--yellow', 'note--pink', 'note--blue', 'note--green']
 // The twin in a notebook, with coloured post-its. Each post-it starts a conversation with the twin in that context.
 // `notes` (optional) replaces the default post-its with explicit ones: [{ label, query }], the first being Ask me anything.
 /**
- * @param {{ trainer: any, livePath: string, questions?: string[], notes?: { label: string, query: Record<string, string> }[], plain?: boolean }} props
+ * @param {{ trainer: any, livePath: string, questions?: string[], notes?: { label: string, query: Record<string, string> }[], plain?: boolean, caption?: string }} props
  */
-export function TwinNotebook({ trainer, livePath, questions, notes: custom, plain = false }) {
+export function TwinNotebook({ trainer, livePath, questions, notes: custom, plain = false, caption }) {
   const notes = custom ?? [{ label: 'Ask me anything', query: { mode: 'ama' } }, ...(questions ?? []).map((q) => ({ label: q, query: { q } }))]
   return (
     <div className="peek peek--nb">
@@ -17,7 +17,7 @@ export function TwinNotebook({ trainer, livePath, questions, notes: custom, plai
         <div className="nb-page nb-page--left">
           <div className="nb-photo">
             <img src={trainer.portrait ?? trainer.face} alt="" />
-            <span className="nb-cap">{trainer.firstName}’s twin</span>
+            <span className="nb-cap">{caption ?? `${trainer.firstName}’s twin`}</span>
           </div>
         </div>
         <div className="nb-page nb-page--right">
