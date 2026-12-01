@@ -1,11 +1,12 @@
-# Yann Thepaut (automotive consultant and trainer, founder of iCARe, UAE). Build with:
+# Yann Thepaut (automotive retail performance consultant, founder of iCARe, UAE). Build with:
 #   python build.py build yann-thepaut
-# Source: lore users/yann-thepaut (lore e070de78): 186 of his own LinkedIn posts (mostly very short), his LinkedIn About,
-# 5 pages of icare-consultancy.com (Internet Archive copy, May 2024; the domain no longer resolves) and 2 French interviews
-# at Jaguar Land Rover launches in Tunisia (2013, 2019). About 2,000 words of English from him: thin, an exception.
-# No coaching conversation exists, so the page follows one of his own posts (session.post_turns), like Natalie's and
-# Shehzad's. Dealer and staff names in his posts are clients: never shown (Lalith's rule), so the post lines used below
-# stop before the dealer's name. Pronouns he/him.
+# v2 (1 Dec 2026), rebuilt on Cathy's chain. Sources: lore users/yann-thepaut (lore 94c5dbfc): his live 2026 website
+# icareconsultancy.netlify.app (website-2026), 15 LinkedIn recommendations (linkedin-recommendations; other people's
+# words, names left out), 186 LinkedIn posts, his 2024 archived site and 2 French interviews.
+# No conversation exists, so the page follows two lines of his own website (session.post_turns): his values
+# ("real needs for change, not symptoms") and his achievements ("measurable, repeatable outcomes").
+# Cathy said 21 recommendations over 15 years: LinkedIn shows 15 received (2008 to 2026), so the page says 15.
+# The principle is Cathy's wording, derived from his two lines: to confirm with Yann. Pronouns he/him.
 
 coach:
   slug: yann-thepaut
@@ -16,108 +17,106 @@ coach:
 mobile: true
 
 session:
-  file: linkedin/posts/2020-12-15-one-of-jaguar-land-rover.md
-  title: Make the customer feel special
-  kind: LinkedIn · 15 Dec 2020
-  other: The standard
-  other_role: The brand standard
+  file: website-2026/icare-home.md
+  title: In his words
+  kind: iCARe website · values & achievements · 2026
+  other: iCARe
+  other_role: His company
   post_turns:
-    - {who: other, text: "One of Jaguar Land Rover key values is to make the customer feel special."}
-    - {who: coach, text: "this value goes way Above and Beyond!"}
+    - {who: coach, text: "Be honest, passionate and rigorous, always seeking the client's real needs for change, not symptoms."}
+    - {who: coach, text: "A track record built on measurable, repeatable outcomes"}
   cue: 0
   move: 1
   frames:
-    - ["statement", "the brand standard: one of Jaguar Land Rover's key values is to make the customer feel special"]
-    - ["reframe", "praising a dealer team that takes that value way above and beyond"]
+    - ["statement", "naming how he works: honest, passionate and rigorous, looking for the client's real needs for change, not symptoms"]
+    - ["statement", "naming how it is judged: a track record of measurable, repeatable outcomes"]
 
 thread:
   situation: customer-experience-excellence
-  situation_label: a dealer team delivering the customer experience
+  situation_label: a problem that shows up as a symptom
   topic: customer-experience
-  phase: 2
+  phase: 0
   belief: 0
 
-default_phase: 2
+default_phase: 0
 phases:
-  - title: Diagnose the business
-    keywords: [audit, audits, standards, compliance, business planning, operating standards, process, warranty, diagnose]
-  - title: Develop the people
-    keywords: [training, trainer, coaching, coach, competency, assessment, recruitment, recruit, team]
-  - title: Deliver the customer experience
-    keywords: [customer, experience, nps, csi, special, satisfaction, facility, showroom, service]
-  - title: Grow sales and service revenue
-    keywords: [sales, funnel, lead, leads, revenue, accessory, accessories, service-to-sales, performance, growth]
-  - title: Build the network
-    keywords: [network, dealer, dealers, distributor, retailer, opening, locations, launch]
+  - title: Diagnose the real need
+    keywords: [audit, audits, standards, root cause, root-cause, diagnose, analysis, evidence, assessment, needs]
+  - title: Tailor the solution
+    keywords: [plan, playbook, process, tailored, journey, funnel, lead, solution, design]
+  - title: Coach the people
+    keywords: [coaching, coach, training, trainer, managers, team, role-plays, competency]
+  - title: Measure the result
+    keywords: [nps, kpi, measurable, results, outcomes, uplift, revenue, conversion, data]
 
 beliefs:
-  - {title: Make the customer feel special, text: 'One of Jaguar Land Rover key values is to make the customer feel special. (his LinkedIn post, Dec 2020)', phases: [2, 1]}
-  - {title: Measure the experience, text: 'Sales and service customer experience training with measurable NPS uplift. (his LinkedIn About)', phases: [2, 3]}
-  - {title: Standards first, text: 'Business planning, audits and standards compliance across Sales, Service and Network Development. (his LinkedIn About)', phases: [0, 4]}
-  - {title: Coach the managers, text: 'One-on-one and group coaching for Sales and Service Managers. (his LinkedIn About)', phases: [1, 0]}
-  - {title: Trust and accountability, text: 'Build trust with our clients to generate repetitive business. Trust, accountability, honesty. (iCARe site)', phases: [1, 2]}
+  - {title: Real needs, not symptoms, text: 'Be honest, passionate and rigorous, always seeking the client’s real needs for change, not symptoms. (iCARe website, 2026)', phases: [0, 1]}
+  - {title: Measurable outcomes, text: 'A track record built on measurable, repeatable outcomes across the region. (iCARe website, 2026)', phases: [3, 2]}
+  - {title: Data, not gut, text: 'Managers who run the business on data, not gut. (iCARe website, coaching)', phases: [2, 3]}
+  - {title: Clear accountability, text: 'Clear accountability: what to fix, by whom, by when. (iCARe website, audits)', phases: [0, 1]}
+  - {title: Advise, the client decides, text: 'iCARe works in an advisory capacity. Decisions and contractual commitments remain with the client. (iCARe website)', phases: [1, 2]}
 
 steps:
-  collect: "We read {linkedin} of his LinkedIn posts, his LinkedIn profile, {web} pages of his company website and his interviews: <em>{words} words across {lines} lines.</em> Yann hasn’t published talks or coaching sessions, so we follow one of his own posts, where he names a brand standard and praises a team that goes beyond it. His interviews are in French; the posts and profile are in English."
-  transcript: ["A post becomes text", "The post is split into its lines: the standard he names, and his comment on it. Dealer and staff names are left out."]
-  trace: ["One line becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the line where Yann names the standard."]
-  speakers: ["Who said what", "There is no second speaker here: Yann names the brand standard himself, then comments on a team that goes beyond it."]
-  layer1: "The standard, as he writes it: <em>&ldquo;One of Jaguar Land Rover key values is to make the customer feel special.&rdquo;</em> His comment on a dealer team: <em>&ldquo;this value goes way Above and Beyond!&rdquo;</em> These exact lines are the evidence for everything that follows."
-  meaning: "Yann doesn’t just restate the standard. He picks out the team that goes beyond it, which is what he trains dealers to do: turn a brand value into the experience a customer actually feels."
-  cue: "When a brand sets a customer standard, Yann looks at who goes beyond it: <em>&ldquo;this value goes way Above and Beyond!&rdquo;</em>"
-  layer2: "He holds teams to the standard and celebrates the ones who exceed it. The response stays linked to the exact line."
-  layer3: "A dealer team delivering the customer experience, in the showroom and in service. In Yann’s material this is the customer experience and the facility the customer walks into."
-  layer4: "Customer experience comes back across his material: in posts praising dealer teams for the best customer experience (2020), in his headline, and in his About, where NPS uplift is one of the things he delivers for clients."
-  layer5: "The purpose is a customer experience that can be measured, in NPS and CSI, in sales and in service."
-  layer6: "<em>Make the customer feel special.</em> In his words: &ldquo;One of Jaguar Land Rover key values is to make the customer feel special&rdquo; (LinkedIn, 15 Dec 2020)."
+  collect: "We read his company website, {recommendation} LinkedIn recommendations people wrote about him, {linkedin} of his LinkedIn posts and his interviews: <em>{words} words across {lines} lines.</em> Yann hasn’t published talks or coaching sessions, so we follow two lines from his own website: how he works, and how he wants it judged."
+  transcript: ["His words become text", "His website is split into its lines. We follow two of them: his values and his achievements."]
+  trace: ["Two lines become a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the lines where Yann says how he works."]
+  speakers: ["Who said what", "Both lines are Yann’s own, from his company website. The recommendations are other people’s words about him, and they only support the pattern."]
+  layer1: "In his words: <em>&ldquo;Be honest, passionate and rigorous, always seeking the client's real needs for change, not symptoms.&rdquo;</em> And: <em>&ldquo;A track record built on measurable, repeatable outcomes.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  meaning: "Yann doesn’t start from the fix. He starts from what is really going on, and he judges the work by numbers that move and keep moving."
+  cue: "When a dealer brings a problem, Yann looks for the real need behind it: <em>&ldquo;real needs for change, not symptoms.&rdquo;</em>"
+  layer2: "He looks past the problem to the need. Before offering a fix, he asks what is really going on, then tailors the solution and measures the result. People who worked with him describe the same habit: he &ldquo;analyse[s] every given situation&rdquo; and &ldquo;makes decisions based on fact and data.&rdquo;"
+  layer3: "A problem that shows up as a symptom: a falling NPS score, an unhappy customer, a missed target. In a dealership, the visible problem is rarely the real one."
+  layer4: "The same belief, everywhere we looked. &ldquo;Real needs&rdquo; appears twice on his website. His older site (2024) said to understand clients’ needs before offering solutions. His contact page asks for &ldquo;the outcome you need.&rdquo; And 15 people, across 18 years of recommendations, describe the same habits: detail, facts and data, analysis, integrity and results."
+  layer5: "Results you can measure. Coaching only counts when the numbers move. In one 18-month programme, &ldquo;every coached dealership recorded substantial NPS gains, some exceeding 80.&rdquo;"
+  layer6: "<em>Find the real need, not the symptom, then prove the fix in the numbers.</em> Built from two of his own lines and confirmed by the people who worked with him. To confirm with Yann."
 
 cards:
   layer1:
-    cue: "One of Jaguar Land Rover key values is to make the customer feel special."
-    move: "With [the dealer team] this value goes way Above and Beyond!"
-    foot: One post &middot; LinkedIn &middot; 15 Dec 2020 &middot; dealer name left out
+    cue: "Be honest, passionate and rigorous, always seeking the client's real needs for change, not symptoms."
+    move: "A track record built on measurable, repeatable outcomes"
+    foot: iCARe website &middot; values &amp; achievements &middot; 2026
   layer2:
-    cue: Sees a brand standard for the customer
-    move: Holds teams to it and celebrates the ones who exceed it
+    cue: A dealer brings a problem
+    move: He looks past the problem to the need, tailors the fix and measures it
   layer3:
-    title: A dealer team delivering the experience
-    text: A showroom or service team turning the brand's customer standard into what the customer actually feels.
-    foot: Situation in {his} material &middot; customer experience in the dealer network
+    title: A problem that shows up as a symptom
+    text: A falling NPS score, an unhappy customer, a missed target. In a dealership, the visible problem is rarely the real one.
+    foot: Situation in {his} material &middot; CX service journey &middot; complaint management
   layer4:
-    title: Customer experience, measured
-    text: Yann keeps coming back to the customer experience, and in his own profile he ties it to measurable NPS uplift.
-    foot: Recurring pattern &middot; his 2020 posts, his headline and his About
+    title: The same belief, everywhere we looked
+    text: “Real needs” twice on his website, “clients needs” on his 2024 site, “the outcome you need” on his contact page, and 15 recommendations that describe the same habits.
+    foot: Website 2024 &amp; 2026 &middot; 15 LinkedIn recommendations
   layer5:
-    title: An experience you can measure
-    text: Customer experience in sales and service that shows up in the NPS and CSI scores.
-    starts: '&ldquo;We meet the brand standard&rdquo;'
-    moves_to: '&ldquo;Our customers feel special, and the scores show it&rdquo;'
+    title: Results you can measure
+    text: Coaching only counts when the numbers move. In one 18-month programme, every coached dealership recorded substantial NPS gains, some exceeding 80.
+    starts: '&ldquo;We fixed the complaint.&rdquo;'
+    moves_to: '&ldquo;We fixed what the customer really needed, and the score shows it.&rdquo;'
   layer6:
-    quote: Make the customer feel special.
-    text: 'In his words: <em>&ldquo;One of Jaguar Land Rover key values is to make the customer feel special.&rdquo;</em> (LinkedIn, 15 Dec 2020)'
+    quote: Find the real need, not the symptom, then prove the fix in the numbers.
+    text: 'Built from two of his own lines and confirmed by the people who worked with him. <em>To confirm with Yann.</em>'
 
 about:
   sources:
-    - ["LinkedIn", "in/yannthepaut", "{linkedin} posts · profile"]
-    - ["Website", "icare-consultancy.com (archived)", "{web} pages"]
+    - ["Website", "icareconsultancy.netlify.app · 2024 archive", "{web} pages"]
+    - ["LinkedIn", "in/yannthepaut", "{linkedin} posts · {recommendation} recommendations"]
   rows:
-    - ["Type of coach", [["Automotive consultant", 1], ["Retail trainer", 1], ["Founder of iCARe", 1]], [["Generic business coach", 0], ["Product specialist", 0]], "your headline: Automotive Consultant & Trainer · BMW Group Certified Retail Trainer · founded iCARe in 2021", "everything you deliver is for OEMs, distributors and dealer groups (your About)"]
-    - ["Region", [["UAE", 1], ["GCC", 1], ["Europe and North Africa", 1]], [["Not enough data yet", 0]], "29 years in automotive, 20 in the Middle East · roles across Europe, the GCC and North Africa (your About)", "your material doesn't say where you don't work"]
-    - ["Experience", [["Jaguar Land Rover", 1], ["Lotus", 1], ["DaimlerChrysler", 1], ["Renault", 1]], [["Not enough data yet", 0]], "senior roles across Sales, Marketing, Service and Parts, Network Development and Audit (your About) · Regional Performance Manager MENA at JLR (iCARe site)", "—"]
-    - ["What you deliver", [["Audits and standards", 1], ["Customer experience and NPS", 1], ["Coaching managers", 1], ["Sales funnel and leads", 1]], [["One-size-fits-all solutions", 0]], "business planning, audits, CX training with NPS uplift, funnel and lead management, coaching for sales and service managers, competency assessments (your About)", "iCARe: the ability to understand clients' needs and offer various solutions (iCARe site)"]
-    - ["Your values", [["Trust", 1], ["Accountability", 1], ["Honesty", 1]], [["Not enough data yet", 0]], "Trust, Accountability, Honesty (iCARe site)", "—"]
-    - ["Your style", [["Not enough data yet", 0]], [["Not enough data yet", 0]], "your posts are short and mostly celebrate teams and launches", "start calibration to see more of how you coach"]
+    - ["Type of coach", [["Retail performance consultant", 1], ["Manufacturer-certified retail trainer", 1], ["Founder of iCARe", 1]], [["Generic business coach", 0], ["Decision-maker for the client", 0]], "“Automotive retail performance consultancy” · “manufacturer-certified retail trainer” (your website, 2026)", "“iCARe works in an advisory capacity… Decisions and contractual commitments remain with the client” (your website)"]
+    - ["Region", [["GCC", 1], ["Europe", 1], ["North Africa", 1]], [["Not enough data yet", 0]], "29+ years in automotive, 20 in the Middle East; GCC as primary delivery zone (your website)", "your material doesn't say where you don't work"]
+    - ["Experience", [["Jaguar Land Rover", 1], ["Lotus", 1], ["Renault", 1], ["DaimlerChrysler", 1]], [["Not enough data yet", 0]], "senior roles across Sales, Marketing, Service & Parts and Audit; $10M a year less non-value-adding warranty cost at JLR MENA (your website)", "—"]
+    - ["What you deliver", [["Audits and standards", 1], ["CX journeys and NPS", 1], ["Coaching managers", 1], ["Funnel and leads", 1]], [["One-size-fits-all fixes", 0], ["Gut-feel management", 0]], "twelve areas of expertise in four pillars (your website, 2026)", "“optimally tailored solutions” · “Managers who run the business on data, not gut” (your website)"]
+    - ["Your values", [["Honest", 1], ["Passionate", 1], ["Rigorous", 1]], [["Treating symptoms", 0]], "“Be honest, passionate and rigorous” (your website, 2026)", "“always seeking the client's real needs for change, not symptoms” (your website, 2026)"]
+    - ["How others see you", [["Detail", 1], ["Facts and data", 1], ["Integrity", 1], ["Results", 1]], [["Not enough data yet", 0]], "of 15 recommendations: detail in 6, results or goals in 7, integrity, transparency or candour in 4, facts and data in 2, analysis in 3", "—"]
 
-dd_lead: Yann's twin would follow these in every answer. They come from his LinkedIn posts and profile and from iCARe's website. There is little of him speaking in English, so they stay close to what he has written.
+dd_lead: Yann's twin would follow these in every answer. They come from his company website and are backed by what the people who worked with him say.
 dos:
-  - ["make the customer feel special", "LinkedIn post · Dec 2020"]
-  - ["measure the customer experience in NPS and CSI", "LinkedIn About"]
-  - ["check the operating standards and processes first", "iCARe site · internal audit"]
-  - ["coach sales and service managers one to one", "LinkedIn About"]
-  - ["understand the client's needs before offering a solution", "iCARe site"]
-  - ["celebrate the teams that go above and beyond", "LinkedIn posts · 2020"]
+  - ["look for the real need, not the symptom", "iCARe website · values · 2026"]
+  - ["find the root cause, with an owner and a due date", "iCARe website · audits"]
+  - ["run the business on data, not gut", "iCARe website · coaching"]
+  - ["tailor the solution to the client", "iCARe website · mission"]
+  - ["prove it with measurable, repeatable outcomes", "iCARe website · achievements"]
+  - ["make accountability clear: what, by whom, by when", "iCARe website · audits"]
 donts:
-  - ["treat the brand standard as the finish line", "LinkedIn post · Dec 2020"]
-  - ["offer one solution for every dealer", "iCARe site"]
-  - ["judge people without their job description", "iCARe site · assessments"]
-  - ["break trust with the client", "iCARe site · values"]
+  - ["fix the symptom and call it solved", "iCARe website · values"]
+  - ["promise results you can't measure", "iCARe website · achievements"]
+  - ["decide for the client", "iCARe website · how we deliver"]
+  - ["let a lead or a complaint go unowned", "iCARe website · funnel and complaints"]
