@@ -751,3 +751,15 @@ YANN_THEPAUT.sources = [
     ['Jaguar Land Rover launch in Tunisia', 'Interview in French, 2013'],
   ]],
 ]
+
+JOHNNY_DANIELE.sourceSummary = '533 YouTube videos and podcast episodes · 1,000+ LinkedIn posts'
+JOHNNY_DANIELE.sources = [
+  ['YouTube', '533 videos', [
+    ['Daniele Ponzo on YouTube', 'His channel, including The Non-Native Leader podcast'],
+    ['English for IT Professionals', 'Live stream with Anna Aleksenko, Nov 2024'],
+    ['English for Tech Professionals', 'His Bologna talk on the H.A.C.K. framework, 2026'],
+  ]],
+  ['LinkedIn', '1,000+ posts', [
+    ['Daniele Ponzo on LinkedIn', 'His own posts, 2023 to 2026'],
+  ]],
+]

@@ -93,7 +93,7 @@ export default function Home() {
               <h2>{JOHNNY_DANIELE.name}</h2>
               <p>Practise speaking up in English at work with Johnny, Daniele Ponzo’s AI practice assistant.</p>
               <div className="row">
-                <Link href="/johnny-daniele" className="btn btn--strong">
+                <Link href="/daniele-ponzo" className="btn btn--strong">
                   Explore Johnny’s demo
                 </Link>
               </div>
