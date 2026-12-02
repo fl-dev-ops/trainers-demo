@@ -294,6 +294,23 @@ export const ROB_SNOEIJEN = {
   },
 }
 
+export const SASCHA_WINTER = {
+  id: 'sascha-winter',
+  name: 'Sascha Winter',
+  // The agent answers the welcome-page starter as the first message (needs starter_reply in agents.json).
+  starterInRoom: true,
+  firstName: 'Sascha',
+  initials: 'SW',
+  participantName: 'User',
+  face: '/media/sascha-winter-headshot.jpg',
+  portrait: '/media/sascha-winter-portrait.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about presenting and public speaking',
+    scenario: 'Sascha’s AI twin will help you with presenting, public speaking and leading with confidence. It was made only for this demo and is not a replacement for Sascha.',
+  },
+}
+
 export const YANN_THEPAUT = {
   id: 'yann-thepaut',
   name: 'Yann Thepaut',
@@ -761,5 +778,20 @@ JOHNNY_DANIELE.sources = [
   ]],
   ['LinkedIn', '1,000+ posts', [
     ['Daniele Ponzo on LinkedIn', 'His own posts, 2023 to 2026'],
+  ]],
+]
+
+SASCHA_WINTER.sourceSummary = '126 LinkedIn posts · 3 videos and interviews · 3 website pages'
+SASCHA_WINTER.sources = [
+  ['LinkedIn', '126 posts and 2 videos', [
+    ['Sascha Winter on LinkedIn', 'His own posts, Dec 2024 to 2026'],
+  ]],
+  ['Video', '2 videos and interviews', [
+    ['I belong to this region', 'His YouTube channel, 2026'],
+    ['Dubai Eye 103.8', 'Radio interview, 2012'],
+  ]],
+  ['Website', '3 pages', [
+    ['tippstraining.com', 'TIPPS: Training In Presentations & Public Speaking'],
+    ['TIPPS Academy', 'His expert profile'],
   ]],
 ]
