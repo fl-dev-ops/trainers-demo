@@ -30,6 +30,8 @@ export const JAMEEL = {
 export const PRATHOSH = {
   id: 'prathosh',
   name: 'Prathosh A P',
+  // The agent answers the course post-it as the first message (starter_reply in agents.json).
+  starterInRoom: true,
   firstName: 'Prathosh',
   initials: 'PA',
   face: '/media/prathosh-face.jpg',
