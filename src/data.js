@@ -783,13 +783,13 @@ JOHNNY_DANIELE.sources = [
   ]],
 ]
 
-SASCHA_WINTER.sourceSummary = '126 LinkedIn posts · 3 videos and interviews · 3 website pages'
+SASCHA_WINTER.sourceSummary = '284 LinkedIn posts · 14 videos and interviews · 3 website pages'
 SASCHA_WINTER.sources = [
-  ['LinkedIn', '126 posts and 2 videos', [
-    ['Sascha Winter on LinkedIn', 'His own posts, Dec 2024 to 2026'],
+  ['LinkedIn', '284 posts', [
+    ['Sascha Winter on LinkedIn', 'His own posts, 2020 to 2026'],
   ]],
-  ['Video', '2 videos and interviews', [
-    ['I belong to this region', 'His YouTube channel, 2026'],
+  ['Video', '14 videos and interviews', [
+    ['My Inner Confidence', 'His YouTube channel, 13 videos, 2025 to 2026'],
     ['Dubai Eye 103.8', 'Radio interview, 2012'],
   ]],
   ['Website', '3 pages', [
