@@ -6,9 +6,11 @@ import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { Eye, Sparkle } from '@/components/Icons.jsx'
 
-const DOUBTS = [
-  'Why do we minimise empirical risk instead of the true risk?',
-  'How does the kernel trick help an SVM?',
+/* Course post-its (Lalith, 3 Dec 2026): the course line goes in as the learner's first message and the twin
+   greets with "Hi, I'm Prathosh's AI twin, and I've been created to help you with the ... course" (starter_reply). */
+const COURSES = [
+  'Ask me about Mathematical Foundations of Machine Learning',
+  'Ask me about Deep Generative Models',
 ]
 
 export default function Welcome() {
@@ -42,7 +44,7 @@ export default function Welcome() {
           </article>
 
           <article className="path">
-            <TwinNotebook trainer={PRATHOSH} livePath="/prathosh/live" questions={DOUBTS} />
+            <TwinNotebook trainer={PRATHOSH} livePath="/prathosh/live" questions={COURSES} />
             <div className="path-b">
               <h2>Meet the interactive twin</h2>
               <p>Pick a post-it to ask a doubt, or ask your own.</p>
