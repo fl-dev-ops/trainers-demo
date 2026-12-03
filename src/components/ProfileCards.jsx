@@ -5,9 +5,9 @@ import Link from 'next/link'
 const NOTE_COLOURS = ['note--yellow', 'note--pink', 'note--blue', 'note--green']
 
 // The twin in a notebook, with coloured post-its. Each post-it starts a conversation with the twin in that context.
-// `notes` (optional) replaces the default post-its with explicit ones: [{ label, query }], the first being Ask me anything.
+// `notes` (optional) replaces the default post-its with explicit ones: [{ label, query, aria? }], the first being Ask me anything. `aria` is an optional spoken label.
 /**
- * @param {{ trainer: any, livePath: string, questions?: string[], notes?: { label: string, query: Record<string, string> }[], plain?: boolean, caption?: string }} props
+ * @param {{ trainer: any, livePath: string, questions?: string[], notes?: { label: string, query: Record<string, string>, aria?: string }[], plain?: boolean, caption?: string }} props
  */
 export function TwinNotebook({ trainer, livePath, questions, notes: custom, plain = false, caption }) {
   const notes = custom ?? [{ label: 'Ask me anything', query: { mode: 'ama' } }, ...(questions ?? []).map((q) => ({ label: q, query: { q } }))]
@@ -26,7 +26,7 @@ export function TwinNotebook({ trainer, livePath, questions, notes: custom, plai
               key={n.label}
               href={{ pathname: livePath, query: n.query }}
               className={'note ' + NOTE_COLOURS[i % NOTE_COLOURS.length] + (i === 0 && !plain ? ' note--ama' : '')}
-              aria-label={plain ? 'Talk by ' + n.label.toLowerCase() : i === 0 ? 'Ask me anything' : 'Ask: ' + n.label}
+              aria-label={n.aria ?? (plain ? 'Talk by ' + n.label.toLowerCase() : i === 0 ? 'Ask me anything' : 'Ask: ' + n.label)}
             >
               {plain || i === 0 ? n.label : '“' + n.label + '”'}
             </Link>

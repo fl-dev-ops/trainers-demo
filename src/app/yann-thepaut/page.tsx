@@ -50,10 +50,10 @@ export default function Welcome() {
             </div>
           </article>
           <article className="path">
-            <TwinNotebook trainer={{ ...YANN_THEPAUT, portrait: YANN_THEPAUT.face }} livePath="/yann-thepaut/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
+            <TwinNotebook trainer={{ ...YANN_THEPAUT, portrait: YANN_THEPAUT.face }} livePath="/yann-thepaut/live" plain notes={[{ label: 'QnA', aria: 'Ask Yann’s twin a question', query: { mode: 'ama' } }, { label: 'Role play review', aria: 'Review your role play session with Yann’s twin', query: { mode: 'review' } }]} />
             <div className="path-b">
               <h2>Ask {YANN_THEPAUT.firstName}’s twin live</h2>
-              <p>Choose how to talk with {YANN_THEPAUT.firstName}’s twin: text, voice or video.</p>
+              <p>Ask {YANN_THEPAUT.firstName}’s twin a question, or review your role play session with it.</p>
               <div className="row">
                 <Link href="/yann-thepaut/live" className="btn btn--strong card-link">Start asking</Link>
                 <span className="meta">{YANN_THEPAUT.room.kind}</span>
