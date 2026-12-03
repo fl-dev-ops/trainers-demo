@@ -85,3 +85,7 @@ opens "About you".
 - Dot positions are by topic, from the index tags, not by embeddings.
 - Phases and beliefs are written, not mined. The page calls them "derived"; keep them grounded in the coach's
   material.
+
+
+## Leaving screens out (`skip`, 4 Dec 2026)
+Add `skip: [about, transcript, speakers, meaning, cue]` to a config to drop those screens: About you, the two Read screens ("His words become text", "Who said what") and the two Follow screens ("What happened next?", "What <coach> does in response"). The walk-through jumps over them, the top rail hides empty chapters and renumbers (Collect, Read, Understand, Do's & Don'ts), and their captions and the `about:` block are no longer required. This is the standard for new pages, starting with Sascha Winter. Configs without `skip` build exactly as before.

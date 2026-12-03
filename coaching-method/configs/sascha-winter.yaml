@@ -1,0 +1,118 @@
+# Sascha Winter. Build with:
+#   python build.py build sascha-winter
+# Source: lore users/sascha-winter: 284 LinkedIn posts, 14 YouTube videos, 3 website pages, 1 profile document (about 32k words, an exception to the 100k bar).
+# Exchange: his LinkedIn post of 19 Oct 2026 "The most common question I've been asked in 21 years of coaching executives across the GCC".
+# None of his videos has a usable exchange (the second speakers are Michael Bay clips, not clients). A real question and answer inside the post:
+# the executives' question, "How do I stop being nervous?", and his answer, "you don't". Built with session.post_turns.
+# Standard from 4 Dec 2026 (Lalith): the page leaves out five screens (About you, Read 1 and 2, Follow 1 and 2), see skip below.
+# Pronouns he/him/his.
+
+coach:
+  slug: sascha-winter
+  name: Sascha
+  full_name: Sascha Winter
+  pronouns: [he, him, his]
+
+mobile: true
+
+# Screens left out of the walk-through (standard from 4 Dec 2026): about, transcript, speakers, meaning, cue.
+skip: [about, transcript, speakers, meaning, cue]
+
+session:
+  file: linkedin/posts/2026-10-19-the-most-common-question-ive.md
+  title: How do I stop being nervous?
+  kind: LinkedIn · most common question
+  other: Executive
+  other_role: Executive
+  post_turns:
+    - {who: other, text: "How do I stop being nervous?"}
+    - {who: coach, text: "My answer surprises people: you don't."}
+    - {who: coach, text: "The best speakers I've worked with still feel the adrenaline. What changed is what they do with it."}
+    - {who: coach, text: "Nerves mean you care. Channel them, don't fight them."}
+  cue: 0
+  move: 1
+  frames:
+    - ["question", "asking how to stop being nervous"]
+    - ["reframe", "answering that you don't: the goal is not to stop"]
+    - ["statement", "even the best speakers still feel the adrenaline"]
+    - ["reframe", "nerves mean you care, so channel them"]
+
+thread:
+  situation: public-speaking-anxiety
+  topic: managing-nerves
+  phase: 2
+  belief: 0
+
+default_phase: 1
+phases:
+  - title: Prepare before the moment
+    keywords: [preparation, prepare, rehearsal, rehearse, practice, structure, opening, openings, message, clarity, storytelling, story, data]
+  - title: Hold the room
+    keywords: [executive, presence, pausing, pause, silence, listening, body, language, delivery, voice, audience, connection, engagement]
+  - title: Use the nerves
+    keywords: [nerves, nervous, anxiety, fear, confidence, stage, imposter, syndrome, freezing, adrenaline]
+  - title: Speak under pressure
+    keywords: [crisis, media, statement, update, bridging, apology, journalist, interview, difficult, redundancy, announcement]
+  - title: Lead across cultures
+    keywords: [gcc, cross, cultural, multinational, culture, region, expansion, gender, inclusion, leadership]
+  - title: Make it stick
+    keywords: [call, action, persuasion, persuasive, recognition, feedback, coaching, development, workshop, training]
+
+beliefs:
+  - {title: Nerves mean you care, text: 'Nerves mean you care. Channel them, don''t fight them.', phases: [2, 1]}
+  - {title: A pause is control, text: 'A pause signals control.', phases: [1, 2]}
+  - {title: Presence is a choice, text: 'Presence is not a personality type. It is a set of choices you can practise', phases: [1, 0]}
+  - {title: The first hour counts, text: 'The first hour shapes how people judge the next month.', phases: [3, 1]}
+  - {title: Reliability beats eloquence, text: 'Reliability rebuilds trust faster than eloquence.', phases: [3, 1]}
+  - {title: Practise before you need it, text: 'The time to practise this is before you need it.', phases: [0, 3]}
+
+steps:
+  collect: "We read {youtube} of his YouTube videos, {linkedin} of his LinkedIn posts and {web} pages of his websites: <em>{words} words across {lines} lines.</em> From this collection, we follow one LinkedIn post, where he answers the question he hears most: how do I stop being nervous?"
+  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the exact moment Sascha answered the question he hears most."]
+  layer1: "The post opens with the question he is asked most: <em>&ldquo;How do I stop being nervous?&rdquo;</em> His answer comes straight after: <em>&ldquo;My answer surprises people: you don’t.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "He doesn’t promise to remove the fear. He changes what it means, then gives three things to do with it. The response stays linked to the exact moment."
+  layer3: "A speaker feels the racing heart and wants it to stop. In Sascha’s material this shows up as <em>public speaking anxiety</em>."
+  layer4: "Sascha keeps coming back to what a speaker does with the nerves: <em>nerves</em> or <em>nervous</em> comes up in 13 of his sources, across his posts, videos and website."
+  layer5: "The purpose is to move speakers from fighting the nerves to channelling them."
+  layer6: "<em>Nerves mean you care. Channel them, don’t fight them.</em> This is the principle behind Sascha’s reply."
+
+cards:
+  layer1:
+    cue: How do I stop being nervous?
+    move: "My answer surprises people: you don’t."
+    foot: Two exact lines &middot; one post &middot; back to back
+  layer2:
+    cue: Asks how to stop being nervous
+    move: Says you don’t, and shows what to do with the adrenaline instead
+  layer3:
+    title: Nervous before you speak
+    text: The speaker feels the heart race before stepping up, and wants the feeling to stop.
+    foot: Situation in {his} material &middot; &ldquo;public speaking anxiety&rdquo; in 4 sources
+  layer4:
+    title: What to do with the nerves
+    text: Sascha keeps coming back to reframing the adrenaline, owning the first 30 seconds and talking to one person at a time.
+    foot: Recurring pattern &middot; nerves or nervous in 13 sources
+  layer5:
+    title: Channel the nerves, don’t fight them
+    text: Stop trying to switch the nerves off. Turn the energy into focus, starting with a strong opening.
+    starts: 'Fighting the nerves'
+    moves_to: 'Channelling them'
+  layer6:
+    quote: Nerves mean you care. Channel them, don't fight them.
+    text: 'The same idea runs through his other posts: <em>&ldquo;A pause signals control.&rdquo;</em>'
+
+dd_lead: Sascha's twin follows these in every answer. They come from patterns that run through his posts, videos and website.
+dos:
+  - ["reframe the racing heart as readiness", "LinkedIn · “That's your body getting you ready to perform, not a warning sign”"]
+  - ["rehearse your opening until it is automatic", "LinkedIn · “Own the first 30 seconds”"]
+  - ["pause before you start, after your key point and instead of a filler", "LinkedIn · “Three places I ask every speaker to pause on purpose”"]
+  - ["ask one sharp question before you give your view", "LinkedIn · “Ask first”"]
+  - ["lead with the conclusion, then the reasons", "LinkedIn · “Lead with the conclusion”"]
+  - ["say what you know, what you don’t know yet and when you will update", "LinkedIn · the three-part update"]
+donts:
+  - ["try to get rid of the nerves", "LinkedIn · “My answer surprises people: you don't”"]
+  - ["fill every gap with “um” and “so”", "LinkedIn · “a pause you didn't trust”"]
+  - ["speculate when the facts are not in", "LinkedIn · “Guessing is”"]
+  - ["wait for every fact before you say anything in a crisis", "LinkedIn · “while you wait, someone else tells the story for you”"]
+  - ["say anything you may have to take back in the second statement", "LinkedIn · “never say anything in the first statement”"]
+  - ["soften your point with “just” and “sort of”", "LinkedIn · “Cut the softeners”"]

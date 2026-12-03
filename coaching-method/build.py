@@ -498,13 +498,16 @@ def resolve(cfg, story):
             title, body = v
         elif isinstance(v, str):
             body = v
+        if body is None and key in (cfg.get('skip') or []):
+            body = ''                       # a screen that is left out needs no caption
         if body is None:
             die(f'steps.{key} needs a caption (see configs/darren-mitchell.yaml).')
         steps[key] = {'t': fmt(title), 'b': fmt(body)}
     extra = {'switch': fmt(cfg['switch'])} if cfg.get('switch') else {}  # optional: [{label, href, current}] one page per persona, switched from every screen
     return {**extra, 'coach': {'name': co['name'], 'full_name': co['full_name'], 'slug': co['slug'], 'pronouns': [he, him, his]},
             'session': {'other_role': cfg['session'].get('other_role', cfg['session']['other'])},
-            'steps': steps, 'cards': fmt(cfg['cards']), 'about': fmt(cfg['about']),
+            'steps': steps, 'cards': fmt(cfg['cards']), 'about': fmt(cfg.get('about') or {'sources': [], 'rows': []}),
+            'skip': list(cfg.get('skip') or []),  # optional screens to leave out: about, transcript, speakers, meaning, cue
             'dos': fmt(cfg.get('dos') or cfg['personas'][0]['dos']),
             'donts': fmt(cfg.get('donts') or cfg['personas'][0]['donts']),
             'personas': fmt(cfg.get('personas', [])),  # optional: [{label, dd_lead, dos, donts}] shown as tabs on Do's & Don'ts

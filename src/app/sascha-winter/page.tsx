@@ -16,7 +16,7 @@ const ROLE_PLAY = {
   persona: { role: 'Radio journalist', name: 'Claire Dawson', photo: '/media/sascha-roleplay-claire.jpg', behaviour: ['Direct & Challenging'], speaking: ['Formal', 'Short questions'], text: 'Business journalist on a live Dubai morning show, originally from London. Fair, well prepared, and doesn’t accept “no comment”.' },
 }
 
-/* Sascha Winter (TIPPS, Dubai). Methodology card to come (Lalith, 2 Dec 2026: methodology waits for the new page changes). */
+/* Sascha Winter (TIPPS, Dubai). Methodology card added 4 Dec 2026: the page leaves out About you, Read 1 and 2 and Follow 1 and 2 (new standard). */
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -36,6 +36,19 @@ export default function Welcome() {
           </div>
         </div>
         <div className="paths">
+          <article className="path">
+            <div className="peek peek--fig peek--pyr" aria-hidden="true">
+              <img src="/media/sascha-winter-pyramid.jpg" alt="" />
+              <span className="peek-k">Coaching methodology</span>
+            </div>
+            <div className="path-b">
+              <h2>Your coaching method, which the twin learns from</h2>
+              <p>See how the twin was built from {SASCHA_WINTER.firstName}’s coaching, layer by layer.</p>
+              <div className="row">
+                <Link href="/sascha-winter/methodology" className="btn btn--strong card-link">See how it learns</Link>
+              </div>
+            </div>
+          </article>
           <article className="path">
             <TwinNotebook trainer={{ ...SASCHA_WINTER, portrait: SASCHA_WINTER.face }} livePath="/sascha-winter/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
             <div className="path-b">

@@ -38,6 +38,7 @@ header b{color:var(--l1);font-weight:600}
 #psw .ptab small{margin-left:8px;font:500 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
 #psw .ptab[aria-selected=true]{color:#1b1712;background:var(--l1);font-weight:600;cursor:default}
 #rail{display:flex;gap:28px}
+#rail .ch[hidden]{display:none}
 #rail .ch{display:flex;flex-direction:column;gap:9px;align-items:flex-start;transition:color .5s}
 #rail .ch.on{color:var(--ink)}
 #rail .ch.done{color:var(--dim)}
@@ -484,15 +485,16 @@ const KIND = {youtube: ['YouTube video', 'yt', 'YouTube'], linkedin: ['LinkedIn 
 /* ================= the states ================= */
 const P = CF.steps;
 const CH = ['Collect', 'About you', 'Read', 'Follow', 'Understand', 'Do’s & Don’ts'];
+const SKIP = new Set(CF.skip || []);       // optional: screens left out of the walk-through (about, transcript, speakers, meaning, cue)
 const STATES = [
   {ch: -1},
-  {ch: 0, ...P.collect, stat: [T.conversations, `sources · ${(T.words / 1e6).toFixed(1)}m words`]},
-  {ch: 1, ab: true},                       // About you comes straight after Collect (standard from 17 Nov 2026)
-  {ch: 2, ...P.transcript},
-  {ch: 2, ...P.speakers},
+  {ch: 0, ...P.collect, stat: [T.conversations, `sources · ${T.words >= 1e6 ? (T.words / 1e6).toFixed(1) + 'm' : Math.round(T.words / 1e3) + 'k'} words`]},
+  {ch: 1, ab: true, skip: SKIP.has('about')},   // About you comes straight after Collect (standard from 17 Nov 2026)
+  {ch: 2, ...P.transcript, skip: SKIP.has('transcript')},
+  {ch: 2, ...P.speakers, skip: SKIP.has('speakers')},
   {ch: 2, ...P.layer1, stat: [T.actions, 'lines spoken or written'], lvl: 1},
-  {ch: 3, ...P.meaning, stat: [S.frames.length, `frames from these ${L.length} lines`]},
-  {ch: 3, ...P.cue},
+  {ch: 3, ...P.meaning, stat: [S.frames.length, `frames from these ${L.length} lines`], skip: SKIP.has('meaning')},
+  {ch: 3, ...P.cue, skip: SKIP.has('cue')},
   {ch: 4, ...P.layer2, stat: [T.frames, `substantive lines by ${NM}`], lvl: 2},
   {ch: 4, ...P.layer3, stat: [T.tactics, 'situations'], lvl: 3},
   {ch: 4, ...P.layer4, stat: [T.scenes, 'recurring topics'], lvl: 4},
@@ -501,6 +503,8 @@ const STATES = [
   {ch: 4, ...P.trace, lvl: 7},
   {ch: 5, fd: true},
 ];
+const CHV = CH.map((_, c) => c).filter(c => c === 0 || STATES.some(s => s.ch === c && !s.skip));   // chapters with at least one screen
+const chNo = c => pad(CHV.indexOf(c) + 1);
 const N = STATES.length, ST_L1 = STATES.findIndex(s => s.lvl === 1), ST_L2 = STATES.findIndex(s => s.lvl === 2);
 const ST_FR = ST_L1 + 1, ST_CUE = ST_L1 + 2, ST_AB = STATES.findIndex(s => s.ab);
 
@@ -520,8 +524,9 @@ const stage = $('#stage');
 const rail = $('#rail');
 CH.forEach((name, c) => {
   const el = document.createElement('div'); el.className = 'ch';
-  el.innerHTML = `<span>${pad(c + 1)} ${name}</span><span class="dots">${
-    STATES.map((s, i) => s.ch === c ? `<i data-i="${i}" class="hit"></i>` : '').join('')}</span>`;
+  if (!CHV.includes(c)) el.hidden = true;
+  el.innerHTML = `<span>${CHV.includes(c) ? chNo(c) + ' ' : ''}${name}</span><span class="dots">${
+    STATES.map((s, i) => s.ch === c && !s.skip ? `<i data-i="${i}" class="hit"></i>` : '').join('')}</span>`;
   rail.appendChild(el);
 });
 
@@ -571,7 +576,7 @@ $('#legend').innerHTML = `<div class="plabel">This exchange, layer by layer</div
 // about you
 const A = CF.about;
 $('#ab').innerHTML = `<div class="lead">
-    <div class="kick">${pad(STATES[ST_AB].ch + 1)} · About you</div>
+    <div class="kick">${chNo(STATES[ST_AB].ch)} · About you</div>
     <h1>Where we found you</h1>
     <p>${CF.about_lead || 'Your twin starts from what you have already shared in public.'}</p>
     <div class="found">${A.sources.map(([k, where, meta]) => `<div><b>${k}</b> ${where}<em>✓</em><small>${meta}</small></div>`).join('')}</div>
@@ -676,7 +681,9 @@ const cls = (sel, c, on) => $(sel).classList.toggle(c, !!on);
 const CAM = {1: [.62, .82, -1.0, 790, 520], 2: [.44, .8, -.78, 790, 530], 3: [.4, .78, -.52, 790, 520], 4: [.37, .76, -.28, 790, 505],
              5: [.4, .76, -.05, 790, 490], 6: [.44, .74, .12, 790, 470], 7: [.5, .7, 0, 840, 470]};
 function go(i) {
-  i = Math.max(0, Math.min(N - 1, i)); if (i === cur) return;
+  i = Math.max(0, Math.min(N - 1, i));
+  if (STATES[i].skip) { const d = i >= cur ? 1 : -1; while (STATES[i].skip) i += d; }   // a left-out screen: move on in the direction we were going
+  if (i === cur) return;
   const prev = cur; cur = i; const st = STATES[i], now = performance.now();
   // the lines drop from the transcript onto the floor
   fly = null;
@@ -691,7 +698,7 @@ function go(i) {
   cap.classList.add('out');
   if (i > 0 && !st.fd && !st.ab) setTimeout(() => {
     if (cur !== i) return;
-    $('#kick').textContent = `${pad(st.ch + 1)} · ${CH[st.ch]}`;
+    $('#kick').textContent = `${chNo(st.ch)} · ${CH[st.ch]}`;
     $('#title').innerHTML = st.t; $('#body').innerHTML = st.b; cap.classList.remove('out');
   }, 380);
   if (st.stat) { countTo(st.stat[0]); $('#unit').textContent = st.stat[1]; }
