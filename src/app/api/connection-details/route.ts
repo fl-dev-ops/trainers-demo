@@ -57,7 +57,7 @@ export async function POST(request: Request) {
     if (typeof body.starter === "string") {
       starter = body.starter.replace(/\s+/g, " ").trim().slice(0, 300);
     }
-    if (body.opener === "ama") opener = "ama";
+    if (body.opener === "ama" || body.opener === "review") opener = body.opener;
     if (body.mode === "text" || body.mode === "voice") mode = body.mode;
   } catch {
     return Response.json({ error: "Invalid JSON body" }, { status: 400 });

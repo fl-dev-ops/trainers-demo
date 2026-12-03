@@ -53,7 +53,9 @@ function LiveEntry({ trainer }: { trainer: Trainer }) {
   const starterInRoom = Boolean(trainer.starterInRoom && starter)
   // "Ask me anything" on the welcome page (?mode=ama) asks the agent for its AMA opening.
   const ama = Boolean(trainer.starterInRoom && !starter && searchParams.get('mode') === 'ama')
-  const roomScoped = starterInRoom || ama
+  // "Role play review" (?mode=review) asks the agent for its review opening (the profile needs review_reply in agents.json).
+  const review = Boolean(trainer.starterInRoom && !starter && searchParams.get('mode') === 'review')
+  const roomScoped = starterInRoom || ama || review
   // How the user talks to the twin: text (chat only), voice (mic, no avatar) or video (the default). Read once.
   const [talk] = useState<'text' | 'voice' | 'video'>(() => {
     const m = searchParams.get('mode')
@@ -77,7 +79,7 @@ function LiveEntry({ trainer }: { trainer: Trainer }) {
     fetch('/api/connection-details', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: trainer.participantName ?? PARTICIPANT_NAME, profile: trainer.id, ...(starterInRoom ? { starter } : {}), ...(ama ? { opener: 'ama' } : {}), ...(talk !== 'video' ? { mode: talk } : {}) }),
+      body: JSON.stringify({ name: trainer.participantName ?? PARTICIPANT_NAME, profile: trainer.id, ...(starterInRoom ? { starter } : {}), ...(ama ? { opener: 'ama' } : {}), ...(review ? { opener: 'review' } : {}), ...(talk !== 'video' ? { mode: talk } : {}) }),
     })
       .then(async (response) => {
         const payload = await response.json().catch(() => null)
@@ -99,7 +101,7 @@ function LiveEntry({ trainer }: { trainer: Trainer }) {
         console.error(`[EXT-API:connection-details] event=failure elapsed_ms=${Date.now() - startedAt}`, caught)
         setError(caught instanceof Error ? caught.message : 'Could not start the role play.')
       })
-  }, [storageKey, trainer.id, starter, starterInRoom, ama, roomScoped, talk])
+  }, [storageKey, trainer.id, starter, starterInRoom, ama, review, roomScoped, talk])
 
   if (connection) return <RolePlay connection={connection} scenario={SCENARIO} trainer={trainer} starter={starterInRoom ? null : starter} starterInRoom={roomScoped} talk={talk} />
 
