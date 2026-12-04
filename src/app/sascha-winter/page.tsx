@@ -8,12 +8,12 @@ import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
 const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
-/* Role play: a hotel GM's live radio interview after a viral complaint, built on Sascha's crisis and media rules. Third person. */
+/* Role play 2 (4 Dec 2026): a client conversation in the GCC, built on Sascha's post "In the GCC, trust comes before the deck". Third person. */
 const ROLE_PLAY = {
-  slug: 'the-live-radio-interview',
-  title: 'The live radio interview',
-  coachee: { role: 'Hotel General Manager', text: 'The General Manager of a five-star hotel in Dubai, live on the radio the morning after a guest’s complaint video went viral.', practises: ['Facts, not guesses', 'Bridging to your message', 'No “off the record”'] },
-  persona: { role: 'Radio journalist', name: 'Claire Dawson', photo: '/media/sascha-roleplay-claire.jpg', behaviour: ['Direct & Challenging'], speaking: ['Formal', 'Short questions'], text: 'Business journalist on a live Dubai morning show, originally from London. Fair, well prepared, and doesn’t accept “no comment”.' },
+  slug: 'the-boutique-client',
+  title: 'The boutique client',
+  coachee: { role: 'Boutique associate', text: 'A sales associate at a Swiss watch boutique in Dubai Mall, welcoming an Emirati client who has stopped at a watch priced at AED 48,000.', practises: ['Relationship first', 'Respect the decision-maker', 'Read the “inshallah”'] },
+  persona: { role: 'Customer', name: 'Khalid Al Mansoori', photo: '/media/sascha-roleplay-khalid.jpg', behaviour: ['Warm but Cautious', 'Skeptical & Reserved'], speaking: ['Formal', 'Short answers'], text: 'Senior executive in Dubai who already owns two luxury watches. Polite, unhurried and warm once trust is built. He will not decide on a first visit.' },
 }
 
 /* Sascha Winter (TIPPS, Dubai). Methodology card added 4 Dec 2026: the page leaves out About you, Read 1 and 2 and Follow 1 and 2 (new standard). */
