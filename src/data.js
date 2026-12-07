@@ -321,8 +321,8 @@ export const CECILIA_PELLET_MANY = {
   firstName: 'Cécilia',
   initials: 'CP',
   participantName: 'User',
-  face: '/media/cecilia-pellet-many-headshot.jpg',
-  portrait: '/media/cecilia-pellet-many-headshot.jpg',
+  face: '/media/cecilia-pellet-many-headshot-v2.jpg',
+  portrait: '/media/cecilia-pellet-many-portrait-v2.jpg',
   room: {
     kind: 'Ask me anything · Demo',
     title: 'Ask about speaking English at work',
