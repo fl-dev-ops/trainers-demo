@@ -1,0 +1,123 @@
+# Cécilia Pellet-Many (Hackcent, Geneva). Build with:
+#   python build.py build cecilia-pellet-many
+# Source: lore users/cecilia-pellet-many (lore d8a7d30d): 322 LinkedIn posts about her work (mostly French), 2 YouTube
+# videos (TEDx Annecy 2020, CCI Geneva 2022, both French), 3 LinkedIn video clips, 19 pages of hackcent.ch (English):
+# about 58k of her own words, an exception to the 100k bar.
+# Exchange: her LinkedIn post of 28 Aug 2025 "Quel est le lien entre un sablier et un résultat de 90 sur 100": a learner
+# answers every question in one word; Cécilia brings an hourglass, every answer must last one turn of it; the learner's
+# message the next day (in English) "Thanks for the personal challenge tonight. I had to be kicked off my comfort zone."
+# Her only filmed exchange (2023-05-09, correcting a learner's self-introduction) is too short and fragmentary.
+# Quotes are French except the learner's line and the website lines; frames give the English.
+# Standard from 4 Dec 2026: five screens left out (skip). Pronouns she/her.
+
+coach:
+  slug: cecilia-pellet-many
+  name: Cécilia
+  full_name: Cécilia Pellet-Many
+  pronouns: [she, her, her]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+session:
+  file: linkedin/posts/2025-08-28-quel-est-le-lien-entre.md
+  title: The learner who answered in one word
+  kind: LinkedIn · 28 Aug 2025 · French
+  other: The problem
+  other_role: The problem
+  post_turns:
+    - {who: coach, text: "Quand on lui pose une question elle répond avec la même efficacité."}
+    - {who: coach, text: "Alors pour l’amener à passer au niveau supérieur, on a dû sortir les grands moyens: le sablier."}
+    - {who: coach, text: "Chaque réponse un tour de sablier obligatoire."}
+    - {who: coach, text: "Sur le coup, c’est le choc. Je la sens bousculée, un peu perdue et je vois que c’est dur d’aller chercher les idées et de s’exprimer enfin."}
+    - {who: other, text: "Thanks for the personal challenge tonight. I had to be kicked off my comfort zone."}
+  cue: 0
+  move: 2
+  frames:
+    - ["statement", "the learner answers every question the same efficient way: in one word (translated from French)"]
+    - ["statement", "to take her to the next level, Cécilia brings out the big tool: an hourglass"]
+    - ["instruction", "every answer must last one full turn of the hourglass"]
+    - ["observation", "it's a shock at first: hard to find the ideas and finally speak"]
+    - ["reflection", "the learner thanks her the next day: she had to be pushed out of her comfort zone"]
+
+thread:
+  situation: understanding-english-but-struggling-to-speak
+  situation_label: a learner who answers in one word
+  topic: english-oral-practice
+  phase: 2
+  belief: 0
+
+default_phase: 2
+phases:
+  - title: Set a clear goal
+    keywords: [goal, goals, objective, objectives, smart, objectifs, objectif, career, interview, entretien, job]
+  - title: Learn the sounds
+    keywords: [pronunciation, phonetics, accent, sounds, prononciation, phonétique, sons, accent-reduction]
+  - title: Practise out loud
+    keywords: [practice, practise, speaking, oral, pratique, pratiquer, parler, immersion, speakathon, fluency]
+  - title: Dare to speak
+    keywords: [confidence, confiance, fear, peur, mistakes, erreur, perfect, parfait, comfort, blocage, oser]
+  - title: Perform for real
+    keywords: [pitch, presentation, présentation, public, speaking, prise, parole, networking, réseautage, storytelling]
+  - title: Keep it going
+    keywords: [regular, régulier, agenda, routine, habit, follow, coaching, feedback, supervised, progress, progrès]
+
+beliefs:
+  - {title: Practice makes it stick, text: 'STUDYING WITHOUT PRACTICING MEANS NOTHING', phases: [2, 3]}
+  - {title: Learn by doing, text: 'we only learn by doing', phases: [2, 4]}
+  - {title: Leave your comfort zone, text: 'Be ready to get out of your comfort zone!', phases: [3, 2]}
+  - {title: Sounds first, text: 'Great pronunciation changes everything.', phases: [1, 3]}
+  - {title: An accent has a price, text: 'if your accent doesn’t make you money, it probably cost you some.', phases: [1, 4]}
+  - {title: Practise till you make it, text: 'Practice it till you make it', phases: [2, 5]}
+
+steps:
+  collect: "We read {youtube} of her videos, {linkedin} of her LinkedIn posts and {web} pages of her website: <em>{words} words across {lines} lines.</em> From this collection, we follow one LinkedIn post about a learner who answered every question in one word."
+  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment Cécilia brought out the hourglass."]
+  layer1: "The post names the problem: <em>&ldquo;Quand on lui pose une question elle répond avec la même efficacité. En 1 mot.&rdquo;</em> (when asked a question, she answers in one word). Cécilia’s answer: <em>&ldquo;Chaque réponse un tour de sablier obligatoire.&rdquo;</em> (every answer, one turn of the hourglass). These exact lines are the evidence for everything that follows."
+  layer2: "She doesn’t correct the short answers. She changes the rule of the game so the learner has to keep speaking. The response stays linked to the exact moment."
+  layer3: "The learner understands English and does the homework fast, but gives one-word answers when she has to speak. In Cécilia’s material this shows up as <em>understanding English but struggling to speak</em>."
+  layer4: "Cécilia keeps coming back to speaking practice: <em>practice</em> or <em>pratique</em> comes up in 53 of her sources, across her posts, videos and website."
+  layer5: "The purpose is to move learners from short, safe answers to really speaking, out of their comfort zone."
+  layer6: "<em>Studying without practising means nothing.</em> This is the principle behind Cécilia’s hourglass."
+
+cards:
+  layer1:
+    cue: Quand on lui pose une question elle répond avec la même efficacité.
+    move: Chaque réponse un tour de sablier obligatoire.
+    foot: Two exact lines &middot; one post &middot; translated on the step
+  layer2:
+    cue: Answers every question in one word
+    move: Brings an hourglass so every answer lasts one full turn
+  layer3:
+    title: Understands, but answers in one word
+    text: The learner follows everything and studies fast, but speaks as little as possible when asked a question.
+    foot: Situation in {his} material &middot; speaking is the problem
+  layer4:
+    title: Practice, out loud
+    text: 'Cécilia keeps coming back to speaking practice in real situations: immersion, games, role plays and challenges.'
+    foot: Recurring pattern &middot; practice or pratique in 53 sources
+  layer5:
+    title: From safe answers to real speaking
+    text: Stop answering just enough. Take the time to find the ideas and say them, even if it feels hard at first.
+    starts: 'One-word answers'
+    moves_to: 'Really speaking'
+  layer6:
+    quote: Studying without practising means nothing.
+    text: 'The same idea runs through her website: <em>&ldquo;we only learn by doing&rdquo;</em>.'
+
+dd_lead: Cécilia's twin follows these in every answer. They come from patterns that run through her posts, videos and website.
+dos:
+  - ["give every answer time: one full turn of the hourglass", "LinkedIn · “Chaque réponse un tour de sablier obligatoire”"]
+  - ["say what you can do in English, with your level and a real example", "LinkedIn · “Donnez plutôt votre niveau”"]
+  - ["put your practice sessions in your calendar", "LinkedIn · “Rien n'existe tant qu'il n'est pas dans l'agenda”"]
+  - ["learn the sounds first", "Website · “LESSON NUMBER 1 : A PRONONCIATION COURSE”"]
+  - ["practise in real situations: simulations, role plays, debates", "Website · “we only learn by doing”"]
+  - ["give yourself the right to make mistakes", "LinkedIn · “Et si vous vous donniez le droit à l’erreur?”"]
+donts:
+  - ["answer in one word", "LinkedIn · “En 1 mot.”"]
+  - ["say “a little” when asked if you speak English", "LinkedIn · “Ne dites pas: \"Un peu.\"”"]
+  - ["study grammar and vocabulary without ever using them", "Website · “STUDYING WITHOUT PRACTICING MEANS NOTHING”"]
+  - ["wait until you are perfect before you speak", "LinkedIn · “Vous voulez être parfait. Et c’est ce qui vous empêche de bien parler anglais.”"]
+  - ["count on an app alone", "LinkedIn · “Duolingo ou le mythe de l’apprentissage solo”"]
+  - ["go “free style” when something is at stake", "LinkedIn · “si on veut obtenir ce qu’on veut, il faudrait se préparer”"]

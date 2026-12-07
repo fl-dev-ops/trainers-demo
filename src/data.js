@@ -313,6 +313,23 @@ export const SASCHA_WINTER = {
   },
 }
 
+export const CECILIA_PELLET_MANY = {
+  id: 'cecilia-pellet-many',
+  name: 'Cécilia Pellet-Many',
+  // The agent answers the welcome-page starter as the first message (needs starter_reply in agents.json).
+  starterInRoom: true,
+  firstName: 'Cécilia',
+  initials: 'CP',
+  participantName: 'User',
+  face: '/media/cecilia-pellet-many-headshot-v2.jpg',
+  portrait: '/media/cecilia-pellet-many-portrait-v2.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about speaking English at work',
+    scenario: 'Cécilia’s AI twin will help you speak English at work with more confidence, work on your accent, and prepare pitches, presentations and job interviews in English. It was made only for this demo and is not a replacement for Cécilia.',
+  },
+}
+
 export const YANN_THEPAUT = {
   id: 'yann-thepaut',
   name: 'Yann Thepaut',
@@ -795,5 +812,20 @@ SASCHA_WINTER.sources = [
   ['Website', '3 pages', [
     ['tippstraining.com', 'TIPPS: Training In Presentations & Public Speaking'],
     ['TIPPS Academy', 'His expert profile'],
+  ]],
+]
+
+CECILIA_PELLET_MANY.sourceSummary = '322 LinkedIn posts · 5 videos · 19 website pages'
+CECILIA_PELLET_MANY.sources = [
+  ['LinkedIn', '322 posts', [
+    ['Cécilia Pellet-Many on LinkedIn', 'Her own posts about her work, 2018 to 2026, mostly in French'],
+  ]],
+  ['Video', '5 videos', [
+    ['TEDx Annecy', 'Vos oreilles sont racistes (Your ears are racist), 2020'],
+    ['CCI Geneva', 'Interview, 2022'],
+    ['LinkedIn videos', '3 short clips of her teaching and presenting The Speakathon'],
+  ]],
+  ['Website', '19 pages', [
+    ['hackcent.ch', 'Hackcent: business English, accent reduction, presentations and public speaking'],
   ]],
 ]
