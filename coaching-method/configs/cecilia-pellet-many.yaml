@@ -78,7 +78,7 @@ steps:
   layer2: "She doesn’t correct the short answers. She changes the rule of the game so the learner has to keep speaking. The response stays linked to the exact moment."
   layer3: "The learner understands English and does the homework fast, but gives one-word answers when she has to speak. In Cécilia’s material this shows up as <em>understanding English but struggling to speak</em>."
   layer4: "Cécilia keeps coming back to speaking practice: <em>practice</em> or <em>pratique</em> comes up in 53 of her sources, across her posts, videos and website."
-  layer5: "The purpose is to move learners from short, safe answers to really speaking, out of their comfort zone."
+  layer5: "The purpose is to move learners from one-word answers to a real voice, out of their comfort zone."
   layer6: "<em>Studying without practising means nothing.</em> This is the principle behind Cécilia’s hourglass."
 
 cards:
@@ -98,10 +98,10 @@ cards:
     text: 'Cécilia keeps coming back to speaking practice in real situations: immersion, games, role plays and challenges.'
     foot: Recurring pattern &middot; practice or pratique in 53 sources
   layer5:
-    title: From safe answers to real speaking
+    title: From one-word answers to a real voice
     text: Stop answering just enough. Take the time to find the ideas and say them, even if it feels hard at first.
     starts: 'One-word answers'
-    moves_to: 'Really speaking'
+    moves_to: 'A real voice'
   layer6:
     quote: Studying without practising means nothing.
     text: 'The same idea runs through her website: <em>&ldquo;we only learn by doing&rdquo;</em>.'
