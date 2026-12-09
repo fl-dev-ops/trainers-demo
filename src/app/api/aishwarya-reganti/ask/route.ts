@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { askAishwarya, type Turn } from '@/lib/aishwarya-reganti/twin'
+import { askAishwarya, OpenRouterError, type Turn } from '@/lib/aishwarya-reganti/twin'
 
 export const revalidate = 0
 
@@ -17,6 +17,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ reply }, { headers: { 'Cache-Control': 'no-store' } })
   } catch (error) {
     console.error('[aishwarya-reganti] ask failed', error)
-    return NextResponse.json({ error: 'The twin could not answer just now. Try again.' }, { status: 502 })
+    const upstream = error instanceof OpenRouterError ? String(error.status) : 'none'
+    return NextResponse.json(
+      { error: 'The twin could not answer just now. Try again.' },
+      { status: 502, headers: { 'x-upstream-status': upstream } },
+    )
   }
 }
