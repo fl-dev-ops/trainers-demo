@@ -21,9 +21,11 @@ export async function askAishwarya(turns: Turn[], askerName?: string, extraSyste
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      model: process.env.OPENROUTER_MODEL || 'google/gemini-2.5-flash',
+      // google/gemini-2.5-flash was retired on OpenRouter (404), which made every Slack reply fall back to the error line.
+      model: process.env.OPENROUTER_MODEL || 'google/gemini-3.5-flash',
+      reasoning: { effort: 'minimal' },
       temperature: 0.4,
-      max_tokens: 600,
+      max_tokens: 1500,
       messages: [{ role: 'system', content: system }, ...history],
     }),
   })
