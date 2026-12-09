@@ -313,6 +313,21 @@ export const SASCHA_WINTER = {
   },
 }
 
+export const WERNER_HESS = {
+  id: 'werner-hess',
+  name: 'Werner Hess',
+  firstName: 'Werner',
+  initials: 'WH',
+  participantName: 'User',
+  face: '/media/werner-hess-headshot.jpg',
+  portrait: '/media/werner-hess-headshot.jpg',
+  room: {
+    kind: 'Methodology · Demo',
+    title: 'How Werner’s twin learns',
+    scenario: 'Methodology and role play demo. There is no live twin for Werner yet (no recording of his voice).',
+  },
+}
+
 export const CECILIA_PELLET_MANY = {
   id: 'cecilia-pellet-many',
   name: 'Cécilia Pellet-Many',
@@ -756,6 +771,7 @@ ALBANDERY_ALASHI.sources = [
 ]
 
 
+WERNER_HESS.sourceSummary = '2 books · 15 of his papers · 32 Carpedia documents and web pages'
 ROB_SNOEIJEN.sourceSummary = '14 LinkedIn posts · 90 website pages and book excerpts · 7 videos'
 ROB_SNOEIJEN.sources = [
   ['Book', 'Sales-ABC (2022)', [

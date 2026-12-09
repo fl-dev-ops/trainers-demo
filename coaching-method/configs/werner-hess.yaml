@@ -1,0 +1,126 @@
+# Werner Hess. Build with:
+#   python build.py build werner-hess
+# Source: lore users/werner-hess: 49 documents, all written (no video, podcast or original LinkedIn posts exist).
+# His own bylined writing is about 43k words (The A-Z of Sales Success, The Science of Selling ch. 4, his Carpedia papers),
+# plus about 31k of Carpedia company material. Under the 100k bar: an exception, not a new rule.
+# Exchange: The Science of Selling, chapter 4 (Relationship Centered Selling), the Exploring step. A customer bristles at the
+# salesperson's questions ("what's that got to do with you!?") and Werner shows the answer: stay matter-of-fact, turn the heat
+# down with a story from your own experience, then lead on with the next question. Every line is his own wording
+# (session.post_turns; the lore file was reflowed into paragraphs so each line matches).
+# Standard from 4 Dec 2026: five screens left out (skip below). Pronouns he/him/his.
+
+coach:
+  slug: werner-hess
+  name: Werner
+  full_name: Werner Hess
+  pronouns: [he, him, his]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+session:
+  file: website/carpedia-co-za-tsos-chapter4-pdf.md
+  title: What's that got to do with you?
+  kind: The Science of Selling · chapter 4
+  other: Customer
+  other_role: Customer
+  post_turns:
+    - {who: other, text: "What’s that got to do with you!?"}
+    - {who: coach, text: "Do not be surprised, nor show your surprise"}
+    - {who: coach, text: "Effective exploring needs to be conducted with confidence so as to appear very matter-of-fact, making it non-intrusive."}
+    - {who: coach, text: "Step back a bit and relate a story that has to do with your own experience within a specific area in question."}
+    - {who: coach, text: "Now that you mention die valve blockages, we find that a cooling ring built into the die valve reduces the amount of die cleaning operations significantly."}
+    - {who: coach, text: "What would you say are your key challenges in splicing?"}
+  cue: 0
+  move: 3
+  frames:
+    - ["pushback", "asking what business the salesperson has asking"]
+    - ["instruction", "don't be surprised, and don't show it"]
+    - ["instruction", "keep exploring, calmly and matter-of-fact"]
+    - ["reframe", "turn the heat down with a story from your own experience"]
+    - ["example", "shares what worked for another plant"]
+    - ["question", "leads the conversation on to the next area"]
+
+thread:
+  situation: customer-bristles-at-questions
+  situation_label: a customer who bristles at your questions
+  topic: relationship-selling
+  phase: 2
+  belief: 0
+
+default_phase: 2
+phases:
+  - title: Connecting
+    keywords: [connecting, connect, introduction, rapport, first, impression, body, language, appointment]
+  - title: Positioning
+    keywords: [positioning, credibility, proposition, propositions, unique, value, elevator, introduction]
+  - title: Exploring
+    keywords: [exploring, explore, needs, discovering, questions, questioning, problems, inquiry, qualification]
+  - title: Projecting
+    keywords: [projecting, project, analogy, calculation, business, case, opportunity, imagination]
+  - title: Presenting
+    keywords: [presenting, presentation, proposal, proposals, credentials, role, players]
+  - title: Negotiating
+    keywords: [negotiating, negotiation, price, pricing, discount, discounting, rebates, objections]
+  - title: Concluding
+    keywords: [concluding, closing, close, decision, delivery, implementation, relationship, retention]
+
+beliefs:
+  - {title: Needs first, text: 'Effective selling is all about identifying needs and positioning solutions.', phases: [2, 1]}
+  - {title: A two-way exchange, text: 'A conversation isn’t a one-way street – it is an exchange of information which benefits both parties.', phases: [2, 3]}
+  - {title: Customers don't want to be sold to, text: 'The secret is that your customers don''t want to be sold to!', phases: [0, 2]}
+  - {title: Not a negotiation, text: 'The relationship you have with your customers, however, should never be allowed to deteriorate into a negotiation.', phases: [5, 6]}
+  - {title: The customer closes, text: 'In relationship-focused worlds, the ‘closing’ is normally done by the customer – it is their decision.', phases: [6, 4]}
+  - {title: Sell the value, text: 'Price is what you pay. Value is what you get.', phases: [5, 3]}
+
+steps:
+  collect: "We read {web} of his books, papers and web pages: <em>{words} words across {lines} lines.</em> He doesn't post or record videos, so his method lives in his writing. From this collection, we follow one moment in his book <em>The Science of Selling</em>, where a customer pushes back on the salesperson's questions."
+  trace: ["One pushback becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment in his book where a customer bristles at a question."]
+  layer1: "Mid-way through exploring, the customer bristles: <em>&ldquo;What’s that got to do with you!?&rdquo;</em> Werner’s advice comes straight after: <em>&ldquo;Do not be surprised, nor show your surprise.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "He doesn’t back off and he doesn’t push harder. He turns the heat down with a short story from his own experience, then leads the conversation on to the next question. The response stays linked to the exact moment."
+  layer3: "The salesperson asks about the customer’s business and the customer feels interrogated. In Werner’s material this shows up as <em>a customer who bristles at your questions</em>."
+  layer4: "Werner keeps coming back to exploring needs before offering anything: <em>explore</em> or <em>exploring</em> appears in 11 of his sources, from his books to his Carpedia papers."
+  layer5: "The purpose is to move salespeople from pushing a product to exploring the customer’s needs."
+  layer6: "<em>Effective selling is all about identifying needs and positioning solutions.</em> This is the principle behind Werner’s advice."
+
+cards:
+  layer1:
+    cue: What’s that got to do with you!?
+    move: Do not be surprised, nor show your surprise.
+    foot: Two exact lines &middot; one book &middot; back to back
+  layer2:
+    cue: Bristles at the salesperson’s questions
+    move: Stays matter-of-fact, shares a story from his own experience, then asks the next question
+  layer3:
+    title: The customer feels interrogated
+    text: The salesperson asks about the customer’s business, and the customer pushes back on being questioned.
+    foot: Situation in {his} material &middot; from The Science of Selling, chapter 4
+  layer4:
+    title: Explore before you offer
+    text: Werner keeps coming back to conversational questions, confirming the problem, then high-gain questions that turn a problem into a need.
+    foot: Recurring pattern &middot; explore or exploring in 11 sources
+  layer5:
+    title: From pushing a product to exploring needs
+    text: Stop pitching. Ask, listen and share relevant experience until the customer sees the need for themselves.
+    starts: 'Pushing a product'
+    moves_to: 'Exploring needs'
+  layer6:
+    quote: Effective selling is all about identifying needs and positioning solutions.
+    text: 'The same idea runs through his books: <em>&ldquo;A conversation isn’t a one-way street.&rdquo;</em>'
+
+dd_lead: Werner's twin follows these in every answer. They come from patterns that run through his books and papers.
+dos:
+  - ["use an effective conversion process", "The A-Z of Sales Success · “Do: Use an effective conversion process”"]
+  - ["ask conversational questions, not interrogations", "The Science of Selling · “so as not to appear like an interrogator”"]
+  - ["start with the general and work your way to the specific", "The Science of Selling · effective exploring points"]
+  - ["restate the need before you project the value", "The Science of Selling · “a good start to the process of projecting is to restate the need”"]
+  - ["put a number on the value", "The Science of Selling · “every 10% of gain in output will be worth $40,000 per day”"]
+  - ["sell the value", "The A-Z of Sales Success · “Price is what you pay. Value is what you get.”"]
+donts:
+  - ["just wing it", "The A-Z of Sales Success · “Don’T: Just wing it”"]
+  - ["assume that you know what the customer wants", "The A-Z of Sales Success · “Discover his needs!”"]
+  - ["present the proposal if the customer is not ready to buy", "The A-Z of Sales Success · “Don’T: Present the proposal if the customer is not ready”"]
+  - ["discount indiscriminately", "The A-Z of Sales Success · “Don’T: Discount indiscriminately”"]
+  - ["turn negotiations into an adversarial contest", "The A-Z of Sales Success · “Don’T: Turn negotiations in an adversarial contest of minds”"]
+  - ["try a trial close before they have made up their minds", "The Science of Selling · the ‘trial close’"]
