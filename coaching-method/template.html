@@ -742,6 +742,7 @@ function go(i) {
 let numCur = 0, numAnim = 0;
 function countTo(v) {
   const from = numCur, t0 = performance.now(), id = ++numAnim;
+  if (v < from) { numAnim++; numCur = v; $('#num').textContent = fmt(v); return; }  // counting down flashes in-between numbers: jump
   const tick = now => {
     if (id !== numAnim) return;
     const p = Math.min(1, (now - t0) / 1100), e = 1 - Math.pow(1 - p, 3);

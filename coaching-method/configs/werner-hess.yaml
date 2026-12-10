@@ -19,6 +19,8 @@ mobile: true
 
 skip: [about, transcript, speakers, meaning, cue]
 
+intro_kick: One moment from his book, followed all the way through
+
 session:
   file: website/carpedia-co-za-tsos-chapter4-pdf.md
   title: What's that got to do with you?
@@ -75,10 +77,10 @@ beliefs:
   - {title: Sell the value, text: 'Price is what you pay. Value is what you get.', phases: [5, 3]}
 
 steps:
-  collect: "We read {web} of his books, papers and web pages: <em>{words} words across {lines} lines.</em> He doesn't post or record videos, so his method lives in his writing. From this collection, we follow one moment in his book <em>The Science of Selling</em>, where a customer pushes back on the salesperson's questions."
+  collect: "We read {web} of his books, papers and web pages: <em>{words} words across {lines} lines.</em> His method lives in his writing. From this collection, we follow one moment in his book <em>The Science of Selling</em>, where a customer pushes back on the salesperson's questions."
   trace: ["One pushback becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment in his book where a customer bristles at a question."]
-  layer1: "Mid-way through exploring, the customer bristles: <em>&ldquo;What’s that got to do with you!?&rdquo;</em> Werner’s advice comes straight after: <em>&ldquo;Do not be surprised, nor show your surprise.&rdquo;</em> These exact lines are the evidence for everything that follows."
-  layer2: "He doesn’t back off and he doesn’t push harder. He turns the heat down with a short story from his own experience, then leads the conversation on to the next question. The response stays linked to the exact moment."
+  layer1: "Mid-way through exploring, the customer bristles: <em>&ldquo;What’s that got to do with you!?&rdquo;</em> In the same breath, Werner advises: <em>&ldquo;Do not be surprised, nor show your surprise.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "He stays calm and matter-of-fact. If the customer tenses up, he turns the heat down with a short story from his own experience, then leads the conversation on to the next topic. The response stays linked to the exact moment."
   layer3: "The salesperson asks about the customer’s business and the customer feels interrogated. In Werner’s material this shows up as <em>a customer who bristles at your questions</em>."
   layer4: "Werner keeps coming back to exploring needs before offering anything: <em>explore</em> or <em>exploring</em> appears in 11 of his sources, from his books to his Carpedia papers."
   layer5: "The purpose is to move salespeople from pushing a product to exploring the customer’s needs."
@@ -91,7 +93,7 @@ cards:
     foot: Two exact lines &middot; one book &middot; back to back
   layer2:
     cue: Bristles at the salesperson’s questions
-    move: Stays matter-of-fact, shares a story from his own experience, then asks the next question
+    move: Stays matter-of-fact. If needed, turns the heat down with a story, then moves on.
   layer3:
     title: The customer feels interrogated
     text: The salesperson asks about the customer’s business, and the customer pushes back on being questioned.
