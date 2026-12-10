@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { WERNER_HESS } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
-import OfferSteps from '@/components/OfferSteps.jsx'
+import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
@@ -75,7 +75,7 @@ export default function Welcome() {
           </article>
         </div>
         <TrustFooter twin={WERNER_HESS} />
-        <OfferSteps />
+        <CommercialOffer />
       </div>
     </section>
   )

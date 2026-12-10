@@ -64,8 +64,8 @@ export default function Welcome() {
             </div>
           </article>
         </div>
-        <TrustFooter twin={ALBANDERY_ALASHI} />
         <OfferSteps />
+        <TrustFooter twin={ALBANDERY_ALASHI} />
       </div>
     </section>
   )
