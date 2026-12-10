@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { AISHWARYA_REGANTI } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
-import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
+import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 import SlackDemo from './SlackDemo.jsx'
 
@@ -14,6 +14,9 @@ const STEPS = [
 ]
 
 const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
+
+/* Invite link to the Problem-First-AI mock course workspace (Lalith, 10 Dec 2026). Slack invite links can expire: renew it here if the button stops working. */
+const SLACK_INVITE = 'https://join.slack.com/t/problem-first-ai-007/shared_invite/zt-4i5sn0vrm-uYC6FYURB4kjpUYyLFdtPA'
 
 /* Aishwarya's role play on the role-play dashboard. Third person. */
 const ROLE_PLAYS = [
@@ -54,13 +57,15 @@ export default function Welcome() {
             </div>
           </article>
           <article className="path">
-            <TwinNotebook trainer={{ ...AISHWARYA_REGANTI, portrait: AISHWARYA_REGANTI.face }} livePath="/aishwarya-reganti/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
+            <div className="peek peek--fig peek--pyr" aria-hidden="true">
+              <img src="/media/aishwarya-slack-workspace.jpg" alt="" />
+            </div>
             <div className="path-b">
-              <h2>Ask {AISHWARYA_REGANTI.firstName}’s twin live</h2>
-              <p>Choose how to talk with {AISHWARYA_REGANTI.firstName}’s twin: text, voice or video.</p>
+              <h2>Ask {AISHWARYA_REGANTI.firstName}’s twin in Slack</h2>
+              <p>Join the Problem-First-AI workspace and mention @Aishwarya’s twin in #chai_and_ai. It answers in a thread, in text or as a voice note.</p>
               <div className="row">
-                <Link href="/aishwarya-reganti/live" className="btn btn--strong card-link">Start asking</Link>
-                <span className="meta">{AISHWARYA_REGANTI.room.kind}</span>
+                <a href={SLACK_INVITE} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Open the Slack workspace</a>
+                <span className="meta">Opens Slack</span>
               </div>
             </div>
           </article>
