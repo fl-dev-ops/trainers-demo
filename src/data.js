@@ -328,6 +328,21 @@ export const WERNER_HESS = {
   },
 }
 
+export const DOUGLAS_HANNAH = {
+  id: 'douglas-hannah',
+  name: 'Douglas Hannah',
+  firstName: 'Douglas',
+  initials: 'DH',
+  participantName: 'User',
+  face: '/media/douglas-hannah-headshot.jpg',
+  portrait: '/media/douglas-hannah-portrait.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about starting and growing a venture',
+    scenario: 'Douglas’s AI twin will help you with the ideas from his MBA entrepreneurship course: finding and testing a venture idea, customer discovery, business models, pricing and unit economics, building a team, and raising money. It was made only for this demo and is not a replacement for Douglas.',
+  },
+}
+
 export const CECILIA_PELLET_MANY = {
   id: 'cecilia-pellet-many',
   name: 'Cécilia Pellet-Many',
@@ -843,5 +858,23 @@ CECILIA_PELLET_MANY.sources = [
   ]],
   ['Website', '19 pages', [
     ['hackcent.ch', 'Hackcent: business English, accent reduction, presentations and public speaking'],
+  ]],
+]
+
+DOUGLAS_HANNAH.sourceSummary = '66 course lectures · 2 talks and interviews · 36 LinkedIn posts · 14 PDFs'
+DOUGLAS_HANNAH.sources = [
+  ['Video', '66 course lectures', [
+    ['Entrepreneurship I: Laying the Foundation', 'MBA 553 lectures, Gies College of Business, 34 videos, 2026'],
+    ['Entrepreneurship II: Preparing for Launch', 'MBA 553 lectures, Gies College of Business, 32 videos, 2026'],
+  ]],
+  ['Talks and interviews', '2 videos', [
+    ['TEDxBU', 'Stepping Up in a World on Fire, 2026'],
+    ['Business Talk podcast', 'Beyond Prototypes: Rethinking Innovation in Complex Ecosystems, 2025'],
+  ]],
+  ['LinkedIn', '36 posts', [
+    ['Douglas Hannah on LinkedIn', 'His own posts, 2024 to 2026'],
+  ]],
+  ['PDFs', '14 documents', [
+    ['douglashannah.com', 'Course syllabus and plan for Ideas to Impact, class exercises, research papers and his CV'],
   ]],
 ]

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
+import { DOUGLAS_HANNAH, WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
 
 export const metadata: Metadata = {
   title: 'Trainer demos · TrainerTwin',
@@ -437,6 +437,24 @@ export default function Home() {
               <div className="row">
                 <Link href="/werner-hess" className="btn btn--strong">
                   Explore Werner’s demo
+                </Link>
+              </div>
+            </div>
+          </article>
+          <article className="path">
+            <div className="path-b">
+              <Image
+                src={DOUGLAS_HANNAH.face}
+                alt={DOUGLAS_HANNAH.name}
+                width={76}
+                height={76}
+                style={{ borderRadius: '50%', objectFit: 'cover' }}
+              />
+              <h2>{DOUGLAS_HANNAH.name}</h2>
+              <p>Ask Douglas’s AI twin about his MBA entrepreneurship course: venture ideas, customer discovery, pricing, teams and fundraising.</p>
+              <div className="row">
+                <Link href="/douglas-hannah" className="btn btn--strong">
+                  Explore Douglas’s demo
                 </Link>
               </div>
             </div>
