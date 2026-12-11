@@ -1,12 +1,20 @@
 'use client'
 
 /* "Pricing and next steps": a blue button under a coach's demo cards and trust footer that opens the COMMERCIAL
-   section (three steps of how a coach pays, plus two worked packaging examples). Wording and prices from Shyam's
+   section (step 0, sign the NDA and share content, then three steps of how a coach pays, plus two worked packaging examples). Wording and prices from Shyam's
    design (10 Dec 2026). Change prices here, in one place, for every coach page that uses this. */
 
 import { useEffect, useRef, useState } from 'react'
 
 const STEPS = [
+  {
+    k: 'Before we start',
+    title: 'Sign the NDA and share your content',
+    items: [
+      'We sign an NDA, so your content, methods and coaching style stay yours',
+      'Share your recordings, slides and notes, and we build your twin from them',
+    ],
+  },
   {
     k: 'One-time build',
     price: '$300',
@@ -75,9 +83,9 @@ export default function CommercialOffer() {
             {STEPS.map((s, i) => (
               <div className="cm-step-wrap" key={s.k}>
                 <div className="cm-step">
-                  <span className="cm-n">{i + 1}</span>
+                  <span className="cm-n">{i}</span>
                   <span className="cm-k">{s.k}</span>
-                  <span className="cm-price"><strong>{s.price}</strong>{s.unit && <small>{s.unit}</small>}</span>
+                  {s.title ? <span className="cm-title">{s.title}</span> : <span className="cm-price"><strong>{s.price}</strong>{s.unit && <small>{s.unit}</small>}</span>}
                   {s.lead && <p className="cm-lead">{s.lead}</p>}
                   <ul>{s.items.map((t) => <li key={t}>{t}</li>)}</ul>
                 </div>
