@@ -1,6 +1,6 @@
 'use client'
 
-/* "Next steps and our offer": a blue button under a coach's demo cards and trust footer that opens the COMMERCIAL
+/* "Pricing and next steps": a blue button under a coach's demo cards and trust footer that opens the COMMERCIAL
    section (three steps of how a coach pays, plus two worked packaging examples). Wording and prices from Shyam's
    design (10 Dec 2026). Change prices here, in one place, for every coach page that uses this. */
 
@@ -59,7 +59,7 @@ export default function CommercialOffer() {
         aria-controls="cm-section"
         onClick={() => setOpen((v) => !v)}
       >
-        Next steps and our offer
+        Pricing and next steps
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={open ? 'cm-chev cm-chev--up' : 'cm-chev'}>
           <path d="M6 9l6 6 6-6" />
         </svg>
