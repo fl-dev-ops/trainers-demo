@@ -319,12 +319,12 @@ export const WERNER_HESS = {
   firstName: 'Werner',
   initials: 'WH',
   participantName: 'User',
-  face: '/media/werner-hess-headshot.jpg',
-  portrait: '/media/werner-hess-headshot.jpg',
+  face: '/media/werner-hess-headshot-v2.jpg',
+  portrait: '/media/werner-hess-portrait-v2.jpg',
   room: {
-    kind: 'Methodology · Demo',
-    title: 'How Werner’s twin learns',
-    scenario: 'Methodology and role play demo. There is no live twin for Werner yet (no recording of his voice).',
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about selling and sales coaching',
+    scenario: 'Werner’s AI twin will help you with Relationship Centered Selling, coaching your sales team and growing your sales, from his books, papers and playbooks. It was made only for this demo and is not a replacement for Werner.',
   },
 }
 
@@ -878,5 +878,26 @@ DOUGLAS_HANNAH.sources = [
   ]],
   ['PDFs', '14 documents', [
     ['douglashannah.com', 'Course syllabus and plan for Ideas to Impact, class exercises, research papers and his CV'],
+  ]],
+]
+
+WERNER_HESS.sourceSummary = '2 books · 14 papers · 29 Carpedia documents · 2 playbooks he shared'
+WERNER_HESS.sources = [
+  ['Books', '2 books', [
+    ['The A-Z of Sales Success', 'Handbook of 45 sales subjects, 2015'],
+    ['The Science of Selling', 'Chapter 4: Relationship Centered Selling, 2012'],
+  ]],
+  ['Papers', '14 papers', [
+    ['carpedia.co.za', 'His papers on sales effectiveness, sales processes, coaching, CRM, telesales and selling in a downturn'],
+  ]],
+  ['Carpedia', '29 documents', [
+    ['Carpedia Consulting', 'Workshops, case studies, white papers and the company site'],
+  ]],
+  ['Book sites', '4 pages', [
+    ['thescienceofselling.co.za and atozofsales.com', 'Archived pages about his books'],
+  ]],
+  ['Playbooks', '2 documents he shared', [
+    ['The Catalyst Coach Playbook', 'A field guide to relationship-centered sales leadership'],
+    ['The Relationship Centered Selling Playbook', 'From transactional tactics to lifetime value'],
   ]],
 ]

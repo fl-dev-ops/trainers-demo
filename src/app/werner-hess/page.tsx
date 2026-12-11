@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { WERNER_HESS } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
-import { RoleplayPair } from '@/components/ProfileCards.jsx'
+import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
 const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
@@ -17,7 +17,7 @@ const ROLE_PLAY = {
   persona: { role: 'Production director', name: 'Neil Fraser', photo: '/media/werner-roleplay-neil.jpg', behaviour: ['Skeptical & Reserved'], speaking: ['Professional', 'Short answers'], text: 'Production director at a cable manufacturer in Johannesburg. Busy, practical and wary of consultants, and quick to push back when the questions feel like an interrogation.' },
 }
 
-// Methodology and role play. No live twin yet: there is no recording of Werner's voice.
+// Methodology, live twin (Text, Voice, Video) and role play.
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -34,6 +34,7 @@ export default function Welcome() {
             <span className="srcpill">Books</span>
             <span className="srcpill">Papers</span>
             <span className="srcpill">Website</span>
+            <span className="srcpill">Playbooks</span>
           </div>
         </div>
         <div className="paths">
@@ -50,16 +51,14 @@ export default function Welcome() {
               </div>
             </div>
           </article>
-          <article className="path path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
-              <span className="peek-k">AI twin</span>
-              <span className="soon-tag">Coming soon</span>
-            </div>
+          <article className="path">
+            <TwinNotebook trainer={WERNER_HESS} livePath="/werner-hess/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
             <div className="path-b">
               <h2>Ask {WERNER_HESS.firstName}’s twin live</h2>
-              <p>A twin that answers your sales team’s questions the way {WERNER_HESS.firstName} would, in his voice, between sessions.</p>
+              <p>Choose how to talk with {WERNER_HESS.firstName}’s twin: text, voice or video.</p>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <Link href="/werner-hess/live" className="btn btn--strong card-link">Start asking</Link>
+                <span className="meta">{WERNER_HESS.room.kind}</span>
               </div>
             </div>
           </article>
