@@ -550,6 +550,10 @@ def cmd_build(a):
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     html = tpl.replace('/*__STORY__*/null', js(story)).replace('/*__CONFIG__*/null', js(conf))
+    # optional `intro_kick`: the line above the hero title (default: one real exchange)
+    if cfg.get('intro_kick'):
+        html = html.replace('<div class="kick">One real exchange, followed all the way through</div>',
+                            f'<div class="kick">{cfg["intro_kick"]}</div>', 1)
     out_dir = a.out or os.getcwd()
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.join(out_dir, f"{cfg['coach']['full_name']} - Coaching Twin" + (f' ({a.slug})' if 'user' in cfg else '') + '.html')

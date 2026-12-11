@@ -3,17 +3,14 @@ import Link from 'next/link'
 import { AISHWARYA_REGANTI } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
-import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
+import CommercialOffer from '@/components/CommercialOffer.jsx'
+import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
-import SlackDemo from './SlackDemo.jsx'
-
-const STEPS = [
-  ['Add the app', 'Install Aishwarya’s twin in your Slack workspace and invite it to the channels where your team talks about AI.'],
-  ['Mention it', 'Ask @Aishwarya’s twin in any channel and it answers in a thread, so follow-up questions keep their context.'],
-  ['Answers in her words', 'It answers only from Aishwarya’s own posts and videos. When a question is outside what she has covered, it says so and points to her.'],
-]
 
 const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
+
+/* Invite link to the Problem-First-AI mock course workspace (Lalith, 10 Dec 2026). Slack invite links can expire: renew it here if the button stops working. */
+const SLACK_INVITE = 'https://join.slack.com/t/problem-first-ai-007/shared_invite/zt-4i5sn0vrm-uYC6FYURB4kjpUYyLFdtPA'
 
 /* Aishwarya's role play on the role-play dashboard. Third person. */
 const ROLE_PLAYS = [
@@ -54,13 +51,15 @@ export default function Welcome() {
             </div>
           </article>
           <article className="path">
-            <TwinNotebook trainer={{ ...AISHWARYA_REGANTI, portrait: AISHWARYA_REGANTI.face }} livePath="/aishwarya-reganti/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
+            <div className="peek peek--fig peek--pyr" aria-hidden="true">
+              <img src="/media/aishwarya-slack-workspace.jpg" alt="" />
+            </div>
             <div className="path-b">
-              <h2>Ask {AISHWARYA_REGANTI.firstName}’s twin live</h2>
-              <p>Choose how to talk with {AISHWARYA_REGANTI.firstName}’s twin: text, voice or video.</p>
+              <h2>Ask {AISHWARYA_REGANTI.firstName}’s twin in Slack</h2>
+              <p>Join the Problem-First-AI workspace and mention @Aishwarya’s twin in #chai_and_ai. It answers in a thread, in text or as a voice note.</p>
               <div className="row">
-                <Link href="/aishwarya-reganti/live" className="btn btn--strong card-link">Start asking</Link>
-                <span className="meta">{AISHWARYA_REGANTI.room.kind}</span>
+                <a href={SLACK_INVITE} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Open the Slack workspace</a>
+                <span className="meta">Opens Slack</span>
               </div>
             </div>
           </article>
@@ -78,24 +77,8 @@ export default function Welcome() {
           ))}
         </div>
 
-        <div className="slk-more">
-          <h2>Also in Slack</h2>
-          <p>The same twin can answer in the place your team already asks questions.</p>
-          <div className="slk-wrap--small">
-            <SlackDemo />
-          </div>
-          <div className="slk-steps">
-            {STEPS.map(([title, text], i) => (
-              <div key={title} className="slk-step">
-                <span className="slk-step-n num">{i + 1}</span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
         <TrustFooter twin={AISHWARYA_REGANTI} />
+        <CommercialOffer />
       </div>
     </section>
   )
