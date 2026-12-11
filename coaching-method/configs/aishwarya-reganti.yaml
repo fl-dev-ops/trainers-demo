@@ -17,6 +17,8 @@ words: {coaching: teaching, Coaching: Teaching, coaches: teaches}
 
 mobile: true
 
+skip: [about, transcript, speakers, meaning, cue]
+
 sources:
   exclude: ["website/*"]
 
