@@ -6,7 +6,7 @@ import SourcesDrawer from './SourcesDrawer.jsx'
 import RemoveDialog from './RemoveDialog.jsx'
 import { PlayBox, Shield, Trash } from './Icons.jsx'
 
-export default function TrustFooter({ twin }) {
+export default function TrustFooter({ twin, heading = 'Only your public content' }) {
   const router = useRouter()
   const [showSources, setShowSources] = useState(false)
   const [showRemove, setShowRemove] = useState(false)
@@ -19,7 +19,7 @@ export default function TrustFooter({ twin }) {
         <div className="tr">
           <PlayBox />
           <div>
-            <h3>Only your public content</h3>
+            <h3>{heading}</h3>
             <p className="num">{twin.sourceSummary}</p>
             <button type="button" className="linkbtn" onClick={() => setShowSources(true)}>See every source</button>
           </div>
