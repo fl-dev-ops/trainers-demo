@@ -52,10 +52,10 @@ export default function Welcome() {
             </div>
           </article>
           <article className="path">
-            <TwinNotebook trainer={WERNER_HESS} livePath="/werner-hess/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
+            <TwinNotebook trainer={WERNER_HESS} livePath="/werner-hess/live" plain notes={[{ label: 'QnA', aria: 'Ask Werner’s twin a question', query: { mode: 'ama' } }, { label: 'Role play review', aria: 'Review your role play session with Werner’s twin', query: { mode: 'review' } }]} />
             <div className="path-b">
               <h2>Ask {WERNER_HESS.firstName}’s twin live</h2>
-              <p>Choose how to talk with {WERNER_HESS.firstName}’s twin: text, voice or video.</p>
+              <p>Ask {WERNER_HESS.firstName}’s twin a question, or review your role play session with it.</p>
               <div className="row">
                 <Link href="/werner-hess/live" className="btn btn--strong card-link">Start asking</Link>
                 <span className="meta">{WERNER_HESS.room.kind}</span>
