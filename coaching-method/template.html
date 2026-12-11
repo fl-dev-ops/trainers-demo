@@ -422,7 +422,7 @@ body.rot #rot{display:flex;position:fixed;inset:0;z-index:9;background:var(--bg)
     <div class="go" id="go">Click to begin →</div>
   </div>
 
-  <div id="cap" class="out"><div class="kick" id="kick"></div><h1 id="title"></h1><p id="body"></p></div>
+  <div id="cap" class="out"><h1 id="title"></h1><p id="body"></p></div>
   <div id="stat" class="hide"><div class="num" id="num">0</div><div class="unit" id="unit"></div></div>
 
   <div id="win">
@@ -444,7 +444,6 @@ body.rot #rot{display:flex;position:fixed;inset:0;z-index:9;background:var(--bg)
   <div id="ab"></div>
   <div id="fd">
     <div class="lead">
-      <div class="kick">06 · Do’s &amp; Don’ts</div>
       <h1>Do’s &amp; Don’ts</h1>
       <p id="dd-lead"></p>
       <div class="principle-count" id="dd-count"></div>
@@ -698,7 +697,6 @@ function go(i) {
   cap.classList.add('out');
   if (i > 0 && !st.fd && !st.ab) setTimeout(() => {
     if (cur !== i) return;
-    $('#kick').textContent = `${chNo(st.ch)} · ${CH[st.ch]}`;
     $('#title').innerHTML = st.t; $('#body').innerHTML = st.b; cap.classList.remove('out');
   }, 380);
   if (st.stat) { countTo(st.stat[0]); $('#unit').textContent = st.stat[1]; }
