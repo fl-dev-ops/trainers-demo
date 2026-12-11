@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { AISHWARYA_REGANTI } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
+import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
@@ -77,6 +78,7 @@ export default function Welcome() {
         </div>
 
         <TrustFooter twin={AISHWARYA_REGANTI} />
+        <CommercialOffer />
       </div>
     </section>
   )
