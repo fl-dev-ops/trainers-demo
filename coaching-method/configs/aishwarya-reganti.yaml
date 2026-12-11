@@ -92,8 +92,8 @@ cards:
     move: That is not a pattern that's very common in the enterprise just because it becomes incredibly hard to audit and incredibly hard to explain
     foot: Two exact lines &middot; back to back in the conversation
   layer2:
-    cue: Asks whether multi-agent systems are common
-    move: Separates swarms from what enterprises actually run
+    cue: Raises a trend everyone is talking about
+    move: Reframes it around what a company can audit and explain
   layer3:
     title: Adopting agents in a company
     text: A team wants to use agents in production and has heard that swarms of agents are the way to do it.
