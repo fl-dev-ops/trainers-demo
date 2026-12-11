@@ -7,6 +7,13 @@ import { TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
 /* Douglas Hannah (Gies College of Business). A course twin like Prathosh: trained on his 66 MBA 553 lectures. Methodology and role play to come. */
+/* Course post-its (Lalith, 11 Dec 2026), as on Prathosh's page: the course line goes in as the learner's first
+   message and the twin greets with the course (starter_reply in agents.json). */
+const COURSES = [
+  'Ask me about Entrepreneurship I: Laying the Foundation',
+  'Ask me about Entrepreneurship II: Preparing for Launch',
+]
+
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -41,10 +48,10 @@ export default function Welcome() {
             </div>
           </article>
           <article className="path">
-            <TwinNotebook trainer={{ ...DOUGLAS_HANNAH, portrait: DOUGLAS_HANNAH.face }} livePath="/douglas-hannah/live" plain notes={[{ label: 'Text', query: { mode: 'text' } }, { label: 'Voice', query: { mode: 'voice' } }, { label: 'Video', query: {} }]} />
+            <TwinNotebook trainer={{ ...DOUGLAS_HANNAH, portrait: DOUGLAS_HANNAH.face }} livePath="/douglas-hannah/live" questions={COURSES} />
             <div className="path-b">
               <h2>Ask {DOUGLAS_HANNAH.firstName}’s twin live</h2>
-              <p>Choose how to talk with {DOUGLAS_HANNAH.firstName}’s twin: text, voice or video.</p>
+              <p>Pick a post-it to start with one of his courses, or ask him anything.</p>
               <div className="row">
                 <Link href="/douglas-hannah/live" className="btn btn--strong card-link">Start asking</Link>
                 <span className="meta">{DOUGLAS_HANNAH.room.kind}</span>

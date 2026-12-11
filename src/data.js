@@ -331,6 +331,8 @@ export const WERNER_HESS = {
 export const DOUGLAS_HANNAH = {
   id: 'douglas-hannah',
   name: 'Douglas Hannah',
+  // The agent answers the course post-it as the first message (starter_reply in agents.json).
+  starterInRoom: true,
   firstName: 'Douglas',
   initials: 'DH',
   participantName: 'User',
