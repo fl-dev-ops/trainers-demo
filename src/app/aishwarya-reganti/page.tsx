@@ -5,13 +5,6 @@ import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
-import SlackDemo from './SlackDemo.jsx'
-
-const STEPS = [
-  ['Add the app', 'Install Aishwarya’s twin in your Slack workspace and invite it to the channels where your team talks about AI.'],
-  ['Mention it', 'Ask @Aishwarya’s twin in any channel and it answers in a thread, so follow-up questions keep their context.'],
-  ['Answers in her words', 'It answers only from Aishwarya’s own posts and videos. When a question is outside what she has covered, it says so and points to her.'],
-]
 
 const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
@@ -81,23 +74,6 @@ export default function Welcome() {
               </div>
             </article>
           ))}
-        </div>
-
-        <div className="slk-more">
-          <h2>Also in Slack</h2>
-          <p>The same twin can answer in the place your team already asks questions.</p>
-          <div className="slk-wrap--small">
-            <SlackDemo />
-          </div>
-          <div className="slk-steps">
-            {STEPS.map(([title, text], i) => (
-              <div key={title} className="slk-step">
-                <span className="slk-step-n num">{i + 1}</span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         <TrustFooter twin={AISHWARYA_REGANTI} />
