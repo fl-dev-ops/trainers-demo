@@ -340,8 +340,8 @@ export const DOUGLAS_HANNAH = {
   portrait: '/media/douglas-hannah-portrait.jpg',
   room: {
     kind: 'Ask me anything · Demo',
-    title: 'Ask about starting and growing a venture',
-    scenario: 'Douglas’s AI twin will help you with the ideas from his MBA entrepreneurship course: finding and testing a venture idea, customer discovery, business models, pricing and unit economics, building a team, and raising money. It was made only for this demo and is not a replacement for Douglas.',
+    title: 'Ask about his courses or about Douglas',
+    scenario: 'Douglas’s AI twin will help you with the ideas from his entrepreneurship courses (finding and testing a venture idea, customer discovery, business models, pricing and unit economics, building a team, and raising money) and answer questions about Douglas himself: his background, teaching and talks. It was made only for this demo and is not a replacement for Douglas.',
   },
 }
 
