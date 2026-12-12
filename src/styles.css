@@ -494,3 +494,22 @@ svg{flex:none}
   .ofr-line::before{left:6px;right:auto;top:8px;bottom:8px;width:2px;height:auto}
   .ofr-line li{padding:0 0 0 28px}
 }
+/* Studio role play (src/live/RoleplayRoom.tsx): start screen, then persona tile + transcript */
+.rp-start{max-width:520px;margin:40px auto;padding:28px;border-radius:16px;background:var(--r-panel);border:1px solid var(--r-line);display:grid;gap:14px}
+.rp-start h1{font-size:26px;line-height:32px;margin:0}
+.rp-start p{margin:0}
+.rp-start .row{display:flex;gap:10px;flex-wrap:wrap}
+.rp-form{display:grid;gap:8px}
+.rp-form input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--r-line);background:transparent;color:inherit}
+.rp-form .btn{margin-top:6px;justify-self:start}
+.rp-err{color:#c0392b}
+.room-grid.rp-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.room-grid.rp-grid.chat-off{grid-template-columns:minmax(0,1fr)}
+.rp-grid .rtiles{grid-template-rows:minmax(0,1fr)}
+.rp-persona img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.rp-persona .cav{font-size:48px}
+.rp-persona.rp-speaking{box-shadow:0 0 0 3px #2f80ed inset}
+@media (max-width:640px){.room-grid.rp-grid{grid-template-columns:minmax(0,1fr)}.rp-grid .rtiles{grid-template-rows:300px}.rp-start{margin:16px auto;padding:20px}}
+.room:has(.rp-start){min-height:calc(100vh - 61px)}
+.rp-start .btn--strong{background:#FEFEFF;color:#111215}
+.rp-start .btn:not(.btn--strong){color:var(--r-tx)}

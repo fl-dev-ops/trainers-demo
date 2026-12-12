@@ -1,12 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { YANN_THEPAUT } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import OfferSteps from '@/components/OfferSteps.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Yann's role play on the role-play dashboard (persona Mark Hughes, scenario "The car that isn't ready"). Third person.
    Built on his customer-experience and NPS/CSI work in dealer service departments. */
@@ -65,8 +65,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <a href={DASH + ROLE_PLAY.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={ROLE_PLAY.slug} />
               </div>
             </div>
           </article>

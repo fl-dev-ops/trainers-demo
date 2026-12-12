@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { BEVAN_BROADBENT } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
@@ -10,7 +11,6 @@ const QUESTIONS = [
   'I keep feeling like I’ll be found out. What do I do?',
 ]
 
-const ROLEPLAY_URL = 'https://dash.roleplay.foreverlearning.in/agents/the-one-to-one-you-keep-putting-off-liam-team-lead-bevan-bro'
 
 
 export default function Welcome() {
@@ -63,8 +63,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>Help Liam take ownership again</h2>
               <div className="row">
-                <a href={ROLEPLAY_URL} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'the-one-to-one-you-keep-putting-off-liam-team-lead-bevan-bro'} />
               </div>
             </div>
           </article>

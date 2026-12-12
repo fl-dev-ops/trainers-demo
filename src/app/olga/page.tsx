@@ -2,6 +2,7 @@
 
 import { useCallback, useState } from 'react'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { useRouter } from 'next/navigation'
 import { OLGA_AMA, SCENARIOS, TWIN } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
@@ -10,7 +11,6 @@ import RemoveDialog from '@/components/RemoveDialog.jsx'
 import { PlayBox, Shield, Sparkle, Trash } from '@/components/Icons.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Olga's role plays on the role-play dashboard, as portrait cards (Gopal's page is the standard). Third person. */
 const ROLE_PLAYS = [
@@ -84,8 +84,7 @@ export default function Welcome() {
               <div className="path-b">
                 <h2>{r.title}</h2>
                 <div className="row">
-                  <a href={DASH + r.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                  <span className="meta">Opens the role-play app</span>
+                  <RoleplayStart slug={r.slug} />
                 </div>
               </div>
             </article>

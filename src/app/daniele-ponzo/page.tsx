@@ -1,11 +1,11 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { JOHNNY_DANIELE } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Daniele's role play, built exactly to his own H.A.C.K. spec (Scenario 7, Communication Under Pressure).
    No offer/pricing section on this page: pricing is already agreed with Daniele (Lalith, 1 Dec 2026). */
@@ -64,8 +64,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <a href={DASH + ROLE_PLAY.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">About 5 minutes · opens the role-play app</span>
+                <RoleplayStart slug={ROLE_PLAY.slug} meta="About 5 minutes · opens the role-play app" />
               </div>
             </div>
           </article>

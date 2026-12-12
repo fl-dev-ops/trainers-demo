@@ -1,12 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { ROB_SNOEIJEN } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import OfferSteps from '@/components/OfferSteps.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle, YouTube } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Rob's role play on the role-play dashboard (persona Martin Bakker, scenario "Announce the price increase").
    Third person. Built on his argumentation method in Sales-ABC. */
@@ -66,8 +66,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <a href={DASH + ROLE_PLAY.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={ROLE_PLAY.slug} />
               </div>
             </div>
           </article>

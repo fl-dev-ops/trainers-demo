@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { AISHWARYA_REGANTI } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
@@ -7,7 +8,6 @@ import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Invite link to the Problem-First-AI mock course workspace (Lalith, 10 Dec 2026). Slack invite links can expire: renew it here if the button stops working. */
 const SLACK_INVITE = 'https://join.slack.com/t/problem-first-ai-007/shared_invite/zt-4i5sn0vrm-uYC6FYURB4kjpUYyLFdtPA'
@@ -69,8 +69,7 @@ export default function Welcome() {
               <div className="path-b">
                 <h2>{r.title}</h2>
                 <div className="row">
-                  <a href={DASH + r.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                  <span className="meta">Opens the role-play app</span>
+                  <RoleplayStart slug={r.slug} />
                 </div>
               </div>
             </article>

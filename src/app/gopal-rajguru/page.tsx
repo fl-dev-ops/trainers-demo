@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { GOPAL_RAJGURU } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
@@ -10,7 +11,6 @@ const QUESTIONS = [
   'How do I give my team feedback that actually lands?',
 ]
 
-const ROLEPLAY_URL = 'https://dash.roleplay.foreverlearning.in/agents/hold-your-price-with-procurement'
 
 
 export default function Welcome() {
@@ -64,8 +64,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>Hold your price with procurement</h2>
               <div className="row">
-                <a href={ROLEPLAY_URL} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'hold-your-price-with-procurement'} />
               </div>
             </div>
           </article>

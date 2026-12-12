@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { CLIVE_MILLER } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
@@ -10,7 +11,6 @@ const QUESTIONS = [
   'I’m selling to a company with lots of people involved. Where do I start?',
 ]
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Clive's role play on the role-play dashboard. Third person. */
 const ROLE_PLAYS = [
@@ -71,8 +71,7 @@ export default function Welcome() {
               <div className="path-b">
                 <h2>{r.title}</h2>
                 <div className="row">
-                  <a href={DASH + r.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                  <span className="meta">Opens the role-play app</span>
+                  <RoleplayStart slug={r.slug} />
                 </div>
               </div>
             </article>

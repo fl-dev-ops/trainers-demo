@@ -1,12 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { WERNER_HESS } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Werner's role play on the role-play dashboard (persona Neil Fraser, scenario "The first meeting with a production director").
    Third person. Built on the worked example in The Science of Selling, chapter 4 (Relationship Centered Selling). */
@@ -67,8 +67,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <a href={DASH + ROLE_PLAY.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={ROLE_PLAY.slug} />
               </div>
             </div>
           </article>
