@@ -8,7 +8,7 @@ import {
 export const dynamic = "force-dynamic";
 
 const LIVEKIT_LOG_PREFIX = "[EXT-API:livekit]";
-const AGENT_IDS = ["olga", "jameel", "prathosh", "antoni", "johnny-daniele", "darren-mitchell", "tony-latimer", "marcus-cauchi", "bevan-broadbent", "flo-akinbiyi", "gopal-rajguru", "sean-weafer", "clive-miller", "shehzad-mukadam", "natalie-serebrennik", "shelley-walters", "aishwarya-reganti", "colly-graham", "rob-snoeijen", "yann-thepaut", "sascha-winter", "cecilia-pellet-many", "douglas-hannah", "werner-hess"];
+const AGENT_IDS = ["olga", "jameel", "prathosh", "antoni", "johnny-daniele", "darren-mitchell", "tony-latimer", "marcus-cauchi", "bevan-broadbent", "flo-akinbiyi", "gopal-rajguru", "sean-weafer", "clive-miller", "shehzad-mukadam", "natalie-serebrennik", "shelley-walters", "aishwarya-reganti", "colly-graham", "rob-snoeijen", "yann-thepaut", "sascha-winter", "cecilia-pellet-many", "douglas-hannah", "werner-hess", "neil-ruiters"];
 const ANAM_AGENT_IDS = ["jameel", "prathosh", "antoni", "johnny-daniele", "darren-mitchell", "tony-latimer", "marcus-cauchi", "bevan-broadbent", "flo-akinbiyi", "gopal-rajguru", "sean-weafer", "clive-miller", "shehzad-mukadam", "natalie-serebrennik", "shelley-walters", "aishwarya-reganti", "colly-graham", "rob-snoeijen", "yann-thepaut", "sascha-winter", "cecilia-pellet-many", "douglas-hannah", "werner-hess"];
 
 /** Times a slow LiveKit server call and logs its outcome under one prefix. */

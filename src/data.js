@@ -328,6 +328,21 @@ export const WERNER_HESS = {
   },
 }
 
+export const NEIL_RUITERS = {
+  id: 'neil-ruiters',
+  name: 'Neil Ruiters',
+  firstName: 'Neil',
+  initials: 'NR',
+  participantName: 'User',
+  face: '/media/neil-ruiters-headshot.jpg',
+  portrait: '/media/neil-ruiters-portrait.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about speaking with confidence and leading conversations',
+    scenario: 'Neil’s AI twin will help you speak with confidence, prepare a difficult conversation with your team, give feedback, and plan a presentation or pitch, using his Inside-Out approach and his C.O.N.N.E.C.T. framework. It was made only for this demo and is not a replacement for Neil.',
+  },
+}
+
 export const DOUGLAS_HANNAH = {
   id: 'douglas-hannah',
   name: 'Douglas Hannah',
@@ -899,5 +914,18 @@ WERNER_HESS.sources = [
   ['Playbooks', '2 documents he shared', [
     ['The Catalyst Coach Playbook', 'A field guide to relationship-centered sales leadership'],
     ['The Relationship Centered Selling Playbook', 'From transactional tactics to lifetime value'],
+  ]],
+]
+
+NEIL_RUITERS.sourceSummary = '103 LinkedIn posts · 4 coaching videos · his website'
+NEIL_RUITERS.sources = [
+  ['LinkedIn', '103 posts', [
+    ['linkedin.com/in/neil-ruiters', 'His posts on communication, leadership conversations, C.O.N.N.E.C.T. and public speaking, 2019 to 2026'],
+  ]],
+  ['Video', '4 coaching videos', [
+    ['LinkedIn', 'Short coaching clips: generations at work, the Inside-Out approach, purpose before preparation, pauses'],
+  ]],
+  ['Website', '1 page', [
+    ['thevocalite.co.za', 'The Vocalite Framework, the Inside-Out approach, coaching, workshops and keynotes'],
   ]],
 ]

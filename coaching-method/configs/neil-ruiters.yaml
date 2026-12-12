@@ -1,0 +1,132 @@
+# Neil Ruiters. Build with:
+#   python build.py build neil-ruiters
+# Source: lore users/neil-ruiters, coaching material only: 103 LinkedIn posts, 4 LinkedIn coaching videos and his website
+# thevocalite.co.za. His CCFM radio shows (Dads Corner, parenting; Story of Hope, faith and health) are left out with `sources`.
+# His own coaching words are about 12k, far under the 100k bar: an exception, not a new rule.
+# Exchange: his LinkedIn post of 27 Mar 2026, step three (Needs) of his C.O.N.N.E.C.T. framework. A client says "We need better
+# communication in our team"; Neil's move is to stop jumping to solutions and ask "What's really making this difficult right now?"
+# No video or podcast has a coaching exchange, so the post's own lines are used (session.post_turns).
+# Standard from 4 Dec 2026: five screens left out (skip below). Pronouns he/him/his.
+
+coach:
+  slug: neil-ruiters
+  name: Neil
+  full_name: Neil Ruiters
+  pronouns: [he, him, his]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+intro_kick: One moment from his posts, followed all the way through
+
+sources:
+  exclude:
+    - "podcast-dads-corner/*"
+    - "youtube-guests/*"
+
+session:
+  file: linkedin/posts/2026-03-27-most-sales-conversations-fail-for.md
+  title: We need better communication in our team
+  kind: LinkedIn · C.O.N.N.E.C.T. step three
+  other: Client
+  other_role: Client
+  post_turns:
+    - {who: other, text: "“We need better communication in our team.”"}
+    - {who: coach, text: "So we jump to solutions."}
+    - {who: coach, text: "If you don’t uncover the real need,"}
+    - {who: coach, text: "Instead of asking: “How can I help?”"}
+    - {who: coach, text: "Start asking: “What’s really making this difficult right now?”"}
+    - {who: coach, text: "That’s where the conversation changes."}
+  cue: 0
+  move: 4
+  frames:
+    - ["request", "asking for better communication in the team"]
+    - ["warning", "names the usual mistake: jumping to solutions"]
+    - ["instruction", "uncover the real need first"]
+    - ["contrast", "drops the generic offer of help"]
+    - ["question", "asks what is really making it difficult right now"]
+    - ["statement", "that question changes the conversation"]
+
+thread:
+  situation: jumping-to-solutions-without-understanding
+  situation_label: a client who asks for a solution before the need is clear
+  topic: active-listening
+  phase: 2
+  belief: 0
+
+default_phase: 2
+phases:
+  - title: Connect
+    keywords: [connect, connection, rapport, relationship, relationships, trust, empathy]
+  - title: Observe
+    keywords: [observe, observation, signals, body, language, pauses, tone, read, room]
+  - title: Needs
+    keywords: [needs, need, understand, understanding, listen, listening, questions, question, curious]
+  - title: Navigate
+    keywords: [navigate, direction, priorities, guide, lead, leading, structure, clarity, clear]
+  - title: Exchange
+    keywords: [exchange, ask, commitment, decision, value, pitch, pitching, sales]
+  - title: Commit
+    keywords: [commit, agreed, responsible, accountability, follow, through, next, step]
+  - title: Transform
+    keywords: [transform, transformation, shift, change, confidence, impact, voice, growth]
+
+beliefs:
+  - {title: Feeling understood, text: 'People don’t buy when they understand you. They buy when they feel understood.', phases: [2, 0]}
+  - {title: Inside out, text: 'Transformation is internal first. External impact follows.', phases: [6, 0]}
+  - {title: Courage over calm, text: 'Confidence isn’t the absence of nerves. It’s the ability to communicate despite them.', phases: [6, 1]}
+  - {title: Conversations carry leadership, text: 'Leadership doesn’t break down in strategy. It breaks down in conversations.', phases: [3, 5]}
+  - {title: What they understood, text: 'Clarity isn’t simply about what you intended to communicate. It’s also about what the other person understood.', phases: [2, 3]}
+  - {title: Person before programme, text: 'the person comes before the programme.', phases: [2, 6]}
+
+steps:
+  collect: "We read {linkedin} of his LinkedIn posts, his coaching videos and his website: <em>{words} words across {lines} lines.</em> From this collection, we follow one LinkedIn post, where a client asks for better communication in the team."
+  trace: ["One question becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the exact moment Neil stopped a conversation from jumping to solutions."]
+  layer1: "The post starts with what a client says: <em>&ldquo;We need better communication in our team.&rdquo;</em> Neil’s answer is a question: <em>&ldquo;What’s really making this difficult right now?&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "He doesn’t offer a training, a tool or a framework. He holds back the solution and asks about the difficulty underneath the request. The response stays linked to the exact moment."
+  layer3: "A client names a problem in general words and expects a solution straight away. In Neil’s material this shows up as <em>jumping to solutions without understanding</em>."
+  layer4: "Neil keeps coming back to understanding the other person before speaking: <em>understand</em> comes up in 25 of his sources, and <em>listen</em> in 11."
+  layer5: "The purpose is to move a conversation from offering solutions to uncovering the real need."
+  layer6: "<em>People don’t buy when they understand you. They buy when they feel understood.</em> This is the principle behind Neil’s question."
+
+cards:
+  layer1:
+    cue: We need better communication in our team.
+    move: "What’s really making this difficult right now?"
+    foot: Two exact lines &middot; one post &middot; client and coach
+  layer2:
+    cue: Asks for a solution in general words
+    move: Holds back the solution and asks about the difficulty underneath
+  layer3:
+    title: A solution asked for too early
+    text: The client asks for better communication. The real need could be trust between leaders, fear of speaking up or unclear expectations.
+    foot: Situation in {his} material &middot; C.O.N.N.E.C.T., step three
+  layer4:
+    title: Understand before you speak
+    text: Neil keeps coming back to listening first, asking better questions and checking what the other person understood.
+    foot: Recurring pattern &middot; understand in 25 sources, listen in 11
+  layer5:
+    title: Find the real need
+    text: Stop answering the request on the surface. Ask the question that shows what is really making it hard.
+    starts: 'Jumping to solutions'
+    moves_to: 'Uncovering the real need'
+  layer6:
+    quote: People don’t buy when they understand you. They buy when they feel understood.
+    text: 'The same idea runs through his website: <em>&ldquo;Transformation is internal first. External impact follows.&rdquo;</em>'
+
+dd_lead: Neil's twin follows these in every answer. They come from patterns that run through his posts, coaching videos and website.
+dos:
+  - ["ask what is really making it difficult before you offer help", "LinkedIn · “What’s really making this difficult right now?”"]
+  - ["name your intent before a conversation that matters", "LinkedIn · “What do I want this person to walk away with?”"]
+  - ["check what the other person understood, not what you meant", "LinkedIn · “Clarity isn’t simply about what you intended”"]
+  - ["ask “Have I understood what you’re worried about?” when people disagree", "LinkedIn · his question for teams that disagree"]
+  - ["decide what your audience should think, feel or do before you prepare", "LinkedIn · “Purpose should precede preparation”"]
+  - ["mark one pause in your talk and practise it out loud", "LinkedIn video · “Your audience can’t see your punctuation”"]
+donts:
+  - ["jump to training, tools or frameworks before you know the need", "LinkedIn · “So we jump to solutions”"]
+  - ["wait until you feel ready to speak", "LinkedIn · “You don’t need to wait until you feel completely ready”"]
+  - ["confuse observations with assumptions", "LinkedIn · where communication breaks down"]
+  - ["focus on being right instead of being clear", "LinkedIn · where communication breaks down"]
+  - ["pick sides between generations in your team", "LinkedIn video · “Strong leaders don’t pick sides, they build bridges”"]
+  - ["measure a talk by how well you delivered it", "LinkedIn · “rather than by the impact it had”"]
