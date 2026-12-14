@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { MARCUS_CAUCHI } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
@@ -61,8 +62,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>It’s not in the budget</h2>
               <div className="row">
-                <a href="https://dash.roleplay.foreverlearning.in/agents/it-s-not-in-the-budget-graham-cfo-marcus-cauchi" target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'it-s-not-in-the-budget-graham-cfo-marcus-cauchi'} />
               </div>
             </div>
           </article>
