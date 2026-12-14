@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { DOUGLAS_HANNAH, WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
+import { NEIL_RUITERS, DOUGLAS_HANNAH, WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
 
 export const metadata: Metadata = {
   title: 'Trainer demos · TrainerTwin',
@@ -419,6 +419,24 @@ export default function Home() {
               <div className="row">
                 <Link href="/cecilia-pellet-many" className="btn btn--strong">
                   Explore Cécilia’s demo
+                </Link>
+              </div>
+            </div>
+          </article>
+          <article className="path">
+            <div className="path-b">
+              <Image
+                src={NEIL_RUITERS.face}
+                alt={NEIL_RUITERS.name}
+                width={76}
+                height={76}
+                style={{ borderRadius: '50%', objectFit: 'cover' }}
+              />
+              <h2>{NEIL_RUITERS.name}</h2>
+              <p>See how Neil’s AI twin learns his Inside-Out approach to communication, then ask it about speaking with confidence and leading difficult conversations.</p>
+              <div className="row">
+                <Link href="/neil-ruiters" className="btn btn--strong">
+                  Explore Neil’s demo
                 </Link>
               </div>
             </div>
