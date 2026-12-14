@@ -25,7 +25,7 @@ export const ROLEPLAYS: Record<string, { trainer: string; studio: string | null 
   'the-deal-that-s-with-the-decision-maker': { trainer: 'shelley-walters', studio: null },
   'your-first-one-to-one-as-the-new-ceo': { trainer: 'tony-latimer', studio: null },
   'the-first-meeting-with-a-production-director': { trainer: 'werner-hess', studio: null },
-  'the-car-that-isn-t-ready': { trainer: 'yann-thepaut', studio: null },
+  'the-car-that-isn-t-ready': { trainer: 'yann-thepaut', studio: 'latencytest-car-not-ready' },
 }
 
 export const OLD_DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
