@@ -1,0 +1,135 @@
+# Douglas Hannah. Build with:
+#   python build.py build douglas-hannah
+# Source: lore users/douglas-hannah: 66 MBA 553 lecture videos (Illinois Media Space, Entrepreneurship I and II),
+# 2 YouTube (TEDxBU talk, Beyond Prototypes interview), 36 own LinkedIn posts, 14 PDFs from douglashannah.com.
+# About 114k of his own words. He is a professor, so the page talks about teaching, not coaching (words below).
+# Exchange: lecture "Interview Best Practice" (Entrepreneurship I, customer discovery module). A monologue, like Gopal's:
+# Douglas names the question founders reach for ("would you use this? would you pay for this?"), says why it misleads,
+# and replaces it with a question about a specific past event. Picked by Claude, OK'd by Lalith (14 Dec 2026).
+# Card quotes use the punctuated AssemblyAI JSON wording (the lore markdown drops apostrophes).
+# The Mom Test / "overoptimistic lies" / "fool's gold" are Rob Fitzpatrick's: credited, never used as Douglas's principle.
+# Standard from 4 Dec 2026: five screens left out (skip below). Pronouns he/him/his.
+
+coach:
+  slug: douglas-hannah
+  name: Douglas
+  full_name: Douglas Hannah
+  pronouns: [he, him, his]
+
+mobile: true
+
+words: {coaching: teaching, Coaching: Teaching, coaches: teaches}
+
+skip: [about, transcript, speakers, meaning, cue]
+
+intro_kick: One moment from his course, followed all the way through
+
+session:
+  file: mediaspace/video/2026-08-05-interview-best-practice-1_2qc15yj7.md
+  title: Ask about the past, not the future
+  kind: MBA 553 lecture · Interview Best Practice
+  start: The first practice is to ask about the past not the future
+  coach_speaker: speaker_1
+  other: The question
+  other_role: The question
+  cue: 1
+  move: 3
+  # a lecture is one long turn: it is split where each of these phrases begins, and the last part ends at `end`
+  segments:
+    - The first practice is to ask about the past not the future
+    - Hypothetical questions like would you use this
+    - Rob Fitzpatrick in his book The Mom Test
+    - Instead ask about specific past events
+    - Heres a concrete example
+    - The first question invites a polite yes
+  end: A second practice is to avoid leading the witness
+  frames:
+    - ["statement", "naming his first rule for discovery interviews: ask about the past, not the future"]
+    - ["question", "the questions founders reach for: would you use this? would you pay for this?"]
+    - ["statement", "why those answers mislead: people are bad at predicting what they'll do (crediting Rob Fitzpatrick's The Mom Test)"]
+    - ["reframe", "his fix: ask about a specific past event, the last time they faced the problem"]
+    - ["example", "a bad question and a good one, for an expense-tracking app"]
+    - ["statement", "a polite yes versus a story, and story is where the insight lives"]
+
+thread:
+  situation: founders-asking-customers-to-predict
+  situation_label: founders who ask customers whether they would use the product
+  topic: customer-discovery
+  phase: 1
+  belief: 0
+
+default_phase: 1
+phases:
+  - title: Find the idea
+    keywords: [idea, ideas, opportunity, opportunities, challenge, uncertainty, entrepreneurship, affordable, loss, principles]
+  - title: Discover the customer
+    keywords: [discovery, customer, customers, interview, interviews, problem, problems, pain, jobs, job, observation, workaround]
+  - title: Design the business model
+    keywords: [model, models, canvas, value, proposition, propositions, revenue, archetypes, strategy, positioning]
+  - title: Build the team
+    keywords: [team, cofounder, cofounders, founders, equity, roles, culture, conflict, hiring, governance]
+  - title: Test before you build
+    keywords: [test, testing, hypothesis, hypotheses, experiment, experiments, evidence, theory, mvp, prototype, pivot]
+  - title: Make the economics work
+    keywords: [pricing, price, unit, economics, cost, costs, cash, margin, projections, financial]
+  - title: Fund and grow
+    keywords: [fundraising, investors, investor, capital, venture, term, sheet, growth, scale, exit]
+
+beliefs:
+  - {title: Problem before solution, text: 'Customer discovery is how you reduce market risk… by developing a deep understanding of the problem before you commit to a solution.', phases: [1, 0]}
+  - {title: The past beats the hypothetical, text: 'Past behavior is concrete enough that people can''t easily fabricate it.', phases: [1, 4]}
+  - {title: How you listen, text: 'How you listen determines whether you learn anything.', phases: [1, 2]}
+  - {title: A theory to test, text: 'Our business model is a theory, and our job is to test it.', phases: [4, 2]}
+  - {title: Anecdote versus evidence, text: 'A single compelling anecdote is a lead. A pattern across 10 conversations? That''s evidence.', phases: [1, 4]}
+  - {title: Affordable loss, text: 'What can I afford to lose?', phases: [0, 6]}
+
+steps:
+  collect: "We read {lecture} of his MBA course lectures, {youtube} of his talks and interviews, {linkedin} of his LinkedIn posts and {doc} of his class materials and papers: <em>{words} words across {lines} lines.</em> From this collection, we follow one moment in his MBA lecture on customer interviews, where he takes apart the question most founders ask first."
+  trace: ["One question becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment in his lecture where he replaces a founder's question."]
+  layer1: "Douglas names the question founders reach for: <em>&ldquo;Would you use this? Or would you pay for this?&rdquo;</em> Then he gives the replacement: <em>&ldquo;Tell me about the last time you faced this problem.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "He turns a question about the future into a question about a specific past event, so the customer tells a story instead of giving a polite yes. The response stays linked to the exact moment."
+  layer3: "A founder wants to know if the idea is any good and asks customers to predict their own behaviour. In Douglas's material this shows up as <em>founders who ask customers whether they would use the product</em>."
+  layer4: "Douglas keeps coming back to customer discovery: <em>customer discovery</em> appears in 18 of his sources, across both courses, his posts and his class materials."
+  layer5: ["Layer 5 · The teaching purpose", "The purpose is to move founders from collecting opinions about their idea to collecting evidence about the customer's problem."]
+  layer6: "<em>Developing a deep understanding of the problem before you commit to a solution.</em> This is the principle behind Douglas's advice."
+
+cards:
+  layer1:
+    cue: Would you use this? Or would you pay for this?
+    move: Tell me about the last time you faced this problem.
+    foot: Two exact lines &middot; one lecture &middot; moments apart
+  layer2:
+    cue: A founder asks customers to predict the future
+    move: Turns it into a question about a specific past event
+  layer3:
+    title: Asking if people like the idea
+    text: The founder tests the idea by asking customers whether they would use it or pay for it.
+    foot: Situation in {his} material &middot; from the lecture Interview Best Practice
+  layer4:
+    title: Understand the problem first
+    text: Douglas keeps coming back to customer discovery, jobs to be done and evidence before building.
+    foot: Recurring pattern &middot; customer discovery in 18 sources
+  layer5:
+    title: From opinions to evidence
+    text: Stop asking whether the idea is good. Ask what people actually did, and look for patterns across conversations.
+    starts: 'Collecting opinions'
+    moves_to: 'Collecting evidence'
+  layer6:
+    quote: Developing a deep understanding of the problem before you commit to a solution.
+    text: 'The same idea runs through his lectures: <em>&ldquo;How you listen determines whether you learn anything.&rdquo;</em>'
+
+dd_lead: Douglas's twin follows these in every answer. They come from patterns that run through his lectures.
+dos:
+  - ["ask about the past, not the future", "Interview Best Practice · “The first practice is to ask about the past, not the future.”"]
+  - ["ask for a story about the last time it happened", "Interview Best Practice · “walk me through what happened the last time…”"]
+  - ["listen more than you talk", "Interview Best Practice · “The more you're talking, the worse job you're doing.”"]
+  - ["look for a pattern, not one anecdote", "Interview Best Practice · “A pattern across 10 conversations? That's evidence.”"]
+  - ["treat your business model as a theory to test", "What to Test First · “our business model is a theory, and our job is to test it”"]
+  - ["commit only what you can afford to lose", "Principles for Navigating Early-Stage Entrepreneurship · “What can I afford to lose?”"]
+donts:
+  - ["ask anyone whether your idea is a good idea", "Interview Best Practice · “Never ask anyone whether your idea is a good idea.” (Fitzpatrick's mom test)"]
+  - ["lead the witness", "Interview Best Practice · “a suggestion wearing a question mark”"]
+  - ["take a compliment as evidence", "Interview Best Practice · compliments are “the fool's gold of customer learning” (Fitzpatrick)"]
+  - ["ask vague, hypothetical questions that confirm what you hope", "What to Test First · “It's vague, it's hypothetical, and it's confirmatory.”"]
+  - ["jump from a feature request to a solution", "The Logic of Customer Discovery · the Habit and MTV dashboard story"]
+  - ["use discovery as a disguised sales pitch", "Interview Best Practice · “Don't use discovery conversations as a disguised sales pitch.”"]
