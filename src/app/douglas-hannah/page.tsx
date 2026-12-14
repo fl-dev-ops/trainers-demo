@@ -6,7 +6,7 @@ import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
-/* Douglas Hannah (Gies College of Business). A course twin like Prathosh: trained on his 66 MBA 553 lectures. Methodology and role play to come. */
+/* Douglas Hannah (Gies College of Business). A course twin like Prathosh: trained on his 66 MBA 553 lectures. Methodology page from his Interview Best Practice lecture (14 Dec 2026); role play to come. */
 /* Course post-its (Lalith, 11 Dec 2026), as on Prathosh's page: the course line goes in as the learner's first
    message and the twin greets with the course (starter_reply in agents.json). */
 const COURSES = [
@@ -34,16 +34,16 @@ export default function Welcome() {
           </div>
         </div>
         <div className="paths">
-          <article className="path path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
+          <article className="path">
+            <div className="peek peek--fig peek--pyr" aria-hidden="true">
+              <img src="/media/douglas-hannah-pyramid.jpg" alt="" />
               <span className="peek-k">Teaching methodology</span>
-              <span className="soon-tag">Coming soon</span>
             </div>
             <div className="path-b">
               <h2>Your teaching method, which the twin learns from</h2>
-              <p>See how the twin was built from {DOUGLAS_HANNAH.firstName}’s lectures, layer by layer.</p>
+              <p>See how the twin was built from {DOUGLAS_HANNAH.firstName}’s MBA lectures, layer by layer.</p>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <Link href="/douglas-hannah/methodology" className="btn btn--strong card-link">See how it learns</Link>
               </div>
             </div>
           </article>
