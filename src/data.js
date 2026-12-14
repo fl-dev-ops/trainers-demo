@@ -343,6 +343,21 @@ export const NEIL_RUITERS = {
   },
 }
 
+export const RITA_BERRADA = {
+  id: 'rita-berrada',
+  name: 'Rita Berrada',
+  firstName: 'Rita',
+  initials: 'RB',
+  participantName: 'User',
+  face: '/media/rita-berrada-headshot.jpg',
+  portrait: '/media/rita-berrada-portrait.jpg',
+  room: {
+    kind: 'Ask me anything · Demo',
+    title: 'Ask about speaking up with confidence',
+    scenario: 'Rita’s AI twin will help you tame stage fright, prepare and structure a talk, get ready for a job interview and speak up in meetings, from her posts and videos (in French; the twin answers in English). It was made only for this demo and is not a replacement for Rita.',
+  },
+}
+
 export const DOUGLAS_HANNAH = {
   id: 'douglas-hannah',
   name: 'Douglas Hannah',
@@ -927,5 +942,15 @@ NEIL_RUITERS.sources = [
   ]],
   ['Website', '1 page', [
     ['thevocalite.co.za', 'The Vocalite Framework, the Inside-Out approach, coaching, workshops and keynotes'],
+  ]],
+]
+
+RITA_BERRADA.sourceSummary = '142 LinkedIn posts · 2 videos · in French'
+RITA_BERRADA.sources = [
+  ['LinkedIn', '142 posts', [
+    ['linkedin.com/in/rita-berrada-prise-de-parole', 'Her posts on public speaking, stage fright, preparing a talk, interviews and speaking up in meetings, 2021 to 2026 (French)'],
+  ]],
+  ['Video', '2 videos', [
+    ['LinkedIn', 'Her introduction and an excerpt of a webinar on managing stress before speaking (French)'],
   ]],
 ]

@@ -1,0 +1,124 @@
+# Rita Berrada (public speaking coach and soft skills trainer, Casablanca). Build with:
+#   python build.py build rita-berrada
+# Source: lore users/rita-berrada (618e05f2): 142 LinkedIn posts of her own (2021-2026, French, about 28k words), 2 LinkedIn
+# videos of her (French), 1 event page. No YouTube, podcast or website exists.
+# Exchange: her LinkedIn post of 8 Jul 2025 "Tu n'es pas à l'aise en prise de parole ?". A client tells her: "I know my subject
+# perfectly, but I don't dare to speak up"; Rita answers that she isn't the only one, that staying silent keeps you invisible,
+# and that speaking up is not an option but a lever. Built with session.post_turns (the post's styled bold and italic letters
+# are matched as plain text; build.py normalises both sides with NFKC).
+# The demo is in English (Lalith, 12 Dec 2026): her lines stay in French on the exchange screens, cards carry English
+# translations marked as such. Standard from 4 Dec 2026: five screens left out. Pronouns she/her.
+
+coach:
+  slug: rita-berrada
+  name: Rita
+  full_name: Rita Berrada
+  pronouns: [she, her, her]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+intro_kick: One moment from her posts, followed all the way through
+
+session:
+  file: linkedin/posts/2025-07-08-𝗧𝘂-𝗻𝗲𝘀-𝗽𝗮𝘀-à-𝗹𝗮𝗶𝘀𝗲.md
+  title: I know my subject, but I don't dare to speak
+  kind: LinkedIn · 8 Jul 2025 · French
+  other: Client
+  other_role: Client
+  post_turns:
+    - {who: other, text: "Tu sais, je maîtrise parfaitement mon sujet, mais je n’ose pas prendre la parole."}
+    - {who: coach, text: "Elle n’est pas la seule."}
+    - {who: coach, text: "Quand on se prive de prise de parole, on reste invisible, comme un iceberg totalement immergé sous l’eau."}
+    - {who: coach, text: "Prendre la parole n’est pas une option. C’est un levier."}
+    - {who: coach, text: "Il n’y pas de bon moment. Il n'y a que des décisions !"}
+  cue: 0
+  move: 3
+  frames:
+    - ["confession", "knowing the subject perfectly, but not daring to speak up (translated from French)"]
+    - ["normalise", "she is not the only one"]
+    - ["reframe", "staying silent keeps you invisible, like an iceberg under the water"]
+    - ["reframe", "speaking up is not an option, it is a lever"]
+    - ["challenge", "there is no right moment, only decisions"]
+
+thread:
+  situation: peur-de-parler-en-public
+  situation_label: a capable professional who doesn't dare to speak up
+  topic: prise-de-parole-en-public
+  phase: 4
+  belief: 0
+
+default_phase: 4
+phases:
+  - title: Prepare the message
+    keywords: [preparation, prepare, objective, outline, qqocqp, préparation, préparer, objectif, plan, message]
+  - title: Structure the talk
+    keywords: [structure, introduction, conclusion, rule, storytelling, hook, structurer, accroche, règle]
+  - title: Voice and body
+    keywords: [voice, body, posture, gestures, eye, contact, silence, pause, voix, corps, gestes, regard, silences, sourire]
+  - title: Tame the stress
+    keywords: [stress, trac, fear, nerves, breathing, peur, respiration, glossophobie, émotions]
+  - title: Take your place
+    keywords: [meeting, meetings, visibility, confidence, speak, réunion, réunions, confiance, oser, visibilité, hchouma]
+  - title: Practise and get feedback
+    keywords: [practice, practise, feedback, video, rehearse, pratique, pratiquer, répéter, entraînement, filmé]
+
+beliefs:
+  - {title: Speaking up is a lever, text: 'Speaking up is not an option. It’s a lever. (translated from French)', phases: [4, 5]}
+  - {title: Stage fright means it matters, text: 'Stage fright is a sign that what we are doing really matters to us. (translated from French)', phases: [3, 4]}
+  - {title: Confidence comes from doing, text: 'We only know we are capable when we do something and succeed. (translated from French)', phases: [5, 4]}
+  - {title: Content attracts, delivery holds, text: 'Content attracts, delivery holds. (translated from French)', phases: [2, 1]}
+  - {title: Your audience isn't there for you, text: 'When you speak in public, your audience isn’t there for you. (translated from French)', phases: [3, 2]}
+  - {title: Neither improvised nor by heart, text: 'Good public speaking rests neither on total improvisation nor on a text learned by heart. (translated from French)', phases: [0, 1]}
+
+steps:
+  collect: "We read {linkedin} of her LinkedIn posts and her videos: <em>{words} words across {lines} lines.</em> Almost all of it is in French. From this collection, we follow one post, where a client tells Rita why she stays silent. English lines on this page are our translations."
+  trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment Rita answered a client who didn’t dare to speak."]
+  layer1: "Her client says: <em>&ldquo;You know, I master my subject perfectly, but I don’t dare to speak up.&rdquo;</em> Rita’s answer: <em>&ldquo;Speaking up is not an option. It’s a lever.&rdquo;</em> (translated from French). These exact lines are the evidence for everything that follows."
+  layer2: "She doesn’t reassure the client that silence is fine. She shows what staying silent costs, then turns speaking up into something that works for the client. The response stays linked to the exact moment."
+  layer3: "A capable professional knows the subject but stays quiet and watches others speak with ease. In Rita’s material this shows up as <em>fear of speaking in public</em>, in 13 sources."
+  layer4: "Rita keeps coming back to taking your place by speaking up: <em>prendre la parole</em> (speaking up) comes up in 29 of her sources, and stress or stage fright in 41."
+  layer5: "The purpose is to move capable people from staying invisible to using their voice as a lever for confidence, visibility and their career."
+  layer6: "<em>Speaking up is not an option. It’s a lever.</em> This is the principle behind Rita’s answer (translated from French)."
+
+cards:
+  layer1:
+    cue: "You know, I master my subject perfectly, but I don't dare to speak up. (translated from French)"
+    move: "Speaking up is not an option. It's a lever. (translated from French)"
+    foot: Two exact lines &middot; one post &middot; 8 Jul 2025 &middot; French
+  layer2:
+    cue: Says she knows her subject but doesn't dare to speak
+    move: Shows what silence costs, then turns speaking up into a lever
+  layer3:
+    title: Capable but silent
+    text: The client knows the subject well, but stays quiet in meetings while others speak with ease.
+    foot: Situation in {his} material &middot; fear of speaking in public in 13 sources
+  layer4:
+    title: Take your place
+    text: Rita keeps coming back to speaking up in meetings, taming the stress and not waiting to feel ready.
+    foot: Recurring pattern &middot; speaking up in 29 sources, stress or stage fright in 41
+  layer5:
+    title: From invisible to heard
+    text: Stop staying silent to avoid risk. Use your voice to build confidence, visibility and your career.
+    starts: 'Staying invisible'
+    moves_to: 'Speaking up as a lever'
+  layer6:
+    quote: Speaking up is not an option. It's a lever.
+    text: 'In the same post: <em>&ldquo;There is no right moment. There are only decisions!&rdquo;</em> (translated from French)'
+
+dd_lead: Rita's twin follows these in every answer. They come from patterns that run through her posts and videos (translated from French).
+dos:
+  - ["write down the objective of your talk before anything else", "LinkedIn · “Fixez l'objectif de votre prise de parole en public”"]
+  - ["prepare an outline and let the sentences come naturally", "LinkedIn · neither improvisation nor learning by heart"]
+  - ["group your ideas into two or three parts", "LinkedIn · “regrouper ces idées en 2 ou 3 parties”"]
+  - ["use pauses to breathe and give weight to your words", "LinkedIn · “Marquer des silences te permet de respirer”"]
+  - ["keep your gestures between your navel and your shoulders", "LinkedIn · “la carré entre le nombril et les épaules”"]
+  - ["start with a small, imperfect step, like one question in a meeting", "LinkedIn · “agir imparfaitement permet d'avancer”"]
+donts:
+  - ["learn your talk by heart", "LinkedIn · “Est ce que je dois apprendre par cœur ce que je vais dire”"]
+  - ["try to get rid of the stage fright", "LinkedIn · keep it in the green zone"]
+  - ["stay silent in meetings to avoid risk", "LinkedIn · “tu t’es surtout mis dans un piège dangereux”"]
+  - ["shrink your achievements with “I try to” or “it was just”", "LinkedIn · “vous minimisez vos qualités et vos actions”"]
+  - ["end your talk with a simple “that’s it”", "LinkedIn · don’t end with “Voilà!”"]
+  - ["wait for the right moment to start", "LinkedIn · “Il n’y pas de bon moment”"]

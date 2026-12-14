@@ -20,6 +20,7 @@ import random
 import re
 import subprocess
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 import yaml
@@ -277,7 +278,8 @@ def build_story(cfg, C):
         paras = [j for j in range(pre, len(raw_lines)) if raw_lines[j].strip()]
         turns = []
         for pt in post:
-            j = next((j for j in paras if pt['text'].lower() in raw_lines[j].lower()), None)
+            nf = lambda x: unicodedata.normalize('NFKC', x).lower()   # styled Unicode bold/italic in posts matches plain text
+            j = next((j for j in paras if nf(pt['text']) in nf(raw_lines[j])), None)
             if j is None:
                 die(f"session.post_turns text not found in {sess_cfg['file']}: {pt['text']}")
             c = pt['who'] == 'coach'
