@@ -334,8 +334,8 @@ export const NEIL_RUITERS = {
   firstName: 'Neil',
   initials: 'NR',
   participantName: 'User',
-  face: '/media/neil-ruiters-headshot-v2.jpg',
-  portrait: '/media/neil-ruiters-portrait-v2.jpg',
+  face: '/media/neil-ruiters-headshot-v3.jpg',
+  portrait: '/media/neil-ruiters-portrait-v3.jpg',
   room: {
     kind: 'Ask me anything · Demo',
     title: 'Ask about speaking with confidence and leading conversations',
