@@ -1,7 +1,7 @@
 // Demo role plays: our old dashboard slug -> the TrainerTwin Studio slug (dash.trainertwin.com).
 // studio: null means the role play isn't in the Studio yet, so its card keeps the old link.
 // Fill a studio slug in here (GET /api/v1/scenarios lists them) and the card starts the call on this site.
-export const ROLEPLAYS: Record<string, { trainer: string; studio: string | null }> = {
+export const ROLEPLAYS: Record<string, { trainer: string; studio: string | null; title?: string }> = {
   'hand-the-ticket-queue-to-ai': { trainer: 'aishwarya-reganti', studio: null },
   'explain-the-new-strategy-so-it-lands': { trainer: 'antoni', studio: null },
   'the-one-to-one-you-keep-putting-off-liam-team-lead-bevan-bro': { trainer: 'bevan-broadbent', studio: null },
@@ -25,7 +25,7 @@ export const ROLEPLAYS: Record<string, { trainer: string; studio: string | null 
   'the-deal-that-s-with-the-decision-maker': { trainer: 'shelley-walters', studio: null },
   'your-first-one-to-one-as-the-new-ceo': { trainer: 'tony-latimer', studio: null },
   'the-first-meeting-with-a-production-director': { trainer: 'werner-hess', studio: null },
-  'the-car-that-isn-t-ready': { trainer: 'yann-thepaut', studio: 'latencytest-car-not-ready' },
+  'the-car-that-isn-t-ready': { trainer: 'yann-thepaut', studio: 'latencytest-car-not-ready', title: 'The car that isn’t ready' },
 }
 
 export const OLD_DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
