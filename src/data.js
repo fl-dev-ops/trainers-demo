@@ -264,6 +264,21 @@ export const AISHWARYA_REGANTI = {
   },
 }
 
+export const NANDY_MANON = {
+  id: 'nandy-manon',
+  name: 'Nandy Mañón',
+  firstName: 'Nandy',
+  initials: 'NM',
+  participantName: 'User',
+  face: '/media/nandy-manon-headshot.jpg',
+  portrait: '/media/nandy-manon-headshot.jpg',
+  room: {
+    kind: 'Methodology · Demo',
+    title: 'How Nandy’s twin learns',
+    scenario: 'Methodology demo only. There is no live twin for Nandy yet.',
+  },
+}
+
 export const ALBANDERY_ALASHI = {
   id: 'albandery-alashi',
   name: 'Albandery Alashi',
@@ -786,6 +801,13 @@ COLLY_GRAHAM.sources = [
   ]],
   ['Website', '29 pages', [
     ['collygraham.com and salesxcellence.com', 'Keynotes, books, programmes and approach'],
+  ]],
+]
+
+NANDY_MANON.sourceSummary = '12 LinkedIn posts · LinkedIn profile'
+NANDY_MANON.sources = [
+  ['LinkedIn', '12 posts', [
+    ['Nandy Mañón on LinkedIn', 'Her own posts, August 2024 to April 2026, about facilitating and coaching'],
   ]],
 ]
 
