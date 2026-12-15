@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { NEIL_RUITERS, RITA_BERRADA, DOUGLAS_HANNAH, WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
+import { NEIL_RUITERS, RITA_BERRADA, DOUGLAS_HANNAH, WERNER_HESS, AISHWARYA_REGANTI, ALBANDERY_ALASHI, NANDY_MANON, ROB_SNOEIJEN, YANN_THEPAUT, SASCHA_WINTER, CECILIA_PELLET_MANY, COLLY_GRAHAM, ANTONI, BEVAN_BROADBENT, CLIVE_MILLER, DARREN_MITCHELL, FLO_AKINBIYI, GOPAL_RAJGURU, JAMEEL, JOHNNY_DANIELE, MARCUS_CAUCHI, PRATHOSH, SEAN_WEAFER, NATALIE_SEREBRENNIK, SHEHZAD_MUKADAM, SHELLEY_WALTERS, TONY_LATIMER, TWIN } from '../data.js'
 
 export const metadata: Metadata = {
   title: 'Trainer demos · TrainerTwin',
@@ -347,6 +347,24 @@ export default function Home() {
               <div className="row">
                 <Link href="/albandery-alashi" className="btn btn--strong">
                   Explore Albandery’s demo
+                </Link>
+              </div>
+            </div>
+          </article>
+          <article className="path">
+            <div className="path-b">
+              <Image
+                src={NANDY_MANON.face}
+                alt={NANDY_MANON.name}
+                width={76}
+                height={76}
+                style={{ borderRadius: '50%', objectFit: 'cover' }}
+              />
+              <h2>{NANDY_MANON.name}</h2>
+              <p>See how an AI twin learns Nandy’s way of coaching English communication, and how her learners could reach it on WhatsApp, Slack or Teams.</p>
+              <div className="row">
+                <Link href="/nandy-manon" className="btn btn--strong">
+                  Explore Nandy’s demo
                 </Link>
               </div>
             </div>

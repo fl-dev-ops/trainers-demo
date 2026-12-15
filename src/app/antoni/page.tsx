@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { ANTONI } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
@@ -57,8 +58,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>Explain the new strategy so it lands</h2>
               <div className="row">
-                <a href="https://dash.roleplay.foreverlearning.in/agents/explain-the-new-strategy-so-it-lands" target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'explain-the-new-strategy-so-it-lands'} />
               </div>
             </div>
           </article>

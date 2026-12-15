@@ -33,7 +33,7 @@ USERS = os.environ.get('COACH_USERS_DIR') or next(
     os.path.join(os.getcwd(), 'users'))
 
 # top-level data folder -> page kind (see KIND in template.html)
-KIND_OF_DIR = {'youtube': 'youtube', 'youtube-guests': 'youtube', 'linkedin-video': 'youtube', 'linkedin': 'linkedin', 'website': 'web', 'website-2026': 'web', 'linkedin-recommendations': 'recommendation',
+KIND_OF_DIR = {'youtube': 'youtube', 'mediaspace': 'lecture', 'youtube-guests': 'youtube', 'linkedin-video': 'youtube', 'linkedin': 'linkedin', 'website': 'web', 'website-2026': 'web', 'linkedin-recommendations': 'recommendation',
                'medium': 'medium', 'docs': 'doc', 'drive': 'doc', 'loom': 'recording', 'recordings': 'recording',
                'instagram': 'instagram', 'twitter': 'twitter', 'x': 'twitter'}
 MAX_L1, MAX_L2, N_TOPICS = 30000, 22000, 44
@@ -464,7 +464,8 @@ KIND_WORDS = {'youtube': ('video', 'videos'), 'linkedin': ('LinkedIn post', 'Lin
               'medium': ('Medium article', 'Medium articles'), 'doc': ('document', 'documents'),
               'recording': ('recorded session', 'recorded sessions'), 'instagram': ('Instagram post', 'Instagram posts'),
               'twitter': ('post on X', 'posts on X'),
-              'recommendation': ('LinkedIn recommendation', 'LinkedIn recommendations')}
+              'recommendation': ('LinkedIn recommendation', 'LinkedIn recommendations'),
+              'lecture': ('course lecture', 'course lectures')}
 
 
 class Strict(dict):

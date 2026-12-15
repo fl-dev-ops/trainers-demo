@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { PRATHOSH } from '@/data.js'
 import MadeFrom from '@/components/MadeFrom.jsx'
 import TrustFooter from '@/components/TrustFooter.jsx'
@@ -77,8 +78,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>Defend your project in the viva</h2>
               <div className="row">
-                <a href="https://dash.roleplay.foreverlearning.in/agents/defend-your-project-in-the-viva" target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'defend-your-project-in-the-viva'} />
               </div>
             </div>
           </article>

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { FLO_AKINBIYI } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
@@ -10,7 +11,6 @@ const QUESTIONS = [
   'How do I make my presentation memorable?',
 ]
 
-const ROLEPLAY_URL = 'https://dash.roleplay.foreverlearning.in/agents/five-minutes-with-a-distracted-ceo-karim-flo-akinbiyi'
 
 
 export default function Welcome() {
@@ -63,8 +63,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>Win five minutes with a busy CEO</h2>
               <div className="row">
-                <a href={ROLEPLAY_URL} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={'five-minutes-with-a-distracted-ceo-karim-flo-akinbiyi'} />
               </div>
             </div>
           </article>

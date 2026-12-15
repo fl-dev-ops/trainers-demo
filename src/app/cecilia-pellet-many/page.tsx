@@ -1,12 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import RoleplayStart from '@/components/RoleplayStart'
 import { CECILIA_PELLET_MANY } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import OfferSteps from '@/components/OfferSteps.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
-const DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 
 /* Role play (7 Dec 2026): the end of a job interview in Geneva, when HR switches to English. Built on Cécilia's own posts (how to answer "Do you speak English well?", one-word answers, the right to make mistakes). Third person. */
 const ROLE_PLAY = {
@@ -65,8 +65,7 @@ export default function Welcome() {
             <div className="path-b">
               <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <a href={DASH + ROLE_PLAY.slug} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
-                <span className="meta">Opens the role-play app</span>
+                <RoleplayStart slug={ROLE_PLAY.slug} />
               </div>
             </div>
           </article>

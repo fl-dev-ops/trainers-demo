@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { RITA_BERRADA } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
+import { TwinNotebook } from '@/components/ProfileCards.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
@@ -37,16 +38,14 @@ export default function Welcome() {
               </div>
             </div>
           </article>
-          <article className="path path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
-              <span className="peek-k">AI twin</span>
-              <span className="soon-tag">Coming soon</span>
-            </div>
+          <article className="path">
+            <TwinNotebook trainer={RITA_BERRADA} livePath="/rita-berrada/live" plain notes={[{ label: 'QnA', aria: 'Ask Rita’s twin a question', query: { mode: 'ama' } }, { label: 'Role play review', aria: 'Review your role play session with Rita’s twin', query: { mode: 'review' } }]} />
             <div className="path-b">
               <h2>Ask {RITA_BERRADA.firstName}’s twin live</h2>
               <p>Ask {RITA_BERRADA.firstName}’s twin about stage fright, preparing a talk, job interviews or speaking up in meetings, or review your role play session with it.</p>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <Link href="/rita-berrada/live" className="btn btn--strong card-link">Start asking</Link>
+                <span className="meta">{RITA_BERRADA.room.kind}</span>
               </div>
             </div>
           </article>

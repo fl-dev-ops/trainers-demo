@@ -1,0 +1,112 @@
+# Nandy Mañón (English communication coach, PwC Acceleration Centers Mexico). Build with:
+#   python build.py build nandy-manon
+# Source: lore users/nandy-manon: 12 own LinkedIn posts (Aug 2024 to Apr 2026, about 1k words) + profile. No videos,
+# website, talks or podcasts exist (checked 10 Dec 2026), so the page follows one written post (session.post_turns).
+# Exchange (15 Dec 2026, Lalith asked Claude to pick): her post of 27 Apr 2026 after facilitating the Communication and
+# Relationship Management workshops in Buenos Aires. The only post with a coaching idea in it (the rest are job news,
+# certificates, hiring and volunteering). A monologue like Gopal's and Albandery's: she names the moment herself (nerves
+# before starting, even after many workshops) and answers it (she has come to appreciate them: they remind her she cares
+# and is growing). Principle from the same post: "learning is never one-sided". Every quote is verbatim from lore.
+# Standard from 4 Dec 2026: five screens left out (skip below). Pronouns she/her.
+
+coach:
+  slug: nandy-manon
+  name: Nandy
+  full_name: Nandy Mañón
+  pronouns: [she, her, her]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+session:
+  file: linkedin/posts/2026-04-27-grateful-inspired-and-still-reflecting.md
+  title: Nerves before the workshop starts
+  kind: LinkedIn · 27 Apr 2026 · after the Buenos Aires workshops
+  other: The nerves
+  other_role: The nerves
+  post_turns:
+    - {who: coach, text: "Even after facilitating multiple workshops, I still feel those nerves before starting…"}
+    - {who: coach, text: "but I’ve come to appreciate them. They remind me that I care, that I’m growing, and that each opportunity is helping me unlock more of my potential."}
+    - {who: coach, text: "Every session reminded me that learning is never one-sided."}
+    - {who: coach, text: "While we were there to guide, I walked away learning just as much from the participants and my fellow facilitators."}
+  cue: 0
+  move: 1
+  frames:
+    - ["statement", "naming the nerves she still feels before a workshop starts, even after many"]
+    - ["reframe", "she has come to appreciate them: they show she cares and is growing"]
+    - ["statement", "every session is learning on both sides"]
+    - ["statement", "the facilitator learns as much as the participants"]
+
+thread:
+  situation: nerves-before-facilitating
+  situation_label: nerves before a session starts
+  topic: facilitation
+  phase: 1
+  belief: 0
+
+default_phase: 1
+phases:
+  - title: Prepare the session
+    keywords: [training, course, program, programme, design, instructional, certification, skills]
+  - title: Step in front of the room
+    keywords: [facilitate, facilitating, facilitator, facilitators, workshop, workshops, session, nerves, deliver]
+  - title: Listen and connect
+    keywords: [listening, communication, presence, relationship, connect, connection, collaboration]
+  - title: Learn from the room
+    keywords: [learning, learn, learned, participants, peers, reflecting, growth]
+  - title: Grow the people
+    keywords: [associates, development, leaders, leadership, interns, talent, team, teams]
+
+beliefs:
+  - {title: Learning goes both ways, text: 'Every session reminded me that learning is never one-sided.', phases: [3, 1]}
+  - {title: Nerves mean you care, text: 'They remind me that I care, that I’m growing', phases: [1, 3]}
+  - {title: Connect beyond the screen, text: 'how much more powerful collaboration becomes when you can truly connect beyond the screen', phases: [2, 4]}
+  - {title: People are the foundation, text: 'Associates are truly the foundation of everything we build.', phases: [4, 0]}
+  - {title: Skills that matter, text: 'active listening, effective communication, and presence — skills that make a real difference', phases: [2, 0]}
+
+steps:
+  collect: "We read {linkedin} of her LinkedIn posts and her profile: <em>{words} words across {lines} lines.</em> From this collection, we follow one post, written after she facilitated communication workshops in Buenos Aires, where she talks about the nerves she still feels before a session."
+  trace: ["One post becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the exact lines Nandy wrote after her workshops."]
+  layer1: "The post names the moment honestly: <em>&ldquo;Even after facilitating multiple workshops, I still feel those nerves before starting…&rdquo;</em> Her answer follows in the same breath: <em>&ldquo;but I’ve come to appreciate them.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "She doesn’t try to get rid of the nerves. She reads them as a sign that she cares and is still growing. The response stays linked to the exact moment."
+  layer3: "A facilitator is about to start a session and feels the nerves, even with experience. In Nandy’s material this is <em>nerves before a session starts</em>."
+  layer4: "Nandy keeps coming back to facilitating: she writes about leading workshops and training sessions in 3 of her posts, from interns to newly promoted senior associates."
+  layer5: "The purpose is to keep showing up and growing in front of the room, learning alongside the people she teaches."
+  layer6: "<em>Learning is never one-sided.</em> This is the principle behind Nandy’s reflection."
+
+cards:
+  layer1:
+    cue: Even after facilitating multiple workshops, I still feel those nerves before starting…
+    move: "but I’ve come to appreciate them."
+    foot: Two exact lines &middot; one post &middot; back to back
+  layer2:
+    cue: Names the nerves before a session
+    move: Reads them as care and growth, not a warning
+  layer3:
+    title: Nervous before the session starts
+    text: The facilitator is about to begin, has done it many times, and still feels the nerves.
+    foot: Situation in {his} material &middot; &ldquo;nerves&rdquo; in her Buenos Aires post
+  layer4:
+    title: Leading the room
+    text: Nandy keeps writing about facilitating workshops and training sessions, and what they teach her.
+    foot: Recurring pattern &middot; facilitating in 3 of 12 posts
+  layer5:
+    title: Grow in front of the room
+    text: Keep showing up, use the nerves as a sign you care, and learn from the people you teach.
+    starts: 'Fighting the nerves'
+    moves_to: 'Learning from the room'
+  layer6:
+    quote: Learning is never one-sided.
+    text: 'The same post closes on her people: <em>&ldquo;Associates are truly the foundation of everything we build.&rdquo;</em>'
+
+dd_lead: Nandy's twin follows these in every answer. They come from her own posts about facilitating and coaching.
+dos:
+  - ["accept the nerves before a session as a sign you care", "LinkedIn · “They remind me that I care, that I’m growing”"]
+  - ["learn from your participants while you guide them", "LinkedIn · “I walked away learning just as much from the participants”"]
+  - ["practise active listening, clear communication and presence", "LinkedIn · Future Ready Interns workshops"]
+  - ["connect with people beyond the screen when you can", "LinkedIn · “truly connect beyond the screen”"]
+donts:
+  - ["wait for the nerves to disappear before you start", "LinkedIn · “Even after facilitating multiple workshops, I still feel those nerves”"]
+  - ["treat a session as one-way teaching", "LinkedIn · “learning is never one-sided”"]
+  - ["reduce development to skill-building", "LinkedIn · “isn’t just about skill-building—it’s about shaping future leaders”"]
