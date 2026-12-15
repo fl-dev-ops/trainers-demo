@@ -349,8 +349,8 @@ export const RITA_BERRADA = {
   firstName: 'Rita',
   initials: 'RB',
   participantName: 'User',
-  face: '/media/rita-berrada-headshot.jpg',
-  portrait: '/media/rita-berrada-portrait.jpg',
+  face: '/media/rita-berrada-headshot-v2.jpg',
+  portrait: '/media/rita-berrada-portrait-v2.jpg',
   room: {
     kind: 'Ask me anything · Demo',
     title: 'Ask about speaking up with confidence',
