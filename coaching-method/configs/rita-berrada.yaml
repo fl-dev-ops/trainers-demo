@@ -88,8 +88,8 @@ cards:
     move: "Speaking up is not an option. It's a lever. (translated from French)"
     foot: Two exact lines &middot; one post &middot; 8 Jul 2025 &middot; French
   layer2:
-    cue: Says she knows her subject but doesn't dare to speak
-    move: Shows what silence costs, then turns speaking up into a lever
+    cue: A capable professional holds back from speaking up
+    move: Reframes the silence as a cost, and speaking as a way to be seen
   layer3:
     title: Capable but silent
     text: The client knows the subject well, but stays quiet in meetings while others speak with ease.
