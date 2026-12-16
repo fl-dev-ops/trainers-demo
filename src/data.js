@@ -264,6 +264,21 @@ export const AISHWARYA_REGANTI = {
   },
 }
 
+export const ERICA_SCARLETT = {
+  id: 'erica-scarlett',
+  name: 'Erica Scarlett',
+  firstName: 'Erica',
+  initials: 'ES',
+  participantName: 'User',
+  face: '/media/erica-scarlett-headshot.jpg',
+  portrait: '/media/erica-scarlett-headshot.jpg',
+  room: {
+    kind: 'Methodology · Demo',
+    title: 'How Erica’s twin learns',
+    scenario: 'Methodology demo only. There is no live twin for Erica yet.',
+  },
+}
+
 export const NANDY_MANON = {
   id: 'nandy-manon',
   name: 'Nandy Mañón',
@@ -816,6 +831,13 @@ COLLY_GRAHAM.sources = [
   ]],
   ['Website', '29 pages', [
     ['collygraham.com and salesxcellence.com', 'Keynotes, books, programmes and approach'],
+  ]],
+]
+
+ERICA_SCARLETT.sourceSummary = '11 LinkedIn posts · LinkedIn profile'
+ERICA_SCARLETT.sources = [
+  ['LinkedIn', '11 posts', [
+    ['Erica Scarlett on LinkedIn', 'Her own posts, September 2025 to July 2026, about public speaking, presence and confidence'],
   ]],
 ]
 
