@@ -86,7 +86,7 @@ steps:
   layer1: "The post starts with what a client says: <em>&ldquo;We need better communication in our team.&rdquo;</em> Neil’s answer is a question: <em>&ldquo;What’s really making this difficult right now?&rdquo;</em> These exact lines are the evidence for everything that follows."
   layer2: "He doesn’t offer a training, a tool or a framework. He holds back the solution and asks about the difficulty underneath the request. The response stays linked to the exact moment."
   layer3: "A client names a problem in general words and expects a solution straight away. In Neil’s material this shows up as <em>jumping to solutions without understanding</em>."
-  layer4: "Neil keeps coming back to understanding the other person before speaking: <em>understand</em> comes up in 25 of his sources, and <em>listen</em> in 11."
+  layer4: "Neil keeps coming back to understanding the other person before speaking: <em>understand</em> comes up in 23 of his sources, and <em>listen</em> in 10."
   layer5: "The purpose is to move a conversation from offering solutions to uncovering the real need."
   layer6: "<em>People don’t buy when they understand you. They buy when they feel understood.</em> This is the principle behind Neil’s question."
 
@@ -105,7 +105,7 @@ cards:
   layer4:
     title: Understand before you speak
     text: Neil keeps coming back to listening first, asking better questions and checking what the other person understood.
-    foot: Recurring pattern &middot; understand in 25 sources, listen in 11
+    foot: Recurring pattern &middot; understand in 23 sources, listen in 10
   layer5:
     title: Find the real need
     text: Stop answering the request on the surface. Ask the question that shows what is really making it hard.
