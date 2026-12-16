@@ -33,5 +33,6 @@ export const OLD_DASH = 'https://dash.roleplay.foreverlearning.in/agents/'
 /** Where a role-play card should go: our in-site call when the Studio slug is known, else the old app. */
 export function roleplayTarget(slug: string): { href: string; inSite: boolean } {
   const r = ROLEPLAYS[slug]
-  return r?.studio ? { href: `/roleplay/${slug}`, inSite: true } : { href: OLD_DASH + slug, inSite: false }
+  // Studio role plays open the Studio dashboard directly (the SDRs are signed in there), not our own /roleplay page.
+  return r?.studio ? { href: `https://dash.trainertwin.com/roleplay/${r.studio}`, inSite: false } : { href: OLD_DASH + slug, inSite: false }
 }
