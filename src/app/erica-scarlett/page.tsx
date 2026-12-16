@@ -15,7 +15,7 @@ const ROLE_PLAY = {
   href: 'https://dash.trainertwin.com/roleplay/latencytest-proposal-executive-committee',
   title: 'Present your proposal to the executive committee',
   coachee: { role: 'Manager', text: 'A manager in Windhoek who knows the work well and has two minutes at the executive committee to get a proposal approved.', practises: ['Opening with the point', 'Staying calm when interrupted', 'Ending with a clear ask'] },
-  persona: { role: 'Chief Executive', name: 'Helena Shikongo', photo: '/media/erica-roleplay-helena.jpg', behaviour: ['Calm', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Chief Executive who chairs the executive committee in Windhoek. Busy, calm and fair; she respects people who are composed and get to the point.' },
+  persona: { role: 'Chief Executive', name: 'Helena', photo: '/media/erica-roleplay-helena.jpg', behaviour: ['Calm', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Chief Executive who chairs the executive committee in Windhoek. Busy, calm and fair; she respects people who are composed and get to the point.' },
 }
 
 export default function Welcome() {
