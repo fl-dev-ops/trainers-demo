@@ -1,0 +1,115 @@
+# Erica Scarlett (public speaking and communication coach, Windhoek, Namibia; founder of Scarlett Speaking Lab). Build with:
+#   python build.py build erica-scarlett
+# Source: lore users/erica-scarlett: her LinkedIn profile and all 11 of her own posts (Sep 2025 to Jul 2026, about 610 words).
+# Nothing else exists publicly (searched 16 Dec 2026 under Erica Scarlett and her earlier name Erica Mulondo): no website
+# (scarlettspeakinglab.com is parked), no talks, podcasts or videos with sound. So the page follows one written post
+# (session.post_turns), like Nandy's.
+# Exchange (16 Dec 2026, Claude's pick for Lalith): her post of 14 Jul 2026, a monologue like Gopal's: she names the
+# learner's fear herself ("Fear speaking in public?") and answers it ("The difference between fear and confidence is
+# practice."). Principle from her 7 Jul 2026 post, different from the L1 reply: "Confidence is a skill that can be learned."
+# Counts (body text of her 11 posts): "fear" in 3 posts; "presence" or "confiden" in 6 posts.
+# Standard from 4 Dec 2026: five screens left out (skip below). Layer rules: memory methodology-layer-rules. Pronouns she/her.
+
+coach:
+  slug: erica-scarlett
+  name: Erica
+  full_name: Erica Scarlett
+  pronouns: [she, her, her]
+
+mobile: true
+
+skip: [about, transcript, speakers, meaning, cue]
+
+session:
+  file: linkedin/posts/2026-07-14-fear-speaking-in-public-youre.md
+  title: Afraid to speak in public
+  kind: LinkedIn · 14 Jul 2026 · Scarlett Speaking Lab
+  other: The fear
+  other_role: The fear
+  post_turns:
+    - {who: coach, text: "Fear speaking in public? You're not alone. 75% of people experience it."}
+    - {who: coach, text: "The difference between fear and confidence is practice."}
+    - {who: coach, text: "Join our SSL Clubhouse Programme and take the step toward becoming a confident orator."}
+  cue: 0
+  move: 1
+  frames:
+    - ["statement", "naming the fear of speaking in public, and how common it is"]
+    - ["reframe", "what separates fear from confidence is practice"]
+    - ["statement", "an invitation to take the first step in her programme"]
+
+thread:
+  situation: fear-of-speaking
+  situation_label: a learner who is afraid to speak in front of others
+  topic: public-speaking-confidence
+  phase: 1
+  belief: 0
+
+default_phase: 1
+phases:
+  - title: Master your inner voice
+    keywords: [story, attention, focus, inner, overthinking, mind, clarity]
+  - title: Face the fear
+    keywords: [fear, anxiety, afraid, courage, nervous, alone]
+  - title: Practise the skill
+    keywords: [practice, practise, skill, consistent, preparation, discipline, programme, clubhouse]
+  - title: Connect with presence
+    keywords: [presence, eye, eyes, listen, connect, connection, conversation]
+  - title: Lead with impact
+    keywords: [impact, influence, lead, leadership, results, credibility, achievements]
+
+beliefs:
+  - {title: Confidence can be learned, text: 'Confidence is a skill that can be learned.', phases: [1, 2]}
+  - {title: Practice beats fear, text: 'The difference between fear and confidence is practice.', phases: [2, 1]}
+  - {title: Presence leads, text: 'Presence is a leadership advantage.', phases: [3, 4]}
+  - {title: Eyes speak first, text: 'Before a single word is spoken, your eyes have already started the conversation.', phases: [3, 1]}
+  - {title: Master your inner voice, text: 'Master your inner voice. Protect your focus.', phases: [0, 2]}
+  - {title: Preparation over performance, text: 'choosing preparation over performance, clarity over noise, and discipline over display', phases: [2, 4]}
+
+steps:
+  collect: "We read {linkedin} of her LinkedIn posts and her profile: <em>{words} words across {lines} lines.</em> From this collection, we follow one post, where Erica speaks to the people who are afraid to speak in public."
+  trace: ["One post becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the exact lines Erica wrote."]
+  layer1: "The post opens on the learner’s worry: <em>&ldquo;Fear speaking in public? You're not alone. 75% of people experience it.&rdquo;</em> Her answer comes next: <em>&ldquo;The difference between fear and confidence is practice.&rdquo;</em> These exact lines are the evidence for everything that follows."
+  layer2: "She first tells the learner the worry is shared by most people, then points to repetition as the way through, not talent. The response stays linked to the exact moment."
+  layer3: "A learner holds back from speaking up because the thought of an audience frightens them. In Erica’s material this is <em>a learner who is afraid to speak in front of others</em>; fear comes up in 3 of her 11 posts."
+  layer4: "Erica keeps coming back to presence and confidence: one or both appear in 6 of her 11 posts, from eye contact to staying calm under pressure."
+  layer5: "The purpose is to move learners from waiting to feel ready to building confidence by doing it, again and again."
+  layer6: "<em>Confidence is a skill that can be learned.</em> This is the principle behind Erica’s answer."
+
+cards:
+  layer1:
+    cue: "Fear speaking in public? You're not alone. 75% of people experience it."
+    move: "The difference between fear and confidence is practice."
+    foot: Two exact lines &middot; one post &middot; back to back
+  layer2:
+    cue: Names a worry most learners share
+    move: Points to repetition as the way through, not talent
+  layer3:
+    title: Afraid of the audience
+    text: The learner has something to say but holds back, because standing in front of others feels frightening.
+    foot: Situation in {his} material &middot; &ldquo;fear&rdquo; in 3 of 11 posts
+  layer4:
+    title: Presence and confidence
+    text: Erica keeps writing about presence and confidence, from eye contact to staying calm while doing the real work.
+    foot: Recurring pattern &middot; &ldquo;presence&rdquo; or &ldquo;confidence&rdquo; in 6 of 11 posts
+  layer5:
+    title: Build confidence by doing
+    text: Stop waiting to feel ready. Rehearse, speak, and let each attempt make the next one easier.
+    starts: 'Waiting to feel ready'
+    moves_to: 'Confidence built by doing'
+  layer6:
+    quote: Confidence is a skill that can be learned.
+    text: 'Another post puts it as a leader would: <em>&ldquo;Presence is a leadership advantage.&rdquo;</em>'
+
+dd_lead: Erica's twin follows these in every answer. They come from her own posts about speaking and presence.
+dos:
+  - ["practise until speaking feels like a skill, not a fear", "LinkedIn · “The difference between fear and confidence is practice.”"]
+  - ["listen to understand, not to respond", "LinkedIn · “listen to understand, not to respond”"]
+  - ["silence distractions and give the room your full presence", "LinkedIn · “silence distractions”"]
+  - ["start the conversation with your eyes", "LinkedIn · “your eyes have already started the conversation”"]
+  - ["ask yourself what story you are telling yourself", "LinkedIn · “What story are you telling yourself?”"]
+  - ["choose preparation over performance", "LinkedIn · “choosing preparation over performance”"]
+donts:
+  - ["think you are the only one who is afraid", "LinkedIn · “You're not alone. 75% of people experience it.”"]
+  - ["let your achievements be seen while your voice goes unheard", "LinkedIn · “your achievements are seen, but your voice leaves a lasting impression”"]
+  - ["advertise effort instead of showing results", "LinkedIn · “High-performing professionals do not advertise effort”"]
+  - ["let overthinking take over", "LinkedIn · “Running is better than overthinking.”"]
