@@ -3,10 +3,20 @@ import Link from 'next/link'
 import { NEIL_RUITERS } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
-import { TwinNotebook } from '@/components/ProfileCards.jsx'
+import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
-// Methodology, live twin (QnA, Role play review) and a role play that is still being built.
+// Methodology, live twin (QnA, Role play review) and the role play.
+
+/* Neil's role play in the Studio ("Feedback to someone who used to be your peer", built with Copilot on 16 Dec 2026).
+   Third person. Built on his posts about newly promoted supervisors (observation not judgement, one genuine question,
+   check understanding, clear agreement). C.O.N.N.E.C.T. is his sales framework, so it is not used here. */
+const ROLE_PLAY = {
+  href: 'https://dash.trainertwin.com/roleplay/latencytest-feedback-former-peer',
+  title: 'Feedback to someone who used to be your peer',
+  coachee: { role: 'Supervisor', text: 'A shift supervisor, promoted from the team two months ago, who has to give feedback to a colleague of eighteen years about a weekly report that keeps arriving late.', practises: ['Observation, not judgement', 'One genuine question', 'Clear agreement'] },
+  persona: { role: 'Stock controller', name: 'Johan van Wyk', photo: '/media/neil-roleplay-johan.jpg', behaviour: ['Proud', 'Guarded'], speaking: ['Polite', 'Short answers'], text: 'Senior stock controller at a distribution centre in Cape Town, 54, eighteen years at the company. Respected by the team, polite but guarded with the new, much younger supervisor.' },
+}
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -50,16 +60,13 @@ export default function Welcome() {
               </div>
             </div>
           </article>
-          <article className="path path--wide path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
-              <span className="peek-k">Role play</span>
-              <span className="soon-tag">Coming soon</span>
-            </div>
+          <article className="path path--wide">
+            <RoleplayPair coachee={ROLE_PLAY.coachee} persona={ROLE_PLAY.persona} />
             <div className="path-b">
-              <h2>Practise a difficult conversation with your team</h2>
-              <p>A role play built on {NEIL_RUITERS.firstName}’s method is on the way: a supervisor gives feedback to a team member and finds the real need before offering a solution.</p>
+              <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <a href={ROLE_PLAY.href} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
+                <span className="meta">Opens the role-play app</span>
               </div>
             </div>
           </article>
