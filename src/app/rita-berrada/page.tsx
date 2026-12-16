@@ -15,7 +15,7 @@ const ROLE_PLAY = {
   href: 'https://dash.trainertwin.com/roleplay/latencytest-your-turn-weekly-meeting',
   title: 'Your turn in the weekly meeting',
   coachee: { role: 'Manager', text: 'A manager who knows the subject well but usually stays quiet in meetings, with an idea to share when the director goes round the table.', practises: ['Taking the floor', 'Structure in 2 or 3 points', 'Handling a difficult question'] },
-  persona: { role: 'Director', name: 'Claire Martin', photo: '/media/rita-roleplay-claire.jpg', behaviour: ['Direct', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Director who chairs the weekly team meeting in Casablanca. Busy, direct and fair; she respects people who are clear and gets impatient with vague answers.' },
+  persona: { role: 'Director', name: 'Claire Martin', photo: '/media/rita-roleplay-claire-v2.jpg', behaviour: ['Direct', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Director who chairs the weekly team meeting in Casablanca. Busy, direct and fair; she respects people who are clear and gets impatient with vague answers.' },
 }
 
 export default function Welcome() {
