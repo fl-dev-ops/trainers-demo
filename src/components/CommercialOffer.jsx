@@ -22,7 +22,7 @@ const STEPS = [
     items: [
       'We ingest your material to build your twin',
       'A dedicated Customer Success resource',
-      'Includes 1,000 design-partner minutes',
+      'Includes MINUTES design-partner minutes',
     ],
   },
   {
@@ -50,7 +50,9 @@ const Arrow = () => (
   </svg>
 )
 
-export default function CommercialOffer() {
+/* minutes: design-partner minutes in the build. Default '1,000' (coaches already shown it);
+   '100+' for coaches whose demo is still ahead, plus Rita and Yann (Lalith, 16 Dec 2026). */
+export default function CommercialOffer({ minutes = '1,000' }) {
   const [open, setOpen] = useState(false)
   const ref = useRef(null)
 
@@ -87,13 +89,13 @@ export default function CommercialOffer() {
                   <span className="cm-k">{s.k}</span>
                   {s.title ? <span className="cm-title">{s.title}</span> : <span className="cm-price"><strong>{s.price}</strong>{s.unit && <small>{s.unit}</small>}</span>}
                   {s.lead && <p className="cm-lead">{s.lead}</p>}
-                  <ul>{s.items.map((t) => <li key={t}>{t}</li>)}</ul>
+                  <ul>{s.items.map((t) => <li key={t}>{t.replace('MINUTES', minutes)}</li>)}</ul>
                 </div>
                 {i < STEPS.length - 1 && <Arrow />}
               </div>
             ))}
           </div>
-          <p className="cm-note">All prices in USD, inclusive of taxes, for voice and text. As a design partner, your build includes <b>1,000 minutes</b> to test with past clients.</p>
+          <p className="cm-note">All prices in USD, inclusive of taxes, for voice and text. As a design partner, your build includes <b>{minutes} minutes</b> to test with past clients.</p>
 
           <div className="cm-ways">
             <h3>Two ways our coaches package it</h3>
