@@ -354,24 +354,6 @@ export default function Home() {
           <article className="path">
             <div className="path-b">
               <Image
-                src={ERICA_SCARLETT.face}
-                alt={ERICA_SCARLETT.name}
-                width={76}
-                height={76}
-                style={{ borderRadius: '50%', objectFit: 'cover' }}
-              />
-              <h2>{ERICA_SCARLETT.name}</h2>
-              <p>See how an AI twin learns Erica’s way of coaching public speaking, and how her learners could reach it on WhatsApp, Slack or Teams.</p>
-              <div className="row">
-                <Link href="/erica-scarlett" className="btn btn--strong">
-                  Explore Erica’s demo
-                </Link>
-              </div>
-            </div>
-          </article>
-          <article className="path">
-            <div className="path-b">
-              <Image
                 src={NANDY_MANON.face}
                 alt={NANDY_MANON.name}
                 width={76}
@@ -527,6 +509,24 @@ export default function Home() {
               <div className="row">
                 <Link href="/douglas-hannah" className="btn btn--strong">
                   Explore Douglas’s demo
+                </Link>
+              </div>
+            </div>
+          </article>
+          <article className="path">
+            <div className="path-b">
+              <Image
+                src={ERICA_SCARLETT.face}
+                alt={ERICA_SCARLETT.name}
+                width={76}
+                height={76}
+                style={{ borderRadius: '50%', objectFit: 'cover' }}
+              />
+              <h2>{ERICA_SCARLETT.name}</h2>
+              <p>See how an AI twin learns Erica’s way of coaching public speaking, and how her learners could reach it on WhatsApp, Slack or Teams.</p>
+              <div className="row">
+                <Link href="/erica-scarlett" className="btn btn--strong">
+                  Explore Erica’s demo
                 </Link>
               </div>
             </div>
