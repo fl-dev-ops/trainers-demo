@@ -2,11 +2,22 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { RITA_BERRADA } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
-import { TwinNotebook } from '@/components/ProfileCards.jsx'
+import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { Sparkle } from '@/components/Icons.jsx'
 
 // Methodology live; the twin (English, from her French material) and the role play are still being set up.
+
+/* Rita's role play in the Studio (scenario "Your turn in the weekly meeting", built with Copilot on 16 Dec 2026).
+   Third person. Built on her posts: the client who masters her subject but doesn't dare speak (8 Jul 2025),
+   avoidance in meetings (19 Sep 2025), "hchouma" (12 May 2026) and her rule of 3 structure (12 Aug 2025). */
+const ROLE_PLAY = {
+  href: 'https://dash.trainertwin.com/roleplay/latencytest-your-turn-weekly-meeting',
+  title: 'Your turn in the weekly meeting',
+  coachee: { role: 'Manager', text: 'A manager who knows the subject well but usually stays quiet in meetings, with an idea to share when the director goes round the table.', practises: ['Taking the floor', 'Structure in 2 or 3 points', 'Handling a difficult question'] },
+  persona: { role: 'Director', name: 'Claire Martin', photo: '/media/rita-roleplay-claire.jpg', behaviour: ['Direct', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Director who chairs the weekly team meeting in Casablanca. Busy, direct and fair; she respects people who are clear and gets impatient with vague answers.' },
+}
+
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -49,16 +60,13 @@ export default function Welcome() {
               </div>
             </div>
           </article>
-          <article className="path path--wide path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
-              <span className="peek-k">Role play</span>
-              <span className="soon-tag">Coming soon</span>
-            </div>
+          <article className="path path--wide">
+            <RoleplayPair coachee={ROLE_PLAY.coachee} persona={ROLE_PLAY.persona} />
             <div className="path-b">
-              <h2>Practise speaking up with an AI counterpart</h2>
-              <p>A role play built on {RITA_BERRADA.firstName}’s method is on the way, so learners can practise the moment they find hardest and get feedback in her style.</p>
+              <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <a href={ROLE_PLAY.href} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
+                <span className="meta">Opens the role-play app</span>
               </div>
             </div>
           </article>
