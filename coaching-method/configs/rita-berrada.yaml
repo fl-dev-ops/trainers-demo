@@ -34,7 +34,7 @@ session:
     - {who: coach, text: "Prendre la parole n’est pas une option. C’est un levier."}
     - {who: coach, text: "Il n’y pas de bon moment. Il n'y a que des décisions !"}
   cue: 0
-  move: 3
+  move: 2
   frames:
     - ["confession", "knowing the subject perfectly, but not daring to speak up (translated from French)"]
     - ["normalise", "she is not the only one"]
@@ -75,34 +75,34 @@ beliefs:
 steps:
   collect: "We read {linkedin} of her LinkedIn posts and her videos: <em>{words} words across {lines} lines.</em> Almost all of it is in French. From this collection, we follow one post, where a client tells Rita why she stays silent. English lines on this page are our translations."
   trace: ["One answer becomes a principle", "We can travel from the principle back through its purpose, recurring pattern and situation, all the way to the moment Rita answered a client who didn’t dare to speak."]
-  layer1: "Her client says: <em>&ldquo;You know, I master my subject perfectly, but I don’t dare to speak up.&rdquo;</em> Rita’s answer: <em>&ldquo;Speaking up is not an option. It’s a lever.&rdquo;</em> (translated from French). These exact lines are the evidence for everything that follows."
+  layer1: "Her client says: <em>&ldquo;You know, I master my subject perfectly, but I don’t dare to speak up.&rdquo;</em> Rita’s answer: <em>&ldquo;When we hold back from speaking up, we stay invisible, like an iceberg completely under the water.&rdquo;</em> (translated from French). These exact lines are the evidence for everything that follows."
   layer2: "She doesn’t reassure the client that silence is fine. She shows what staying silent costs, then turns speaking up into something that works for the client. The response stays linked to the exact moment."
   layer3: "A capable professional knows the subject but stays quiet and watches others speak with ease. In Rita’s material this shows up as <em>fear of speaking in public</em>, in 13 sources."
-  layer4: "Rita keeps coming back to taking your place by speaking up: <em>prendre la parole</em> (speaking up) comes up in 29 of her sources, and stress or stage fright in 41."
-  layer5: "The purpose is to move capable people from staying invisible to using their voice as a lever for confidence, visibility and their career."
+  layer4: "Rita keeps coming back to taking your place by speaking up: <em>prendre la parole</em> (speaking up) comes up in 27 of her sources, and stress or stage fright in 40."
+  layer5: "The purpose is to move capable people from staying invisible to using their voice for confidence, visibility and their career."
   layer6: "<em>Speaking up is not an option. It’s a lever.</em> This is the principle behind Rita’s answer (translated from French)."
 
 cards:
   layer1:
     cue: "You know, I master my subject perfectly, but I don't dare to speak up. (translated from French)"
-    move: "Speaking up is not an option. It's a lever. (translated from French)"
+    move: "When we hold back from speaking up, we stay invisible, like an iceberg completely under the water. (translated from French)"
     foot: Two exact lines &middot; one post &middot; 8 Jul 2025 &middot; French
   layer2:
     cue: A capable professional holds back from speaking up
     move: Reframes the silence as a cost, and speaking as a way to be seen
   layer3:
     title: Capable but silent
-    text: The client knows the subject well, but stays quiet in meetings while others speak with ease.
+    text: A professional who knows the subject well stays quiet in meetings while others speak with ease.
     foot: Situation in {his} material &middot; fear of speaking in public in 13 sources
   layer4:
     title: Take your place
     text: Rita keeps coming back to speaking up in meetings, taming the stress and not waiting to feel ready.
-    foot: Recurring pattern &middot; speaking up in 29 sources, stress or stage fright in 41
+    foot: Recurring pattern &middot; speaking up in 27 sources, stress or stage fright in 40
   layer5:
     title: From invisible to heard
     text: Stop staying silent to avoid risk. Use your voice to build confidence, visibility and your career.
     starts: 'Staying invisible'
-    moves_to: 'Speaking up as a lever'
+    moves_to: 'Speaking up and being seen'
   layer6:
     quote: Speaking up is not an option. It's a lever.
     text: 'In the same post: <em>&ldquo;There is no right moment. There are only decisions!&rdquo;</em> (translated from French)'
