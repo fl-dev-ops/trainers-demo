@@ -3,7 +3,7 @@ import Link from 'next/link'
 import RoleplayStart from '@/components/RoleplayStart'
 import { YANN_THEPAUT } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
-import OfferSteps from '@/components/OfferSteps.jsx'
+import CommercialOffer from '@/components/CommercialOffer.jsx'
 import { RoleplayPair, TwinNotebook } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
@@ -70,8 +70,8 @@ export default function Welcome() {
             </div>
           </article>
         </div>
-        <OfferSteps />
-        <TrustFooter twin={YANN_THEPAUT} />
+        <TrustFooter twin={YANN_THEPAUT} heading="Your content" />
+        <CommercialOffer />
       </div>
     </section>
   )

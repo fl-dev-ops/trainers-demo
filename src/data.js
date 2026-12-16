@@ -859,12 +859,14 @@ ROB_SNOEIJEN.sources = [
   ]],
 ]
 
-YANN_THEPAUT.sourceSummary = '186 LinkedIn posts · 5 website pages · 2 interviews'
+YANN_THEPAUT.sourceSummary = '186 LinkedIn posts · 15 recommendations · 7 website pages · 2 interviews'
 YANN_THEPAUT.sources = [
-  ['LinkedIn', '186 posts and his profile', [
+  ['LinkedIn', '186 posts, his profile and 15 recommendations', [
     ['Yann Thepaut on LinkedIn', 'His own posts, 2020 to 2026, and his About'],
+    ['LinkedIn recommendations', '15 recommendations from colleagues and clients, 2008 to 2026'],
   ]],
-  ['Website', '5 pages', [
+  ['Website', '7 pages', [
+    ['icareconsultancy.netlify.app', 'His current iCARe site: home and services (2026)'],
     ['icare-consultancy.com', 'iCARe services, team and values (archived copy, 2024)'],
   ]],
   ['Video', '2 interviews', [
