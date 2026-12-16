@@ -3,11 +3,21 @@ import Link from 'next/link'
 import { ERICA_SCARLETT } from '@/data.js'
 import TrustFooter from '@/components/TrustFooter.jsx'
 import CommercialOffer from '@/components/CommercialOffer.jsx'
+import { RoleplayPair } from '@/components/ProfileCards.jsx'
 import { LinkedIn, Sparkle } from '@/components/Icons.jsx'
 
 // Same setup as Nandy's page (16 Dec 2026, Lalith): her public material is 11 LinkedIn posts, so there is no live twin.
 // Methodology, a card showing her twin inside the chat apps her learners already use (mock image), and a role play.
-// The role play is built in the Studio; until its link arrives the card shows Coming soon.
+
+/* Erica's role play in the Studio ("Present your proposal to the executive committee", built with Copilot on 16 Dec 2026).
+   Third person. Built on her posts: "The difference between fear and confidence is practice." (14 Jul 2026). */
+const ROLE_PLAY = {
+  href: 'https://dash.trainertwin.com/roleplay/latencytest-proposal-executive-committee',
+  title: 'Present your proposal to the executive committee',
+  coachee: { role: 'Manager', text: 'A manager in Windhoek who knows the work well and has two minutes at the executive committee to get a proposal approved.', practises: ['Opening with the point', 'Staying calm when interrupted', 'Ending with a clear ask'] },
+  persona: { role: 'Chief Executive', name: 'Helena Shikongo', photo: '/media/erica-roleplay-helena.jpg', behaviour: ['Calm', 'Busy'], speaking: ['Professional', 'Short questions'], text: 'Chief Executive who chairs the executive committee in Windhoek. Busy, calm and fair; she respects people who are composed and get to the point.' },
+}
+
 export default function Welcome() {
   return (
     <section className="wrap">
@@ -47,16 +57,13 @@ export default function Welcome() {
               <p>Learners message {ERICA_SCARLETT.firstName}’s twin on WhatsApp, Slack, Microsoft Teams or her learning platform, and get her answer in text or as a voice note, between sessions.</p>
             </div>
           </article>
-          <article className="path path--wide path--soon" aria-disabled="true">
-            <div className="peek soon-peek" aria-hidden="true">
-              <span className="peek-k">Role play</span>
-              <span className="soon-tag">Coming soon</span>
-            </div>
+          <article className="path path--wide">
+            <RoleplayPair coachee={ROLE_PLAY.coachee} persona={ROLE_PLAY.persona} />
             <div className="path-b">
-              <h2>Present your proposal to the executive committee</h2>
-              <p>A role play built on {ERICA_SCARLETT.firstName}’s method is on the way: a manager presents a proposal to a busy chief executive and stays calm, clear and present when she pushes back.</p>
+              <h2>{ROLE_PLAY.title}</h2>
               <div className="row">
-                <span className="btn btn--ghost" aria-disabled="true">Coming soon</span>
+                <a href={ROLE_PLAY.href} target="_blank" rel="noopener noreferrer" className="btn btn--strong card-link">Start the role play</a>
+                <span className="meta">Opens the role-play app</span>
               </div>
             </div>
           </article>
