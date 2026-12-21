@@ -361,6 +361,8 @@ export const WERNER_HESS = {
 export const NEIL_RUITERS = {
   id: 'neil-ruiters',
   name: 'Neil Ruiters',
+  // Lets the QnA and Role play review post-its use the agent's own openings (ama_reply, review_reply in agents.json).
+  starterInRoom: true,
   firstName: 'Neil',
   initials: 'NR',
   participantName: 'User',
